@@ -1,5 +1,5 @@
 {
-    "latest_version": "205100:0092",
+    "latest_version": "205100:0094",
     "assetBundleList": {
         "actor-shader.unity3d": [
             "205000:0025|cAimwE|f021b1721a7a675a6a91a61c3862c515|7761182",
@@ -40700,6 +40700,9 @@
             "205000:0351|B7hcoy|03d39aca7603038c7acf00128ff830a1|17129",
             "205100:0033|nVE8ER|627402476b37e2c2bcb5ba008be90215|17055"
         ],
+        "img_general_home_birthday_birthday-jsna-2026-001.unity3d": [
+            "205100:0094|beAMzl|e7f9e436d43fd8bb72e58be62201b5ce|16917"
+        ],
         "img_general_home_birthday_birthday-kcna-2024-001.unity3d": [
             "205000:0081|ib4q4H|8a04d3ec231398df62cadf96ca7e5017|16631",
             "205100:0033|aQjuzZ|fa053a300908f3b2fa256ad6316285d9|16563"
@@ -51377,6 +51380,9 @@
             "205000:0409|257xoJ|a1e69a1f366502248ed9168c59143079|796270",
             "205100:0033|AcmtNy|dd78e367ac79d4300e8bf4048aea4ca9|792561"
         ],
+        "img_general_media_birthday-live-2026-jsna.unity3d": [
+            "205100:0094|bRcCM0|176aa34e27aa4589bdfd7e2a94848f7b|837033"
+        ],
         "img_general_media_birthday-live-2026-kcna.unity3d": [
             "205100:0033|MJf2JL|e8c979325ed8ba0eb2d1ae5b04943015|862635"
         ],
@@ -51956,6 +51962,12 @@
         "img_general_meishi_base_jsna-birthday-02-thumb.unity3d": [
             "205000:0351|rVnMEx|26445d75e6af5c5690596b52060f001a|27154",
             "205100:0033|qVaiH5|7b141c7c62739315f12198884eb6750f|27005"
+        ],
+        "img_general_meishi_base_jsna-birthday-03-full.unity3d": [
+            "205100:0094|iW5OPF|a214448ee6cf6c6fb13443e2dacfc625|846453"
+        ],
+        "img_general_meishi_base_jsna-birthday-03-thumb.unity3d": [
+            "205100:0094|bb3Erq|9bb7243c9281ee4311596f3c8218a497|26945"
         ],
         "img_general_meishi_base_kcna-001-full.unity3d": [
             "205000:0025|hO1QKs|a3cd4dd65886b2f67bc9ab568de73633|642192",
@@ -60156,6 +60168,12 @@
         "img_general_meishi_illust_idolroad-logo-001-thumb.unity3d": [
             "205000:0089|qkGkNr|45892dedaf0cf1c741901f308cfaf950|10035",
             "205100:0033|nR00ix|dca3c1eb984de2e23557e4f2f72c5311|9908"
+        ],
+        "img_general_meishi_illust_jsna-birthday-stream-logo-001-full.unity3d": [
+            "205100:0094|eP8QTN|a8487b020729f48b5e7c17fa76821476|34561"
+        ],
+        "img_general_meishi_illust_jsna-birthday-stream-logo-001-thumb.unity3d": [
+            "205100:0094|fEjufh|57aad11721fca62426ab25730eded9c5|24567"
         ],
         "img_general_meishi_illust_kcna-birthday-stream-logo-001-full.unity3d": [
             "205100:0033|oIHHB9|4c6cbf55fe3710d07a17d8feb9ebbac0|19671"
@@ -81260,6 +81278,9 @@
             "205000:0351|5Ojrx0|6aa0564d07511e3e2c36e437b8bd93ff|378297",
             "205100:0033|EbioDV|adb5a672c5715e31b4b3103831b06ec1|376456"
         ],
+        "img_notice_birthday_birthday-jsna-2026.unity3d": [
+            "205100:0094|dSTobe|0f84b718ec5da7dae43d016cf3935f74|389811"
+        ],
         "img_notice_birthday_birthday-kcna-2024.unity3d": [
             "205000:0081|AEfpDv|d57ec31fd64f3883f3bf792ac7ce8c17|359168",
             "205100:0033|VurlFo|f16348dee3792cf46a24c45803702903|358272"
@@ -84564,6 +84585,9 @@
         "img_notice_information_birthday-jsna-2025-large.unity3d": [
             "205000:0351|CZKPhM|b55b454291c444629428e1f7ae4ad4ee|128452",
             "205100:0033|lZuWzC|5441a4bbe4214d12b07c37130c7746d0|128201"
+        ],
+        "img_notice_information_birthday-jsna-2026-large.unity3d": [
+            "205100:0094|SDpGLl|b8e93524b11fbd52798762f4b14e98f4|122951"
         ],
         "img_notice_information_birthday-kcna-2024-small.unity3d": [
             "205000:0081|DBs58Y|a52f8be0ae2377042f6d6394359d1d06|37725",
@@ -127099,6 +127123,9 @@
         ],
         "mov_general_media_birthday-live-2026-hume.usm": [
             "205000:0409|MX4Z1Z|a63324bb962a187df59b555b91bf70d3|712549056"
+        ],
+        "mov_general_media_birthday-live-2026-jsna.usm": [
+            "205100:0094|n89O8R|eadc03ed43847a8fb67377b093b71c5f|1171159040"
         ],
         "mov_general_media_birthday-live-2026-kcna.usm": [
             "205100:0033|V0z8Lv|3339cbbdc3cbbac1ea63f93061f4646c|1041426624"
