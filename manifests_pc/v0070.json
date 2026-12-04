@@ -1,6 +1,6 @@
 {
     "revision": [
-        93,
+        95,
         70
     ],
     "assetBundleList": [
@@ -20385,6 +20385,86 @@
             "md5": "231fa2a80aea895907d826ef12a18c7f",
             "objectName": "VBRsSJ",
             "uploadVersionId": 705100
+        },
+        {
+            "id": 28004,
+            "name": "img_notice_information_birthday-jsna-2026-large",
+            "size": 832173,
+            "crc": 4289698404,
+            "state": "ADD",
+            "md5": "4007fe5d378f41a313df1214282f761d",
+            "objectName": "DB7aOJ",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28005,
+            "name": "img_general_home_birthday_birthday-jsna-2026-001",
+            "size": 44911,
+            "crc": 264927567,
+            "state": "ADD",
+            "md5": "278d7f517b52b51435d8820b1a523170",
+            "objectName": "6iV1G7",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28006,
+            "name": "img_general_media_birthday-live-2026-jsna",
+            "size": 2315014,
+            "crc": 3984301917,
+            "state": "ADD",
+            "md5": "cddd6242bbd3c7102a18e3d8edc8912e",
+            "objectName": "96ow0v",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28007,
+            "name": "img_general_meishi_base_jsna-birthday-03-full",
+            "size": 2380978,
+            "crc": 2819523296,
+            "state": "ADD",
+            "md5": "1d80f035f3d3616d185bd3aa089d9baa",
+            "objectName": "YbrqKH",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28008,
+            "name": "img_general_meishi_base_jsna-birthday-03-thumb",
+            "size": 70539,
+            "crc": 136487714,
+            "state": "ADD",
+            "md5": "22a3f628b6f568a6a7446043c9b24143",
+            "objectName": "p6NI3t",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28009,
+            "name": "img_general_meishi_illust_jsna-birthday-stream-logo-001-full",
+            "size": 82439,
+            "crc": 1939698011,
+            "state": "ADD",
+            "md5": "2536fd27fc7cde701bc34b4c989811dc",
+            "objectName": "Ysl6Ze",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28010,
+            "name": "img_general_meishi_illust_jsna-birthday-stream-logo-001-thumb",
+            "size": 61969,
+            "crc": 1430720842,
+            "state": "ADD",
+            "md5": "b1493eba15552b3a90ee59b5be30aac1",
+            "objectName": "qw2j4t",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28011,
+            "name": "img_notice_birthday_birthday-jsna-2026",
+            "size": 2476418,
+            "crc": 394006282,
+            "state": "ADD",
+            "md5": "def7961b580667d536c43598162cbfc6",
+            "objectName": "NtrHcS",
+            "uploadVersionId": 705100
         }
     ],
     "resourceList": [
@@ -31861,6 +31941,15 @@
             "state": "ADD",
             "md5": "197e2902db9f21642f45234834e81f04",
             "objectName": "Gp5fLu",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 23837,
+            "name": "mov_general_media_birthday-live-2026-jsna.usm",
+            "size": 1171159040,
+            "state": "ADD",
+            "md5": "eadc03ed43847a8fb67377b093b71c5f",
+            "objectName": "sAzK4x",
             "uploadVersionId": 705100
         }
     ],
