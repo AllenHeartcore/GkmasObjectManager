@@ -1,9 +1,20 @@
 {
     "revision": [
-        96,
+        97,
         95
     ],
-    "assetBundleList": [],
+    "assetBundleList": [
+        {
+            "id": 28073,
+            "name": "img_general_home_campaign_event-quiz-001-01",
+            "size": 15919,
+            "crc": 1136855992,
+            "state": "UPDATE",
+            "md5": "50325421022672de356f3412b93f76c1",
+            "objectName": "one2Ps",
+            "uploadVersionId": 205100
+        }
+    ],
     "resourceList": [
         {
             "id": 44,
