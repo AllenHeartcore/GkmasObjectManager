@@ -1,5 +1,5 @@
 {
-    "latest_version": "205100:0097",
+    "latest_version": "205100:0098",
     "assetBundleList": {
         "actor-shader.unity3d": [
             "205000:0025|cAimwE|f021b1721a7a675a6a91a61c3862c515|7761182",
@@ -35232,6 +35232,18 @@
         "img_general_comic4_0180.unity3d": [
             "205100:0092|YQGN5v|76fdd8cf69ca17c07c5c46ca64fcbbbb|206666"
         ],
+        "img_general_comic4_0181-thumb.unity3d": [
+            "205100:0098|UkVUXp|93caaa79b5271438875490f84a02c43e|28008"
+        ],
+        "img_general_comic4_0181.unity3d": [
+            "205100:0098|5aqxh3|3916b587e0d3b256baca1f19c54bc00f|246186"
+        ],
+        "img_general_comic4_0182-thumb.unity3d": [
+            "205100:0098|Lpl8RP|8464b2cb8b1117bcb0c8b5e44320def7|27074"
+        ],
+        "img_general_comic4_0182.unity3d": [
+            "205100:0098|VMga8I|56eb075d4e35d64a76755c8a439973b3|254539"
+        ],
         "img_general_comic4_radio-0000-thumb.unity3d": [
             "205000:0262|lqqLLT|7570d8148e4bb32aeed23854d23a2a58|25613",
             "205100:0033|OZdd1N|37746b0f7e3fc9f60203d86e1c2e422f|25401"
@@ -39213,6 +39225,9 @@
             "205000:0194|qQXDMz|044621cbb31bddb83fcf2baaf3c7a1e0|13189",
             "205100:0033|6Wp53V|1b491633787cba7b766fe92af6032514|13061"
         ],
+        "img_general_event_highscorerush_highscorerush-event-001-memory-filter-banner.unity3d": [
+            "205100:0098|XSfKyC|5b6a676bfee87e26bf5fd145a67d50e8|10701"
+        ],
         "img_general_event_highscorerush_highscorerush-event-002-banner.unity3d": [
             "205000:0265|w4jV0L|ff7b9458377f8caf4817d3d487ac9556|78577",
             "205100:0033|x2KPGC|dd6f110bf029be79a05f4b24f57074c5|78644"
@@ -39740,6 +39755,9 @@
         "img_general_event_research_research-event-001-logo.unity3d": [
             "205000:0304|Z0kOpG|dd8ea867e187bd5e2098c4bc9584fcca|19556",
             "205100:0033|OyDbJr|70d9217fa3c136f95872cea5be57ca04|19507"
+        ],
+        "img_general_event_research_research-event-001-memory-filter-banner.unity3d": [
+            "205100:0098|YEyoww|b6d27bdc940ab1af72c2764a1638b4ed|11658"
         ],
         "img_general_event_research_research-event-001-reward-banner.unity3d": [
             "205100:0044|I1o9hh|4087e136d17e9f3487621b52b8f43773|17545"
