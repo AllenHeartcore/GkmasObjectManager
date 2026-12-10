@@ -1,6 +1,6 @@
 {
     "revision": [
-        97,
+        98,
         31
     ],
     "assetBundleList": [
@@ -45565,6 +45565,66 @@
             "state": "ADD",
             "md5": "5709ad0c568f63b4f8d62dc110f56d17",
             "objectName": "s8e6qA",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28175,
+            "name": "img_general_comic4_0182",
+            "size": 254539,
+            "crc": 1926202737,
+            "state": "ADD",
+            "md5": "56eb075d4e35d64a76755c8a439973b3",
+            "objectName": "VMga8I",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28176,
+            "name": "img_general_comic4_0182-thumb",
+            "size": 27074,
+            "crc": 1550073361,
+            "state": "ADD",
+            "md5": "8464b2cb8b1117bcb0c8b5e44320def7",
+            "objectName": "Lpl8RP",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28177,
+            "name": "img_general_event_highscorerush_highscorerush-event-001-memory-filter-banner",
+            "size": 10701,
+            "crc": 2297677675,
+            "state": "ADD",
+            "md5": "5b6a676bfee87e26bf5fd145a67d50e8",
+            "objectName": "XSfKyC",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28178,
+            "name": "img_general_event_research_research-event-001-memory-filter-banner",
+            "size": 11658,
+            "crc": 2606162522,
+            "state": "ADD",
+            "md5": "b6d27bdc940ab1af72c2764a1638b4ed",
+            "objectName": "YEyoww",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28179,
+            "name": "img_general_comic4_0181",
+            "size": 246186,
+            "crc": 2105007385,
+            "state": "ADD",
+            "md5": "3916b587e0d3b256baca1f19c54bc00f",
+            "objectName": "5aqxh3",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28180,
+            "name": "img_general_comic4_0181-thumb",
+            "size": 28008,
+            "crc": 2487150880,
+            "state": "ADD",
+            "md5": "93caaa79b5271438875490f84a02c43e",
+            "objectName": "UkVUXp",
             "uploadVersionId": 205100
         }
     ],
