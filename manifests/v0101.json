@@ -1,0 +1,610 @@
+{
+    "revision": [
+        105,
+        101
+    ],
+    "assetBundleList": [
+        {
+            "id": 17569,
+            "name": "tln_live_all-014",
+            "size": 13652987,
+            "crc": 4242120734,
+            "dependencies": [
+                1977,
+                20693,
+                4545,
+                20459,
+                20569,
+                19793,
+                6641,
+                5240,
+                3260,
+                17216
+            ],
+            "state": "UPDATE",
+            "md5": "892cf8dfda20d0c694e391e981ec2098",
+            "objectName": "7PoHhu",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 18622,
+            "name": "tln_live_all-012",
+            "size": 5339417,
+            "crc": 1960608849,
+            "dependencies": [
+                20550,
+                16803,
+                2663,
+                4131,
+                2006,
+                21866,
+                7402,
+                19686,
+                3362,
+                6641,
+                3276,
+                15847,
+                17642,
+                4113,
+                2607,
+                969,
+                22597,
+                22687,
+                21013,
+                15828,
+                22221,
+                16212,
+                5203,
+                523,
+                625,
+                4370,
+                4801,
+                6783,
+                3260,
+                5050,
+                20068,
+                21615,
+                19532
+            ],
+            "state": "UPDATE",
+            "md5": "dcca6987feeb91dffa62016495ad6c9a",
+            "objectName": "9pcx9Q",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 25614,
+            "name": "tln_live_shro-006",
+            "size": 5040008,
+            "crc": 1335147973,
+            "dependencies": [
+                675,
+                25530,
+                2967,
+                25541,
+                1977,
+                25552,
+                25607,
+                3260,
+                25563,
+                25537,
+                4937,
+                25588,
+                25611,
+                523,
+                25565,
+                6641
+            ],
+            "state": "UPDATE",
+            "md5": "141e4588b7169d693dd5286d6524a3e3",
+            "objectName": "0mIeEO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 26187,
+            "name": "tln_live_jsna-006",
+            "size": 13320370,
+            "crc": 342139560,
+            "dependencies": [
+                5387,
+                26289,
+                553,
+                26308,
+                26253,
+                3260,
+                675,
+                26206,
+                26259,
+                26283,
+                6641,
+                4937,
+                26309,
+                2967
+            ],
+            "state": "UPDATE",
+            "md5": "94a0b61277ac509aae8052c23cab8b45",
+            "objectName": "ZEGagr",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28201,
+            "name": "img_tutorial_event_tops_007",
+            "size": 201311,
+            "crc": 2904570433,
+            "state": "UPDATE",
+            "md5": "9cafcb0f5cf2ce14bf4a92b5152cfe1e",
+            "objectName": "4tgbV7",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28230,
+            "name": "img_tutorial_event_tops_014",
+            "size": 119459,
+            "crc": 1421670483,
+            "state": "UPDATE",
+            "md5": "8e21d504d76c349e57bb2870ce62f06a",
+            "objectName": "pfZMLI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28277,
+            "name": "img_tutorial_event_tops_015",
+            "size": 203523,
+            "crc": 137203685,
+            "state": "UPDATE",
+            "md5": "bd062b3bbb4aef48f4128578526a49b5",
+            "objectName": "DczqDc",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28297,
+            "name": "img_tutorial_event_tops_008",
+            "size": 141605,
+            "crc": 2136708698,
+            "state": "UPDATE",
+            "md5": "0286111c2cc377c64be47ebb6c071ab9",
+            "objectName": "6v1CGc",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28320,
+            "name": "img_tutorial_event_tops_006",
+            "size": 189223,
+            "crc": 1451935515,
+            "state": "UPDATE",
+            "md5": "0125cb464b4cb162cdf06eee03dc3dad",
+            "objectName": "e3wdcO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28393,
+            "name": "img_tutorial_event_tops_004",
+            "size": 215620,
+            "crc": 3927792082,
+            "state": "UPDATE",
+            "md5": "7453c0cd80f22c120bba6ea90d5238ae",
+            "objectName": "0ODdDg",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28398,
+            "name": "img_tutorial_event_tops_013",
+            "size": 206188,
+            "crc": 3003806709,
+            "state": "UPDATE",
+            "md5": "6974d5b6027899f3c92c8c6f1413db22",
+            "objectName": "Op9PHu",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28501,
+            "name": "img_tutorial_event_tops_009",
+            "size": 142059,
+            "crc": 2614343911,
+            "state": "UPDATE",
+            "md5": "44d7f1bf7cabd3c860ba6270dfe4c1e8",
+            "objectName": "hGVumt",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28561,
+            "name": "img_notice_tops_tops-basic-season-000-sense",
+            "size": 370682,
+            "crc": 1472606643,
+            "state": "UPDATE",
+            "md5": "60ff2282fd50d6e50beb9f9ea21701e3",
+            "objectName": "2BKAiV",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28566,
+            "name": "img_tutorial_event_tops_011",
+            "size": 217688,
+            "crc": 1760397836,
+            "state": "UPDATE",
+            "md5": "d76385b428ed6b952127aad84d8fd2cf",
+            "objectName": "Ls8eer",
+            "uploadVersionId": 205100
+        }
+    ],
+    "resourceList": [
+        {
+            "id": 115,
+            "name": "adv_dear_hmsz_025.txt",
+            "size": 228458,
+            "state": "UPDATE",
+            "md5": "77353b85cf33fd73e88bb049eb328250",
+            "objectName": "CmZzYn",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 248,
+            "name": "adv_csprt-3-0097_03.txt",
+            "size": 88789,
+            "state": "UPDATE",
+            "md5": "8c274f8b6cd6b50da59757380214753c",
+            "objectName": "xmzumH",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 324,
+            "name": "adv_dear_hume_024.txt",
+            "size": 454200,
+            "state": "UPDATE",
+            "md5": "0c918f43c9f26f533725106f70dde9ef",
+            "objectName": "72Gsyp",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 605,
+            "name": "adv_dear_hume_013.txt",
+            "size": 223808,
+            "state": "UPDATE",
+            "md5": "67ede973e7d0934678b1f1e497d27339",
+            "objectName": "4LxYCz",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 625,
+            "name": "adv_dear_ttmr_027.txt",
+            "size": 337856,
+            "state": "UPDATE",
+            "md5": "a03241fa0ec4ac045b0347dc5ebe925e",
+            "objectName": "jehknM",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 657,
+            "name": "adv_dear_hume_012.txt",
+            "size": 269683,
+            "state": "UPDATE",
+            "md5": "fd90dc9afa41feccaa37fab8266cdb8c",
+            "objectName": "vaviQj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 686,
+            "name": "adv_dear_hmsz_024.txt",
+            "size": 389341,
+            "state": "UPDATE",
+            "md5": "2ef1e88cd6b6c68f3464a56839126c40",
+            "objectName": "jWuLpj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 809,
+            "name": "adv_dear_hski_026.txt",
+            "size": 269510,
+            "state": "UPDATE",
+            "md5": "a96cbae1fadc6b653cc7fa0491f108b1",
+            "objectName": "drhDun",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 1039,
+            "name": "adv_dear_ttmr_016.txt",
+            "size": 252923,
+            "state": "UPDATE",
+            "md5": "3b361faee40457c21815bb6ef760cd3e",
+            "objectName": "zs1Ked",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 1232,
+            "name": "adv_dear_hume_016.txt",
+            "size": 131744,
+            "state": "UPDATE",
+            "md5": "b1884dcd6f4211dbc346d8684a7aa9c9",
+            "objectName": "T0nHzu",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 1435,
+            "name": "adv_dear_ttmr_015.txt",
+            "size": 157202,
+            "state": "UPDATE",
+            "md5": "f841f7a26245be5cf2be091aba7b7eed",
+            "objectName": "5MIM2B",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 1524,
+            "name": "adv_dear_hmsz_021.txt",
+            "size": 317132,
+            "state": "UPDATE",
+            "md5": "13639d4ed10f39e308371a558393f6e5",
+            "objectName": "ptciQL",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 1892,
+            "name": "adv_dear_hmsz_016.txt",
+            "size": 179854,
+            "state": "UPDATE",
+            "md5": "4fa1e754bc5360026d18f2582030c5d0",
+            "objectName": "ZlDR5a",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 2031,
+            "name": "adv_dear_ttmr_025.txt",
+            "size": 264820,
+            "state": "UPDATE",
+            "md5": "8a3d8e14e41593b603e8c5453625744d",
+            "objectName": "ohgoEv",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 2702,
+            "name": "adv_dear_hume_019.txt",
+            "size": 237190,
+            "state": "UPDATE",
+            "md5": "e82633d1be9d48f6dc57981d85079686",
+            "objectName": "naBcbR",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 2835,
+            "name": "adv_dear_ttmr_032.txt",
+            "size": 333987,
+            "state": "UPDATE",
+            "md5": "c483024d52a8d52cb2eda2295a7877cd",
+            "objectName": "rfinD1",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3055,
+            "name": "adv_dear_hume_015.txt",
+            "size": 174530,
+            "state": "UPDATE",
+            "md5": "b8a8087261ae5d5716cde0967ec01658",
+            "objectName": "z0BbOK",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3322,
+            "name": "adv_dear_hski_024.txt",
+            "size": 393789,
+            "state": "UPDATE",
+            "md5": "9b96a9d092fdcf8801d15f2e1d277a21",
+            "objectName": "W3RRKj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3412,
+            "name": "adv_dear_hmsz_012.txt",
+            "size": 135775,
+            "state": "UPDATE",
+            "md5": "772860adbe1c905ad752379c7223a50d",
+            "objectName": "UjQXDQ",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3454,
+            "name": "adv_csprt-3-0097_02.txt",
+            "size": 106460,
+            "state": "UPDATE",
+            "md5": "d929ebc5eee271efe3ae356ebf2fd609",
+            "objectName": "9jULrl",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3527,
+            "name": "adv_dear_hski_016.txt",
+            "size": 186798,
+            "state": "UPDATE",
+            "md5": "a4708d2be76148a2d88b4b1e4f2aee94",
+            "objectName": "hNF1c1",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3675,
+            "name": "adv_dear_hmsz_023.txt",
+            "size": 263770,
+            "state": "UPDATE",
+            "md5": "ee5f91946221c67d9444de1a8ef821e3",
+            "objectName": "vHvUF5",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3684,
+            "name": "adv_dear_ttmr_030.txt",
+            "size": 297253,
+            "state": "UPDATE",
+            "md5": "7c6232b77d592755711fe4274c0f989b",
+            "objectName": "gO9PU3",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3867,
+            "name": "adv_dear_hski_025.txt",
+            "size": 536573,
+            "state": "UPDATE",
+            "md5": "f909324b4e9c7a33829aa4284e09653d",
+            "objectName": "WKQ6J8",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 3973,
+            "name": "adv_dear_hmsz_020.txt",
+            "size": 204853,
+            "state": "UPDATE",
+            "md5": "1dd6abaf89ff70af7f95dc18faf412c9",
+            "objectName": "pygrVp",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4614,
+            "name": "adv_dear_ttmr_026.txt",
+            "size": 292117,
+            "state": "UPDATE",
+            "md5": "2fc4648c8944e0064476d9a58b868373",
+            "objectName": "0pFje3",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4625,
+            "name": "adv_dear_ttmr_017.txt",
+            "size": 262645,
+            "state": "UPDATE",
+            "md5": "02ecaa2037927095580fe9a6974e205b",
+            "objectName": "stlNR8",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4650,
+            "name": "adv_csprt-3-0097_01.txt",
+            "size": 76426,
+            "state": "UPDATE",
+            "md5": "7b4765b86f9aad219dcc2335e4d4d491",
+            "objectName": "qMSq6L",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4730,
+            "name": "adv_dear_hmsz_034.txt",
+            "size": 422727,
+            "state": "UPDATE",
+            "md5": "176d8ff4cfc63ebb1bcb05d0f9e4aa4d",
+            "objectName": "snhM55",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4797,
+            "name": "adv_dear_hski_017.txt",
+            "size": 152451,
+            "state": "UPDATE",
+            "md5": "f639e6d7975f0313a6fa3b8e8499dd0f",
+            "objectName": "CY0Hm0",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4865,
+            "name": "adv_dear_hski_014.txt",
+            "size": 240436,
+            "state": "UPDATE",
+            "md5": "21b0e0f7c21796feb6479d676e01f68d",
+            "objectName": "PCtA6x",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 4930,
+            "name": "adv_dear_ttmr_024.txt",
+            "size": 402819,
+            "state": "UPDATE",
+            "md5": "5eb642c043e03c07942e96d7fca14518",
+            "objectName": "JAV4dA",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 5454,
+            "name": "adv_dear_ttmr_035.txt",
+            "size": 404157,
+            "state": "UPDATE",
+            "md5": "b5347c3baa95732c3c0d7ee87dd6867b",
+            "objectName": "steYO5",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 5696,
+            "name": "adv_dear_ttmr_014.txt",
+            "size": 159782,
+            "state": "UPDATE",
+            "md5": "1600d76524eee10299615d8f255f17e3",
+            "objectName": "gC3abp",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 5729,
+            "name": "adv_cidol-hski-3-017_03.txt",
+            "size": 173260,
+            "state": "UPDATE",
+            "md5": "62bd4b90214136926b1d8e59971c7819",
+            "objectName": "5xpjPT",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 5948,
+            "name": "adv_dear_ttmr_020.txt",
+            "size": 184356,
+            "state": "UPDATE",
+            "md5": "1f8f3c832ac0329c0ce45f166108bd12",
+            "objectName": "452dFe",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 6369,
+            "name": "adv_dear_hmsz_014.txt",
+            "size": 180703,
+            "state": "UPDATE",
+            "md5": "76a92e1632e3ec7b25f8b578859187e1",
+            "objectName": "GIPzZU",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 20888,
+            "name": "adv_dear_hski_034.txt",
+            "size": 252227,
+            "state": "UPDATE",
+            "md5": "fac4d88c8420ce45c108cbb255130a3b",
+            "objectName": "gbnpAD",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 21114,
+            "name": "adv_dear_hume_029.txt",
+            "size": 286008,
+            "state": "UPDATE",
+            "md5": "9ec409f988697caf285425732254b900",
+            "objectName": "gKc2mU",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 21880,
+            "name": "adv_dear_jsna_034.txt",
+            "size": 324329,
+            "state": "UPDATE",
+            "md5": "0c2920d6b6e4b3edf496b18004e9be2a",
+            "objectName": "cYMlZa",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 22769,
+            "name": "adv_dear_atbm_033.txt",
+            "size": 589972,
+            "state": "UPDATE",
+            "md5": "ebc3c342eb258512911a68cff9cff53f",
+            "objectName": "yzhmCR",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 22877,
+            "name": "adv_cidol-hmsz-3-018_01.txt",
+            "size": 193560,
+            "state": "UPDATE",
+            "md5": "47e6b237ebf61d39984425eb9135a797",
+            "objectName": "S2WJG5",
+            "uploadVersionId": 205100
+        }
+    ],
+    "urlFormat": "https://object.asset.game-gakuen-idolmaster.jp/{o}"
+}
