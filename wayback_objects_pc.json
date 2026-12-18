@@ -1,5 +1,5 @@
 {
-    "latest_version": "705100:0106",
+    "latest_version": "705100:0108",
     "assetBundleList": {
         "actor-shader.unity3d": [
             "705000:0009|DcXTz3|ab9940181896531b3d5468d5842e5662|1644148",
@@ -41068,6 +41068,9 @@
             "705000:0164|CMP3Gx|29d29fb72847b882b6e6a692b8e7c2d5|45817",
             "705100:0014|nWXyGU|819d5b7881cd778afb2a946ed7fc5248|45743"
         ],
+        "img_general_home_birthday_birthday-shro-2026-001.unity3d": [
+            "705100:0108|usS0uX|24bba5825289fb6aefbd05baabdc103d|44380"
+        ],
         "img_general_home_birthday_birthday-ssmk-2024-001.unity3d": [
             "705000:0009|MOtphD|ea6b65038b1ae13386295040abd00c13|44500",
             "705100:0014|8rwzF8|93809d3381d8a0baf76ac49b5c480f8b|44427"
@@ -52027,6 +52030,9 @@
         "img_general_media_birthday-live-2026-kllj.unity3d": [
             "705100:0028|vrntU0|45816c303eeb2f90fd7ed6cc3aa72ee6|2224479"
         ],
+        "img_general_media_birthday-live-2026-shro.unity3d": [
+            "705100:0108|ljJBx2|50d4f95bc599b03cf57a0141940ee1f9|2206840"
+        ],
         "img_general_media_birthday-live-2026-ssmk.unity3d": [
             "705100:0085|RWFsqw|ec16ef656adbd0fe263b9e809b40d32b|2038414"
         ],
@@ -53904,6 +53910,12 @@
         "img_general_meishi_base_shro-birthday-02-thumb.unity3d": [
             "705000:0164|ioVB2B|2e666f00b0b2547d03c6b2dbd8eb334d|73732",
             "705100:0014|X5syP2|9c488dbf5beb0f3a42590de5422bea5f|73664"
+        ],
+        "img_general_meishi_base_shro-birthday-03-full.unity3d": [
+            "705100:0108|kZQPkm|d32af519acde7b236683ee4262e75062|2422504"
+        ],
+        "img_general_meishi_base_shro-birthday-03-thumb.unity3d": [
+            "705100:0108|jw2025|2439bdcc687d3b3bdb015f824eb2542f|72312"
         ],
         "img_general_meishi_base_ssmk-001-full.unity3d": [
             "705000:0009|ydeXtU|db440db71a6e7bb075465268a3b6f741|1550229",
@@ -61797,6 +61809,12 @@
         "img_general_meishi_illust_sd-yumepathy-01-thumb.unity3d": [
             "705000:0181|pZpC5G|b00d933499569fc4534322010be9033b|70572",
             "705100:0014|NjYTCw|a5393c0fe68dcc65fd32f55b77be3afa|70502"
+        ],
+        "img_general_meishi_illust_shro-birthday-stream-logo-001-full.unity3d": [
+            "705100:0108|LNf73y|78528b224c049d25bd6fc8bdcd4c1314|119829"
+        ],
+        "img_general_meishi_illust_shro-birthday-stream-logo-001-thumb.unity3d": [
+            "705100:0108|AiAgoO|39ff0248345ac5f3c3b37456c5c9543a|69893"
         ],
         "img_general_meishi_illust_sign-amao-02-full.unity3d": [
             "705000:0009|PzPQsk|9bcecf2eecb43aec2cc2f2f42a35bf64|21011",
@@ -82486,6 +82504,9 @@
             "705000:0164|31MQs2|a5e1cfc9edff973a8e2a2fb9b7c70d8b|3068712",
             "705100:0014|50aulv|8be71a51545f55f2cb6d88c89c3b7d60|3068501"
         ],
+        "img_notice_birthday_birthday-shro-2026.unity3d": [
+            "705100:0108|15BmtF|00d682ea04fac00dc8dadc32bb3d6c78|2462243"
+        ],
         "img_notice_birthday_birthday-ssmk-2024.unity3d": [
             "705000:0009|CyX2co|d6c0e085a82ff4f8cf0c9082ebc2482a|2546457",
             "705100:0014|8pLGKj|87a417c042e10b988f5c1393a9f002eb|2546437"
@@ -85844,6 +85865,9 @@
         "img_notice_information_birthday-shro-2025-large.unity3d": [
             "705000:0164|WBvEQa|9c33a1229d442881e18301643b2cbbfd|1146521",
             "705100:0014|HM7fsq|87d5abc87cedd447a491e3fe2852beb3|1146488"
+        ],
+        "img_notice_information_birthday-shro-2026-large.unity3d": [
+            "705100:0108|0HXGzs|9858aa91e8f9ec113e34a72044a9076c|762647"
         ],
         "img_notice_information_birthday-ssmk-2024-large.unity3d": [
             "705000:0009|X5dtNH|cb5ccaf1bd0b87e7d8559684ab5b7e9c|737852",
@@ -128386,6 +128410,9 @@
         ],
         "mov_general_media_birthday-live-2026-kllj.usm": [
             "705100:0028|sMh9dQ|24a19ba2845925f67a013f831ee03229|1140605632"
+        ],
+        "mov_general_media_birthday-live-2026-shro.usm": [
+            "705100:0108|I6k8a9|2a61e5a1f4bdede55d6ef047ec4ab397|1310194784"
         ],
         "mov_general_media_birthday-live-2026-ssmk.usm": [
             "705100:0085|5shqHZ|65e0f0a8acf6059ee3d0a40c423d6cb5|1069881792"
