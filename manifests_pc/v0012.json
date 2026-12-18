@@ -1,6 +1,6 @@
 {
     "revision": [
-        106,
+        108,
         12
     ],
     "assetBundleList": [
@@ -63643,6 +63643,86 @@
             "md5": "0080216d8f89f1aa345163814123d984",
             "objectName": "J8BjK8",
             "uploadVersionId": 705100
+        },
+        {
+            "id": 28545,
+            "name": "img_general_meishi_illust_shro-birthday-stream-logo-001-full",
+            "size": 119829,
+            "crc": 1908810682,
+            "state": "ADD",
+            "md5": "78528b224c049d25bd6fc8bdcd4c1314",
+            "objectName": "LNf73y",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28546,
+            "name": "img_general_meishi_illust_shro-birthday-stream-logo-001-thumb",
+            "size": 69893,
+            "crc": 2625166302,
+            "state": "ADD",
+            "md5": "39ff0248345ac5f3c3b37456c5c9543a",
+            "objectName": "AiAgoO",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28547,
+            "name": "img_notice_birthday_birthday-shro-2026",
+            "size": 2462243,
+            "crc": 2196021035,
+            "state": "ADD",
+            "md5": "00d682ea04fac00dc8dadc32bb3d6c78",
+            "objectName": "15BmtF",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28548,
+            "name": "img_notice_information_birthday-shro-2026-large",
+            "size": 762647,
+            "crc": 2646542274,
+            "state": "ADD",
+            "md5": "9858aa91e8f9ec113e34a72044a9076c",
+            "objectName": "0HXGzs",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28549,
+            "name": "img_general_home_birthday_birthday-shro-2026-001",
+            "size": 44380,
+            "crc": 2651362393,
+            "state": "ADD",
+            "md5": "24bba5825289fb6aefbd05baabdc103d",
+            "objectName": "usS0uX",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28550,
+            "name": "img_general_media_birthday-live-2026-shro",
+            "size": 2206840,
+            "crc": 2433681130,
+            "state": "ADD",
+            "md5": "50d4f95bc599b03cf57a0141940ee1f9",
+            "objectName": "ljJBx2",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28551,
+            "name": "img_general_meishi_base_shro-birthday-03-full",
+            "size": 2422504,
+            "crc": 929481004,
+            "state": "ADD",
+            "md5": "d32af519acde7b236683ee4262e75062",
+            "objectName": "kZQPkm",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28552,
+            "name": "img_general_meishi_base_shro-birthday-03-thumb",
+            "size": 72312,
+            "crc": 2189397771,
+            "state": "ADD",
+            "md5": "2439bdcc687d3b3bdb015f824eb2542f",
+            "objectName": "jw2025",
+            "uploadVersionId": 705100
         }
     ],
     "resourceList": [
@@ -99824,6 +99904,15 @@
             "state": "ADD",
             "md5": "b09f08c5b669f6ab5f3771366a424b3c",
             "objectName": "TDNufo",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 24374,
+            "name": "mov_general_media_birthday-live-2026-shro.usm",
+            "size": 1310194784,
+            "state": "ADD",
+            "md5": "2a61e5a1f4bdede55d6ef047ec4ab397",
+            "objectName": "I6k8a9",
             "uploadVersionId": 705100
         }
     ],
