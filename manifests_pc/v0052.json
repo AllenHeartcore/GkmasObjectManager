@@ -1,6 +1,6 @@
 {
     "revision": [
-        108,
+        110,
         52
     ],
     "assetBundleList": [
@@ -33762,6 +33762,66 @@
             "state": "ADD",
             "md5": "2439bdcc687d3b3bdb015f824eb2542f",
             "objectName": "jw2025",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28553,
+            "name": "img_notice_gasha_gasha-01120-continuous-001-banner-01-large-pre",
+            "size": 734542,
+            "crc": 1143016930,
+            "state": "ADD",
+            "md5": "afc327944a8359473a88b970bc77df37",
+            "objectName": "kJZu1O",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28554,
+            "name": "img_notice_gasha_gasha-01120-pickup-001-banner-01-large-pre",
+            "size": 864406,
+            "crc": 1813371158,
+            "state": "ADD",
+            "md5": "4fc4b6a48816350b611efeb1dc5d6786",
+            "objectName": "SqwN11",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28555,
+            "name": "img_notice_gasha_gasha-01120-select-pickup-001-banner-01-large-pre",
+            "size": 697447,
+            "crc": 2894493604,
+            "state": "ADD",
+            "md5": "372db065af7b1778241b7d192d2d94bb",
+            "objectName": "TGYlkU",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28556,
+            "name": "img_notice_gasha_gasha-200limit-select-pickup-003-banner-01-large-pre",
+            "size": 701784,
+            "crc": 272254975,
+            "state": "ADD",
+            "md5": "18d48c147c729a09624f38ae83a4da9a",
+            "objectName": "ynOF9P",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28557,
+            "name": "img_notice_notice-list_event_story_event-story-032-banner-pre",
+            "size": 927886,
+            "crc": 2167111338,
+            "state": "ADD",
+            "md5": "6c94833f2235c3ba8c7725b1f0a29373",
+            "objectName": "WvFfiQ",
+            "uploadVersionId": 705100
+        },
+        {
+            "id": 28558,
+            "name": "img_notice_gasha_gasha-01120-ssr-50-001-banner-01-large-pre",
+            "size": 876697,
+            "crc": 4188354782,
+            "state": "ADD",
+            "md5": "efd66f455870b1fc2dee8d676179f1dc",
+            "objectName": "TCG92g",
             "uploadVersionId": 705100
         }
     ],
