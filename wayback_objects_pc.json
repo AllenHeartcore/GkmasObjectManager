@@ -1,5 +1,5 @@
 {
-    "latest_version": "705100:0108",
+    "latest_version": "705100:0110",
     "assetBundleList": {
         "actor-shader.unity3d": [
             "705000:0009|DcXTz3|ab9940181896531b3d5468d5842e5662|1644148",
@@ -85591,6 +85591,18 @@
         "img_notice_gasha_gasha-01110-select-pickup-001.unity3d": [
             "705100:0100|cFnCZZ|4e26cc28d0d774be302944612984ec8e|3080602"
         ],
+        "img_notice_gasha_gasha-01120-continuous-001-banner-01-large-pre.unity3d": [
+            "705100:0110|kJZu1O|afc327944a8359473a88b970bc77df37|734542"
+        ],
+        "img_notice_gasha_gasha-01120-pickup-001-banner-01-large-pre.unity3d": [
+            "705100:0110|SqwN11|4fc4b6a48816350b611efeb1dc5d6786|864406"
+        ],
+        "img_notice_gasha_gasha-01120-select-pickup-001-banner-01-large-pre.unity3d": [
+            "705100:0110|TGYlkU|372db065af7b1778241b7d192d2d94bb|697447"
+        ],
+        "img_notice_gasha_gasha-01120-ssr-50-001-banner-01-large-pre.unity3d": [
+            "705100:0110|TCG92g|efd66f455870b1fc2dee8d676179f1dc|876697"
+        ],
         "img_notice_gasha_gasha-200limit-select-pickup-001-banner-01-large-pre.unity3d": [
             "705000:0164|9HoRTm|769ce3420a9783b2632f35187b19435f|640301",
             "705100:0014|cKIOgU|6aa9d7a8eb1a70f77250c29e14a6f703|640224"
@@ -85614,6 +85626,9 @@
         "img_notice_gasha_gasha-200limit-select-pickup-002.unity3d": [
             "705000:0239|NC4nkC|5fda82a056eb7ecbb83f840dad1b8a28|3000362",
             "705100:0014|62IwNY|0880f1eb7e45fcf0c120a574315fc50f|3000350"
+        ],
+        "img_notice_gasha_gasha-200limit-select-pickup-003-banner-01-large-pre.unity3d": [
+            "705100:0110|ynOF9P|18d48c147c729a09624f38ae83a4da9a|701784"
         ],
         "img_notice_gasha_gasha-fes-detail-001.unity3d": [
             "705000:0009|bCgzAd|95359b94b70bc38f6e882ddf4959cb64|2436856",
@@ -86643,6 +86658,9 @@
         ],
         "img_notice_notice-list_event_story_event-story-031-banner.unity3d": [
             "705100:0093|uOjJ3s|24adf2acac76c3ff6a2b1a29b47e1837|1088951"
+        ],
+        "img_notice_notice-list_event_story_event-story-032-banner-pre.unity3d": [
+            "705100:0110|WvFfiQ|6c94833f2235c3ba8c7725b1f0a29373|927886"
         ],
         "img_notice_notice-list_event_tour_tour-002-banner-pre.unity3d": [
             "705000:0104|lvqOCN|e06cc31944099eca6cc87daa9227c1ba|541037",
