@@ -1,5 +1,5 @@
 {
-    "latest_version": "705100:0110",
+    "latest_version": "705100:0112",
     "assetBundleList": {
         "actor-shader.unity3d": [
             "705000:0009|DcXTz3|ab9940181896531b3d5468d5842e5662|1644148",
@@ -2269,6 +2269,9 @@
         "env_3d_adv_consultingroom-00-00-noon.unity3d": [
             "705000:0009|2N8FPa|d3a993816956e90988dcc6d4c15c1e2c|6163876",
             "705100:0014|Vq5dvB|dad3aee06028ba53dd6231c24ab500e1|6612792"
+        ],
+        "env_3d_adv_corridor-00-00-evening.unity3d": [
+            "705100:0112|w1qq0X|f13f4835dd6d9688cd9d561dd7477da3|6285409"
         ],
         "env_3d_adv_corridor-00-00-night.unity3d": [
             "705000:0206|6RONF5|cf88cf815638825db52bf81631621637|6520044",
@@ -5105,6 +5108,9 @@
         "img_adv_still_dear_fktn_003-03.unity3d": [
             "705100:0053|9K54Vf|baa45c60c576b8a9caef815c5a593c18|2180323"
         ],
+        "img_adv_still_dear_fktn_004-00.unity3d": [
+            "705100:0112|jb6zhO|355585a751784391e60f5cd8e755f96c|1811451"
+        ],
         "img_adv_still_dear_hkne_001-00.unity3d": [
             "705100:0088|fHsC1e|8b53caa85f9f9b0ba8affef1c4191007|2247926"
         ],
@@ -6074,6 +6080,9 @@
         "img_cos_cmmn-cstm-0142_body.unity3d": [
             "705100:0047|QlyMN6|754add6ccc1ac5a2844f7f50136fbe00|84260"
         ],
+        "img_cos_cmmn-cstm-0196_body.unity3d": [
+            "705100:0112|jHFHq6|57c4b4163a46942b9a32c1af91b73a54|86582"
+        ],
         "img_cos_cmmn-trng-0002_body.unity3d": [
             "705000:0141|9wgFlk|e1a965a32fca226c34edaeca05eb6b68|52843",
             "705100:0014|3pZrw5|a997cc80d7c8894915b8bfaf45ff43ad|52768"
@@ -6398,6 +6407,12 @@
             "705000:0119|C9A1zt|9b857b1d08b7606df41630c670faa6e0|89557",
             "705100:0014|Rf6zkk|3e2b6ad818bedc3e22b0f4a30c9f2e8e|89486"
         ],
+        "img_cos_costume_head_fktn-cstm-0136_head.unity3d": [
+            "705100:0112|vxDdsU|1beefb47446525397a012eb75dd3adc7|105182"
+        ],
+        "img_cos_costume_head_fktn-cstm-0137_head.unity3d": [
+            "705100:0112|IZr346|b87d0a7613a74a1ead02fbdf100d74ca|104663"
+        ],
         "img_cos_costume_head_fktn-cstm-0138_head.unity3d": [
             "705100:0014|lE8ygo|d4cb86aafb79e93936f93e386260f8d0|99754"
         ],
@@ -6641,6 +6656,9 @@
         ],
         "img_cos_costume_head_hmsz-hair-0038_head.unity3d": [
             "705100:0045|djU4cx|54d7dd57ea1f1ed768ff7808e37977ca|86988"
+        ],
+        "img_cos_costume_head_hmsz-hair-0039_head.unity3d": [
+            "705100:0112|qw3Bii|65bfc88fa975ccfd446328773dafc8f0|93413"
         ],
         "img_cos_costume_head_hmsz-schl-0000_head.unity3d": [
             "705000:0045|ly60s2|36e849ef37c63eb580b81f613be17b7c|78150",
@@ -6989,6 +7007,12 @@
         "img_cos_costume_head_hume-cstm-0127_head.unity3d": [
             "705000:0194|YSvrO0|2c3ccbe251e4912fe449ac04c0b0e102|103137",
             "705100:0014|0v4kGd|0624b0464bc54bd4cf2106f774bb3b11|103059"
+        ],
+        "img_cos_costume_head_hume-cstm-0136_head.unity3d": [
+            "705100:0112|6128JA|795ba6da0b33d0e15bc2521382cacd7a|94547"
+        ],
+        "img_cos_costume_head_hume-cstm-0137_head.unity3d": [
+            "705100:0112|NvawyJ|2e99c693bde2723b5bc87b22ddb90bdd|95071"
         ],
         "img_cos_costume_head_hume-cstm-0138_head.unity3d": [
             "705100:0017|qIDhbX|932518bc7d4d6ff97b5aad3b2277e26d|103356"
@@ -7439,6 +7463,9 @@
         "img_cos_costume_head_kllj-hair-0038_head.unity3d": [
             "705100:0045|2nEShm|6332f2184de485c2adfd8e7265edab09|92634"
         ],
+        "img_cos_costume_head_kllj-hair-0039_head.unity3d": [
+            "705100:0112|54vItU|0d9630518f8fd84baf5492a0477becad|98455"
+        ],
         "img_cos_costume_head_kllj-schl-0000_head.unity3d": [
             "705000:0009|Yx25NO|d78bf27de5ee6e73891f52eda7ebb0f2|82089",
             "705100:0014|zTZRy1|0289d19d407661cb78e98f03628e7f2e|82031"
@@ -7687,6 +7714,9 @@
         ],
         "img_cos_costume_head_ssmk-hair-0038_head.unity3d": [
             "705100:0045|iP3siY|99b286aa5f54c02b761a240e19b98f66|107242"
+        ],
+        "img_cos_costume_head_ssmk-hair-0039_head.unity3d": [
+            "705100:0112|JHKNJh|7a7334261a9fb42c54b0f08defbc6efb|114304"
         ],
         "img_cos_costume_head_ssmk-schl-0000_head.unity3d": [
             "705000:0009|TnBmvO|82e93e1dace5c2838191aab4a66c3927|99045",
@@ -7953,6 +7983,12 @@
         "img_cos_fktn-cstm-0128_body.unity3d": [
             "705000:0194|rIwrgg|b59b2fe71993558269db5af3fb271055|105362",
             "705100:0014|QMcoyj|14827b0fa1878dd1b50e26e269a378eb|105281"
+        ],
+        "img_cos_fktn-cstm-0136_body.unity3d": [
+            "705100:0112|nnMvbi|5010e6ef767ccda2e3528bf23c49c78b|122562"
+        ],
+        "img_cos_fktn-cstm-0137_body.unity3d": [
+            "705100:0112|r4EByr|ecfcfcd4359275b9cc31730acb132855|122508"
         ],
         "img_cos_fktn-cstm-0138_body.unity3d": [
             "705100:0014|qO3KJ1|feda71f90881105aea3f076e45c9ff3b|136251"
@@ -8641,6 +8677,12 @@
         "img_cos_hume-cstm-0127_body.unity3d": [
             "705000:0194|nuEE1d|bb043cac52752d738f62dffa8790d124|117892",
             "705100:0014|ApiyzP|fca1cc672a22b50e5ab673fe6c178081|117837"
+        ],
+        "img_cos_hume-cstm-0136_body.unity3d": [
+            "705100:0112|aMAd2c|c9fe5f87c91387ae0177368991d93564|135200"
+        ],
+        "img_cos_hume-cstm-0137_body.unity3d": [
+            "705100:0112|IjZAzv|4542a54657666b94d3906a9d565ee2f4|133767"
         ],
         "img_cos_hume-cstm-0138_body.unity3d": [
             "705100:0017|gnIHGc|aa8e9495476040877cc1d3f740be4fb4|136987"
@@ -9739,6 +9781,9 @@
         "img_gasha_banner_gasha-00000-standard-004-logo.unity3d": [
             "705000:0158|5y07i2|8ead593518f1ed853a115d5a90b7e773|13988",
             "705100:0014|IWbQf7|06e62be1ab1fe602c4b63cdd04d73b7a|19753"
+        ],
+        "img_gasha_banner_gasha-00000-standard-005-logo.unity3d": [
+            "705100:0112|3czS2A|7254c4705d669637468080187184eab6|19764"
         ],
         "img_gasha_banner_gasha-00020-pickup-001-logo.unity3d": [
             "705000:0009|L85uPm|47d4b2b3baa143e7dfdb27857987e87a|29334",
@@ -12571,6 +12616,60 @@
         "img_gasha_banner_gasha-01110-wednesday-001-select-s.unity3d": [
             "705100:0100|eauSaf|d4815dec7bd40320b3af9b3c5979f46f|77014"
         ],
+        "img_gasha_banner_gasha-01120-continuous-001-logo.unity3d": [
+            "705100:0112|VfHJJK|54c12578069465fb74b823858a9fbbf2|31623"
+        ],
+        "img_gasha_banner_gasha-01120-continuous-001-select-m.unity3d": [
+            "705100:0112|MqFcv6|115882738f1bf75a4c7a1c5ece2f451d|131551"
+        ],
+        "img_gasha_banner_gasha-01120-continuous-001-select-s.unity3d": [
+            "705100:0112|Uve1bb|07b8d27886c705fe205944c876593e6d|78013"
+        ],
+        "img_gasha_banner_gasha-01120-pickup-001-logo.unity3d": [
+            "705100:0112|NIzdSM|769133e606f34be875093179cd0c5ab2|24917"
+        ],
+        "img_gasha_banner_gasha-01120-pickup-001-select-m.unity3d": [
+            "705100:0112|EkufFw|0816f6ed01a0d8e0e353a0422e005e63|138304"
+        ],
+        "img_gasha_banner_gasha-01120-pickup-001-select-s.unity3d": [
+            "705100:0112|hYgdvA|6ab1f7dbc38ac7ad009a700ccbe49a15|80992"
+        ],
+        "img_gasha_banner_gasha-01120-pickup-002-logo.unity3d": [
+            "705100:0112|qLEJZA|dd01dadadeac76239a2c2de4a4d51c17|24801"
+        ],
+        "img_gasha_banner_gasha-01120-pickup-002-select-m.unity3d": [
+            "705100:0112|9x3BYP|2c65b91226a5ff446e0131993eb8f8ab|138922"
+        ],
+        "img_gasha_banner_gasha-01120-pickup-002-select-s.unity3d": [
+            "705100:0112|Ga91kg|43af748a8030d7e4fa645c9e3a555246|81084"
+        ],
+        "img_gasha_banner_gasha-01120-select-pickup-001-logo.unity3d": [
+            "705100:0112|CApSRz|c22049b81c8faed951cfd21c5466b950|29945"
+        ],
+        "img_gasha_banner_gasha-01120-select-pickup-001-select-m.unity3d": [
+            "705100:0112|TO3A2P|0ec6fbbd49d75571f30bb7c6c22b4d46|133729"
+        ],
+        "img_gasha_banner_gasha-01120-select-pickup-001-select-s.unity3d": [
+            "705100:0112|dk8ANu|4c33e873400c9a1832b431ec342b5bb9|79570"
+        ],
+        "img_gasha_banner_gasha-01120-ssr-50-001-logo.unity3d": [
+            "705100:0112|kQTSzV|4ef8519df5bd84a2bdcbc4a63064bf49|24696"
+        ],
+        "img_gasha_banner_gasha-01120-ssr-50-001-select-m.unity3d": [
+            "705100:0112|KV8jtH|a453dc2deab3e87846ce53274f96ebaf|160058"
+        ],
+        "img_gasha_banner_gasha-01120-ssr-50-001-select-s.unity3d": [
+            "705100:0112|vcUBF6|accc31d8e6d6bdb30bce1abf72dcffa1|80360"
+        ],
+        "img_gasha_banner_gasha-01120-wednesday-001-logo.unity3d": [
+            "705100:0112|4lLGTo|83607401ba51b09bd8efe5634fcebfa8|21541"
+        ],
+        "img_gasha_banner_gasha-01120-wednesday-001-select-m.unity3d": [
+            "705100:0112|hbEO8S|34e44e149b7d111609b81a03faeb1abf|129336"
+        ],
+        "img_gasha_banner_gasha-01120-wednesday-001-select-s.unity3d": [
+            "705100:0112|KCcDEo|b25f9bb3868c5f0dbd35c179f98b8720|80103"
+        ],
         "img_gasha_banner_gasha-200limit-select-pickup-001-logo.unity3d": [
             "705000:0168|P84CoG|2e90b1eed16083097f7215c9996e6180|33363",
             "705100:0014|rystVs|4c71e7e1aed4beaff9db580fd80e0283|33304"
@@ -12595,6 +12694,15 @@
             "705000:0239|Fzp819|0e6fb47b704eb8c87ed24548577a0eb7|81173",
             "705100:0014|JioDVn|01b26aab60a0a0f3efbb5a2d7531519d|81104"
         ],
+        "img_gasha_banner_gasha-200limit-select-pickup-003-logo.unity3d": [
+            "705100:0112|80Le0W|4bd18e85842c5981bfae81f7e0ac4ba1|30690"
+        ],
+        "img_gasha_banner_gasha-200limit-select-pickup-003-select-m.unity3d": [
+            "705100:0112|Wrrm7U|9322ed6c20f57e5887bab000a6112a90|161485"
+        ],
+        "img_gasha_banner_gasha-200limit-select-pickup-003-select-s.unity3d": [
+            "705100:0112|2qKoxO|637652ae4b241de84d470b891eaaa98f|80951"
+        ],
         "img_gasha_banner_gasha-ticket-ssr-idol-2-select-logo.unity3d": [
             "705000:0051|C7rQ3y|d9b54e87f68beb3138915fe6a7b56492|32545",
             "705100:0014|Gnycx8|0bdaa1b6ab2bed1122cecc34afeece3c|32480"
@@ -12606,6 +12714,15 @@
         "img_gasha_banner_gasha-ticket-ssr-idol-2-select-s.unity3d": [
             "705000:0051|ORuSoW|ce7039906927721a3528dbbc40195e1e|80387",
             "705100:0014|u4TSqn|e0ca8c09658739246a97c24f40553304|80327"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-idol-livetour-270101-logo.unity3d": [
+            "705100:0112|jEdE1b|6f4b4894ee6a4d8722d8e0f61e409ac1|31734"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-idol-livetour-270101-select-m.unity3d": [
+            "705100:0112|jN6Lf4|cc177d6a99a443af874097814fcb7453|153502"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-idol-livetour-270101-select-s.unity3d": [
+            "705100:0112|RQ2BTU|927bed671aff8d73af51d970011a5622|78984"
         ],
         "img_gasha_banner_gasha-ticket-ssr-idol-seasons-260101-logo.unity3d": [
             "705000:0170|nB87FD|a4f69c6d1417cbd663e8acec5f1f46e7|31805",
@@ -12655,6 +12772,15 @@
             "705000:0141|JoiLUI|51e428e629f75660d56fec2c712144dc|80272",
             "705100:0014|pc7LFT|e394c8bfd5137626eac78404660b959c|80215"
         ],
+        "img_gasha_banner_gasha-ticket-ssr-idol-support-6-logo.unity3d": [
+            "705100:0112|DNJgIU|88a8a6fa8d29b88120bab8739b89b478|36021"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-idol-support-6-select-m.unity3d": [
+            "705100:0112|6lpUW0|c52491a8d6d28ff3843ec472bc2609a8|167327"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-idol-support-6-select-s.unity3d": [
+            "705100:0112|eDJarU|d0d621ec612f1113151337fa0df842a7|80528"
+        ],
         "img_gasha_banner_gasha-ticket-ssr-idol-support-seasons-2511-001-logo.unity3d": [
             "705000:0146|SNOCgY|9577eb1f9f36703357813f376cf997ff|34303",
             "705100:0014|JrVGPf|a13486a612c509c46b4a66853d5846c5|34241"
@@ -12670,6 +12796,15 @@
         "img_gasha_banner_gasha-ticket-ssr-support-2-logo.unity3d": [
             "705000:0062|GBmUf6|14e2eeb6f32771ce3346530e1807ef92|23957",
             "705100:0014|rErNgj|e1ce8772109243b9d483c5d59f5485c2|23886"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-support-livetour-270101-logo.unity3d": [
+            "705100:0112|PZe3t8|b6bd1b4aa2620d0aa44b43043b04b9c8|31901"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-support-livetour-270101-select-m.unity3d": [
+            "705100:0112|MaMwDE|db49dd2f8e7f8d2029d8624987a02ad6|155373"
+        ],
+        "img_gasha_banner_gasha-ticket-ssr-support-livetour-270101-select-s.unity3d": [
+            "705100:0112|Hq91V4|03359bad01c6a90e296b33b22b514e42|79012"
         ],
         "img_gasha_banner_gasha-ticket-ssr-support-seasons-260101-logo.unity3d": [
             "705000:0170|0X9TcP|9779dc278f41c52db05f558439aa5631|31860",
@@ -12917,9 +13052,15 @@
         "img_gasha_text_gasha-01070-ssr-support-001.unity3d": [
             "705100:0088|HozWbP|00c77abceeeeef8978eae1e9cf3df83f|63312"
         ],
+        "img_gasha_text_gasha-01120-continuous-001.unity3d": [
+            "705100:0112|F5zGPv|ad006936a10b32788696fbba532f10f5|52873"
+        ],
         "img_gasha_text_gasha-ticket-fes-001.unity3d": [
             "705000:0239|3A6wS9|2f4617786d91ad5a1bae871201742a74|59005",
             "705100:0014|JOiqGK|d4c49b62091d9f1d64c2736cad09ff8d|58947"
+        ],
+        "img_gasha_text_gasha-ticket-ssr-idol-livetour-270101.unity3d": [
+            "705100:0112|d57ykD|070a6faeecb30cdda278bfc92f6ab4fb|61874"
         ],
         "img_gasha_text_gasha-ticket-ssr-idol-seasons-260101.unity3d": [
             "705000:0170|XbOocp|78696562b458f693c5f3e432c1a9ca55|59844",
@@ -12928,6 +13069,9 @@
         "img_gasha_text_gasha-ticket-ssr-idol-seasons-260516.unity3d": [
             "705000:0239|fKkiWF|e6ca896446ac3fca7afe5f834f21996f|62849",
             "705100:0014|k6Rk5j|3b68c5c532e49c994bc7ab65b13c5260|62797"
+        ],
+        "img_gasha_text_gasha-ticket-ssr-support-livetour-270101.unity3d": [
+            "705100:0112|RZVKj8|34cf039833da62de881f30e9f9fd0af1|57497"
         ],
         "img_gasha_text_gasha-ticket-ssr-support-seasons-260101.unity3d": [
             "705000:0170|xlQzS8|9fcea8de2657d2ef3922074c0c5a40ec|55333",
@@ -16047,6 +16191,24 @@
             "705000:0119|53kDnS|7b7bf9157fab063185622b72840b37e1|180799",
             "705100:0014|lWB9Jq|7a936e459f3c31ac0d2af9bc4ffa3737|180728"
         ],
+        "img_general_achievement_fktn-3-018_001.unity3d": [
+            "705100:0112|MhNe2N|69de2ba14c3d29d555833366b134ef2e|195609"
+        ],
+        "img_general_achievement_fktn-3-018_002.unity3d": [
+            "705100:0112|PBUKby|6b36e1f17bb52d4927f2ec448b4bf9f0|187841"
+        ],
+        "img_general_achievement_fktn-3-018_003.unity3d": [
+            "705100:0112|5CNkEc|3e4c55030e4fe643d6fe94a396325c4d|212678"
+        ],
+        "img_general_achievement_fktn-3-018_004.unity3d": [
+            "705100:0112|oWbs1E|c575b9372eb0389de1de24d578f0f72f|180015"
+        ],
+        "img_general_achievement_fktn-3-018_005.unity3d": [
+            "705100:0112|amv0S5|3ee921eb2b02541c8e10a04ed1c65a4c|177078"
+        ],
+        "img_general_achievement_fktn-3-018_006.unity3d": [
+            "705100:0112|sDy34n|8ba322d5f39727dadd8abf5452960306|187330"
+        ],
         "img_general_achievement_fktn-3-019_001.unity3d": [
             "705100:0014|EIMq9u|1706f3f25e86392f514761ab4aae8647|202282"
         ],
@@ -17274,6 +17436,24 @@
         ],
         "img_general_achievement_hume-3-018_006.unity3d": [
             "705100:0017|OBBCjf|713a5291ac32b53401637e1d529ba0cb|187805"
+        ],
+        "img_general_achievement_hume-3-020_001.unity3d": [
+            "705100:0112|xrXdjn|ac87b51a1d27605f63bb91a28189f697|197470"
+        ],
+        "img_general_achievement_hume-3-020_002.unity3d": [
+            "705100:0112|fgP6GT|29f8d62649a466cee0a77038958cbdca|190403"
+        ],
+        "img_general_achievement_hume-3-020_003.unity3d": [
+            "705100:0112|TBLEMV|3c20ea1f0b926a1e0cc99d62828d5d2e|213527"
+        ],
+        "img_general_achievement_hume-3-020_004.unity3d": [
+            "705100:0112|SltXsv|238db4d3e7b7d96a2eca495156084ad9|181122"
+        ],
+        "img_general_achievement_hume-3-020_005.unity3d": [
+            "705100:0112|XmOxMg|c1c920f65c5abb9a24c6173638970df4|178045"
+        ],
+        "img_general_achievement_hume-3-020_006.unity3d": [
+            "705100:0112|nXFOSi|b2774f384396e69b50a533b0ec92269a|188271"
         ],
         "img_general_achievement_hume-3-022_001.unity3d": [
             "705100:0066|pKgj1Q|69902b3e0c5ea5198fd5541c845a0355|195597"
@@ -22291,6 +22471,42 @@
             "705000:0194|OuPY2v|3212aea6fafb8837231669d1874471d0|23595",
             "705100:0014|TpUKYh|2df5a6807aebaa20042ab798d3063370|23552"
         ],
+        "img_general_cidol-fktn-3-018_0-full.unity3d": [
+            "705100:0112|maKL2L|1a71f038ad64eda69c29bcabed876029|1765491"
+        ],
+        "img_general_cidol-fktn-3-018_0-thumb-gasha.unity3d": [
+            "705100:0112|OQw3t9|4ffcdf371a901ec6bfa6d1261f964658|117889"
+        ],
+        "img_general_cidol-fktn-3-018_0-thumb-landscape-large.unity3d": [
+            "705100:0112|85z4d0|0295a06ae7617466a04f5d2ef3e670e2|1779721"
+        ],
+        "img_general_cidol-fktn-3-018_0-thumb-landscape.unity3d": [
+            "705100:0112|kDrJ2F|7189e0fa3920b2098ad8aefea11d92de|44266"
+        ],
+        "img_general_cidol-fktn-3-018_0-thumb-portrait.unity3d": [
+            "705100:0112|xU3eEy|cf581a412c32ce23222abf22fcbaf274|76430"
+        ],
+        "img_general_cidol-fktn-3-018_0-thumb-square.unity3d": [
+            "705100:0112|BAYAKX|a59062a5dc1c08d19469100e1b8d31aa|23148"
+        ],
+        "img_general_cidol-fktn-3-018_1-full.unity3d": [
+            "705100:0112|9oLRXQ|008e80e7093b965ec6ae91c8209b4d2d|2401489"
+        ],
+        "img_general_cidol-fktn-3-018_1-thumb-gasha.unity3d": [
+            "705100:0112|k0OGFM|6860b09347cee1a6a9e90a6411b4b083|133646"
+        ],
+        "img_general_cidol-fktn-3-018_1-thumb-landscape-large.unity3d": [
+            "705100:0112|JaSDqv|d98354e46ca00b15a0be3f9ea8c183a9|2131564"
+        ],
+        "img_general_cidol-fktn-3-018_1-thumb-landscape.unity3d": [
+            "705100:0112|J3IcYn|84eed5488d1e9282824f50419f52822a|44524"
+        ],
+        "img_general_cidol-fktn-3-018_1-thumb-portrait.unity3d": [
+            "705100:0112|C9bqod|25c259240e18e038edd29404a6fe2459|82850"
+        ],
+        "img_general_cidol-fktn-3-018_1-thumb-square.unity3d": [
+            "705100:0112|V5OASU|1ff6075d10568dc7592175b13694e496|23401"
+        ],
         "img_general_cidol-fktn-3-019_0-full.unity3d": [
             "705100:0014|jWmYte|ab693422e85d854bf5e8ce6e70dadbf5|2414565"
         ],
@@ -26981,6 +27197,42 @@
         ],
         "img_general_cidol-hume-3-018_1-thumb-square.unity3d": [
             "705100:0017|LsF5WF|59aa2b66344c68627927a52fab0613a0|23686"
+        ],
+        "img_general_cidol-hume-3-020_0-full.unity3d": [
+            "705100:0112|hIgzyH|6a7e432e6b79f8dad059b09ca80925a9|1758114"
+        ],
+        "img_general_cidol-hume-3-020_0-thumb-gasha.unity3d": [
+            "705100:0112|swjHYP|d3e2d5531ad5dcd5bfc0ab0ee49cf15d|120665"
+        ],
+        "img_general_cidol-hume-3-020_0-thumb-landscape-large.unity3d": [
+            "705100:0112|jDVeH8|79639e0cb5cc900036d8810e2f896688|1962348"
+        ],
+        "img_general_cidol-hume-3-020_0-thumb-landscape.unity3d": [
+            "705100:0112|ZYIVMS|524315b42537730d98700f084b7c6603|44054"
+        ],
+        "img_general_cidol-hume-3-020_0-thumb-portrait.unity3d": [
+            "705100:0112|1rRpFF|635462080e20fd46c475f134ba78a540|81092"
+        ],
+        "img_general_cidol-hume-3-020_0-thumb-square.unity3d": [
+            "705100:0112|kzovn6|5c84b50165ee1e04c791cab15d4aeb00|23584"
+        ],
+        "img_general_cidol-hume-3-020_1-full.unity3d": [
+            "705100:0112|40Ml19|da50a954730e70f2a7aebfe4d1d2099f|2420663"
+        ],
+        "img_general_cidol-hume-3-020_1-thumb-gasha.unity3d": [
+            "705100:0112|OWUYqP|5bb7293b1db0a9ec1d44407fcce7af71|137350"
+        ],
+        "img_general_cidol-hume-3-020_1-thumb-landscape-large.unity3d": [
+            "705100:0112|th9y63|406139e0b24a6e680ec92385ec139973|2076735"
+        ],
+        "img_general_cidol-hume-3-020_1-thumb-landscape.unity3d": [
+            "705100:0112|GOk2ef|ae56bc25880a75291ff54887a16727ac|44907"
+        ],
+        "img_general_cidol-hume-3-020_1-thumb-portrait.unity3d": [
+            "705100:0112|C4NGpg|1a29672c231703dbd5fbf5eedeb5aa7f|86528"
+        ],
+        "img_general_cidol-hume-3-020_1-thumb-square.unity3d": [
+            "705100:0112|chbIkQ|795c0591d6ed3d0ef5e208fd5ab31809|23799"
         ],
         "img_general_cidol-hume-3-021_0-full.unity3d": [
             "705100:0039|fW9AdH|5206521a6b56cdbbeb0d6277d886e80c|2001192"
@@ -35368,6 +35620,24 @@
         "img_general_comic4_0183.unity3d": [
             "705100:0100|pJYSzl|4ef7a5a5e1e22b4bec464651efeb8a51|491145"
         ],
+        "img_general_comic4_0184-thumb.unity3d": [
+            "705100:0112|dow7Ys|a923d0fe045ca1b5979e288e16dd30be|54195"
+        ],
+        "img_general_comic4_0184.unity3d": [
+            "705100:0112|nC6CPN|0c47999349d0fb983f2f448760b3b982|476018"
+        ],
+        "img_general_comic4_0185-thumb.unity3d": [
+            "705100:0112|AQg8Eg|754dee8145e7a473c8978c1a80cada69|47726"
+        ],
+        "img_general_comic4_0185.unity3d": [
+            "705100:0112|7eq131|3798eff1eba0dfd8c7558c8f1ff9df41|465528"
+        ],
+        "img_general_comic4_0186-thumb.unity3d": [
+            "705100:0112|x9Icy5|bb6fd4b7b5d587da8cc3e6616eb2aa5c|54020"
+        ],
+        "img_general_comic4_0186.unity3d": [
+            "705100:0112|PwNN2a|cd59b393d628d73cc602f93edb6c4f9a|384705"
+        ],
         "img_general_comic4_radio-0000-thumb.unity3d": [
             "705000:0065|Du9mFC|41d5563e2752793fcd4cd556a2f824be|49077",
             "705100:0014|7OdSzz|17d9ca665c87b87b4b0118d94fb11281|49002"
@@ -38481,6 +38751,15 @@
         "img_general_csprt-3-0118_thumb-square.unity3d": [
             "705100:0100|5rMg0G|616c07c366827de496a9ece8804e19ca|23629"
         ],
+        "img_general_csprt-3-0119_full.unity3d": [
+            "705100:0112|y2J4JD|29c9abe8628578a0e10ceda3a6054242|2392563"
+        ],
+        "img_general_csprt-3-0119_thumb-landscape.unity3d": [
+            "705100:0112|hShwzw|a1ac6c753eebe4b15670604d9b04b45a|45391"
+        ],
+        "img_general_csprt-3-0119_thumb-square.unity3d": [
+            "705100:0112|QH1Ib2|c7de359e7f20f4220091869a28d3e5d7|23749"
+        ],
         "img_general_csprt-3-0122_full.unity3d": [
             "705100:0083|gbSj6E|b07a1ad3a73f9871bbc8919ba2e825fc|2589891"
         ],
@@ -38489,6 +38768,15 @@
         ],
         "img_general_csprt-3-0122_thumb-square.unity3d": [
             "705100:0083|BmNmGR|01526cd65a2194fdb56f6a88ffbd1b43|23804"
+        ],
+        "img_general_csprt-3-0137_full.unity3d": [
+            "705100:0112|eWNhoO|4f6fc301f35168e390dcc9672e3fb115|2530562"
+        ],
+        "img_general_csprt-3-0137_thumb-landscape.unity3d": [
+            "705100:0112|C7Ipc6|83585a6703a7c23bf2e311e0df11d4a0|45723"
+        ],
+        "img_general_csprt-3-0137_thumb-square.unity3d": [
+            "705100:0112|h3u5FI|60a349d83f09f9c857b4377e7298f154|23788"
         ],
         "img_general_cstm-pitem_01-1-001.unity3d": [
             "705000:0239|9kjKwG|8f905d4a19850c3e3ff34d54b9c6058f|382395",
@@ -39787,6 +40075,18 @@
         "img_general_event_panel_event-panel-mission-013-circle.unity3d": [
             "705100:0088|ZuIuky|1d6f9f20b3360972237936fd69ce881c|22413"
         ],
+        "img_general_event_panel_event-panel-mission-014-banner.unity3d": [
+            "705100:0112|oIaRzW|ecb5760be9918d3bddd802202ed4962c|249858"
+        ],
+        "img_general_event_panel_event-panel-mission-014-bg-01.unity3d": [
+            "705100:0112|dRUrBf|003837ddeca16f9bcc8af035aa216036|826268"
+        ],
+        "img_general_event_panel_event-panel-mission-014-circle.unity3d": [
+            "705100:0112|d2vYUu|d6ff92949fa2922b94d8f297918355e3|21669"
+        ],
+        "img_general_event_panel_event-panel-mission-014-reward-01.unity3d": [
+            "705100:0112|uGIy32|37f701b983b188dd83157a7d5c7b153c|481640"
+        ],
         "img_general_event_panel_evnet-dearness-mission-001-reward-01.unity3d": [
             "705000:0068|d3n4oi|d80cef7c1f936f613fd942687299757a|372391",
             "705100:0014|k5Q9de|836d9b0a47b36031be28303a6b6a6001|372361"
@@ -40219,6 +40519,24 @@
         "img_general_event_story_event-story-031-story-banner.unity3d": [
             "705100:0093|bcktLg|728cb7d17633fde46e4d3292431fab55|85327"
         ],
+        "img_general_event_story_event-story-032-banner.unity3d": [
+            "705100:0112|Bpqo2G|fcdf330b3e822b40c41c2dc22480bfd4|282351"
+        ],
+        "img_general_event_story_event-story-032-circle.unity3d": [
+            "705100:0112|IrSDUb|22f9bce596f6f140f7cf6cc96e9c584d|22932"
+        ],
+        "img_general_event_story_event-story-032-header.unity3d": [
+            "705100:0112|FWfimr|3386298cba63fa2b47ed4f7b1215dcac|1216769"
+        ],
+        "img_general_event_story_event-story-032-logo.unity3d": [
+            "705100:0112|MUEGyK|e71cb474579bf3eed28439b2e212ed3f|83746"
+        ],
+        "img_general_event_story_event-story-032-reward-banner.unity3d": [
+            "705100:0112|8V0YO3|3f3435d088f8aaa4cf4e3f75c9d88fce|131229"
+        ],
+        "img_general_event_story_event-story-032-story-banner.unity3d": [
+            "705100:0112|JTuBET|96335e5459857e9be3cf93654177964e|76122"
+        ],
         "img_general_event_tops_tops-001-header.unity3d": [
             "705100:0100|KPseaZ|d9e2c0a5a81614d403ff829486c19d55|1200026"
         ],
@@ -40601,6 +40919,9 @@
         "img_general_exchange_select-list_event_story-event-031.unity3d": [
             "705100:0093|Hi6x6Q|d36b2e695a69b3e5a64a0828caf9e5ed|84029"
         ],
+        "img_general_exchange_select-list_event_story-event-032.unity3d": [
+            "705100:0112|yFu3Ik|07ac94b5fbefa1fd507cc8ecab66334f|85175"
+        ],
         "img_general_exchange_select-list_event_story_event-001.unity3d": [
             "705000:0009|rqS600|2fc08093e9d238f54c21c08dd6f0e144|80365",
             "705100:0014|5POIdZ|8862e83408db4652ddeb9813ccb1631f|80294"
@@ -40654,6 +40975,12 @@
         "img_general_exchange_select-list_gasha-200limit-02.unity3d": [
             "705000:0239|Z5nQ3A|fc2026223213af7fd656b4c834d86147|27549",
             "705100:0014|YN8DCn|adbc577deaacaacb888f1dece18e4e1e|27480"
+        ],
+        "img_general_exchange_select-list_gasha-200limit-03.unity3d": [
+            "705100:0112|MHlyOS|dc9c5afed275fd95e86e6a9f2d92f09e|27696"
+        ],
+        "img_general_exchange_select-list_gasha-200limit-bg-03.unity3d": [
+            "705100:0112|iNyNwu|0092febb6778cebde19543b03118c449|766421"
         ],
         "img_general_exchange_select-list_hif-exchange-campaign-01.unity3d": [
             "705000:0221|15DMZG|540725463b06c84d5365c3c5e92044ca|73818",
@@ -40752,6 +41079,9 @@
         "img_general_gasha_bg_gasha_gasha-01110-select-pickup-001.unity3d": [
             "705100:0100|Pamy3z|7b250f2de2a61c03b12399dd86461058|2085993"
         ],
+        "img_general_gasha_bg_gasha_gasha-01120-continuous-001.unity3d": [
+            "705100:0112|3NRI6Y|dae56170b2ad4d29468f0f77668932a7|1312479"
+        ],
         "img_general_gasha_bg_gasha_gasha-free-10-003.unity3d": [
             "705000:0009|2ylc9L|8b56139801b89e34f27d3752e0485e08|1261647",
             "705100:0014|yJWwge|1941cc20f5f7554b91e8c30f988888d9|1261548"
@@ -40810,6 +41140,9 @@
         "img_general_gasha_bg_gasha_select-loginbonus-004.unity3d": [
             "705100:0088|MkTcMu|26fb7fb6f6bc8821628f11003d210fd9|764791"
         ],
+        "img_general_gasha_bg_gasha_ssr-50-livetour-261226-001.unity3d": [
+            "705100:0112|wSPQxV|f476b8bdffac69233ca7332aa5bc582a|990607"
+        ],
         "img_general_gasha_bg_gasha_ssr-idol-1-point-5-anniversary.unity3d": [
             "705000:0141|LgWTt1|1d6167463b2cd9133f2c02460f37b412|1736716",
             "705000:0142|guWc40|266ddfa70a8be3c6a0f8419c631698d1|1734986",
@@ -40826,6 +41159,9 @@
         "img_general_gasha_bg_gasha_ssr-idol-2nd-anniversary.unity3d": [
             "705000:0239|P8n47K|3b473cce30ab7ccfded42e20016299bf|1753106",
             "705100:0014|sQRRVO|996b5c603b8750e906c4ca5e23e0a606|1752982"
+        ],
+        "img_general_gasha_bg_gasha_ssr-idol-livetour-only-01.unity3d": [
+            "705100:0112|PF3rnx|fe4e8df2551805e2979c10739b9c95f7|1637397"
         ],
         "img_general_gasha_bg_gasha_ssr-idol-season-only-01.unity3d": [
             "705000:0170|NtAZcW|fc523802c326723fde6572f2a1dcf504|1718988",
@@ -40847,6 +41183,9 @@
         "img_general_gasha_bg_gasha_ssr-support-2-point-5-anniversary-002.unity3d": [
             "705100:0088|426NNd|018f22ca0775411f307027630f4b3784|1528690",
             "705100:0089|P23Ywq|f263dd8758420b48290539d8bc981fa3|1512077"
+        ],
+        "img_general_gasha_bg_gasha_ssr-support-livetour-only-01.unity3d": [
+            "705100:0112|rpo8fx|f0dcf84714057f540d7046d58a4eb604|1532376"
         ],
         "img_general_gasha_bg_gasha_ssr-support-season-only-01.unity3d": [
             "705000:0170|xlpZCG|3bcd18fbff41aa38658aeef340936fc0|1534520",
@@ -40919,6 +41258,9 @@
         ],
         "img_general_gasha_bg_gasha_wednesday-016.unity3d": [
             "705100:0100|O9PtRn|e7df79735532e107afc47e60ae3a2f29|1278788"
+        ],
+        "img_general_gasha_bg_gasha_wednesday-017.unity3d": [
+            "705100:0112|BKsBIk|59ca281bba3c9e212106f69d20a653ce|1328895"
         ],
         "img_general_gasha_fullname_amao.unity3d": [
             "705000:0009|mrjEFq|d1f82e0f8d7c5f23f698b6bea4571115|52450",
@@ -41218,6 +41560,9 @@
         "img_general_home_campaign_produce-week-013-01.unity3d": [
             "705100:0053|0ZwQ8r|4d365136f0846c04bb0f43003876a86f|34993"
         ],
+        "img_general_home_campaign_produce-week-014-01.unity3d": [
+            "705100:0112|UaFX4G|f6ea6e6e85ba7c84eabb5b6871c6b798|35540"
+        ],
         "img_general_home_campaign_producerranking-add-000.unity3d": [
             "705000:0119|cp0h0p|d9680398c1d648e2cf945838d0c96f02|40808",
             "705100:0014|mZd59S|b1c030e90474936420d0a50b83a317b7|40735"
@@ -41251,6 +41596,12 @@
         ],
         "img_general_home_campaign_summer-001-02.unity3d": [
             "705100:0034|nYmLUt|786305f1145d465b84606795107761af|43042"
+        ],
+        "img_general_home_campaign_tvcm-001-01.unity3d": [
+            "705100:0112|OUEbKa|717b72272071bf771e9f9761fa0c6926|41986"
+        ],
+        "img_general_home_campaign_tvcm-001-02.unity3d": [
+            "705100:0112|HxOFtP|551a07ee072c5dc2a2bcf16031167f38|42661"
         ],
         "img_general_home_event-box-story-007.unity3d": [
             "705000:0009|FUydjh|dec31575a3f4c9ab510d765d1be42501|39126",
@@ -41453,6 +41804,9 @@
         "img_general_home_event_event-story-031.unity3d": [
             "705100:0093|gHjsdk|95a9ffffef972fb60b1635a651d8f72a|42656"
         ],
+        "img_general_home_event_event-story-032.unity3d": [
+            "705100:0112|Z1ZMPW|220aad1f1d88d1cfc92d103f8efac14a|36282"
+        ],
         "img_general_home_event_hif-exchange-campaign-01.unity3d": [
             "705000:0221|HnepDg|0ebc985fd0b8afc095dd5ec607605b0e|40187",
             "705100:0014|STGSNr|cb9443e144174f6722c8b590f430e207|29949"
@@ -41552,6 +41906,9 @@
         ],
         "img_general_home_event_panel-mission-013.unity3d": [
             "705100:0088|V96nAR|d8ccc88387a823b718539590e55887d4|41727"
+        ],
+        "img_general_home_event_panel-mission-014.unity3d": [
+            "705100:0112|3Ci3n3|71c9e0ba74a1488b1ae23fcfef1000eb|40613"
         ],
         "img_general_home_event_tour_tour-002.unity3d": [
             "705000:0104|8iFeSw|cf3a0fe1cbb01a321ddfb2093dea9aac|36141",
@@ -42266,6 +42623,18 @@
         "img_general_home_gasha_gasha-01110-select-pickup-001.unity3d": [
             "705100:0100|sLx2Qq|c17c0b0e4b2e0b44df3f0734f8866e69|42823"
         ],
+        "img_general_home_gasha_gasha-01120-continuous-001.unity3d": [
+            "705100:0112|Fgu2pP|821c00abc4f17dd488bbb9e8709652e3|36851"
+        ],
+        "img_general_home_gasha_gasha-01120-pickup-001.unity3d": [
+            "705100:0112|YkUlbF|8800db997760fcb4095d740540b88e2f|41802"
+        ],
+        "img_general_home_gasha_gasha-01120-select-pickup-001.unity3d": [
+            "705100:0112|ocA2Tw|72cbbd9a12a39d78ab4e473103874011|36239"
+        ],
+        "img_general_home_gasha_gasha-01120-ssr-50-001.unity3d": [
+            "705100:0112|76ue5f|6a45f1819d7f2d407afde46d47101857|40098"
+        ],
         "img_general_home_gasha_gasha-200limit-select-pickup-001.unity3d": [
             "705000:0168|O5RNTj|02a5ac121f5a18399c40c2743b719540|41702",
             "705100:0014|zfV6LZ|a3f92828b1a245503a8b2e217b3e3560|41631"
@@ -42273,6 +42642,9 @@
         "img_general_home_gasha_gasha-200limit-select-pickup-002.unity3d": [
             "705000:0239|5ZkR3l|25059d920aa9496d2d64194975f5ef04|40843",
             "705100:0014|cR3eAV|4311d72af3ffefa96c785d4078ed25a1|40770"
+        ],
+        "img_general_home_gasha_gasha-200limit-select-pickup-003.unity3d": [
+            "705100:0112|z8aN5u|b32494be84216397ce2ba900a1e56790|41650"
         ],
         "img_general_home_gasha_gasha-free-10-001.unity3d": [
             "705000:0009|s4P9ZW|1fea6f4497e540e99d818f174a56aca0|39434",
@@ -42392,6 +42764,9 @@
         ],
         "img_general_home_shop_costume_item-0076.unity3d": [
             "705100:0088|OFGuKu|4e8b7f1054b7e99d4a59b29d66912a2a|40799"
+        ],
+        "img_general_home_shop_costume_item-0078.unity3d": [
+            "705100:0112|BJ21MM|8133a1595cad52d8b8ae1ddd6fe81e05|35984"
         ],
         "img_general_home_shop_jewel_item-0008-banner-01.unity3d": [
             "705000:0009|epBXT2|07f881e7e463dbf6f15782f2b7d48262|37207",
@@ -42534,6 +42909,12 @@
         ],
         "img_general_home_shop_pack_item-0075.unity3d": [
             "705100:0083|5jj5BT|e897a4b6184eec2603463b34c0cf5f95|36086"
+        ],
+        "img_general_home_shop_pack_item-0076.unity3d": [
+            "705100:0112|xK9zDb|ca882140ddad945aa3c19d198f7f8865|37720"
+        ],
+        "img_general_home_shop_pack_item-0078.unity3d": [
+            "705100:0112|XPsh2T|14007925805b451f6aac21f67f229012|40995"
         ],
         "img_general_home_shop_pack_trng-0002.unity3d": [
             "705000:0110|0hGKWX|a976df70edef7d6972d02f7873b83ec3|41019",
@@ -49665,6 +50046,9 @@
             "705000:0210|pPYLtO|6614dd837ca200b4f1181619096103d3|52762",
             "705100:0014|3VpmG5|1d7a17208ef0465fcc5486297b94c2ec|52694"
         ],
+        "img_general_item_event-everyday-008-exchange.unity3d": [
+            "705100:0112|dg3Bgc|af4a7c57d1eff91398cb2c22b4c06272|40513"
+        ],
         "img_general_item_event-exchange-trophy.unity3d": [
             "705000:0009|ZwZFEG|d3afd0841e8824f0c6f083c4d9d00119|47216",
             "705100:0014|RBXVtV|4bea49dc3855f0a73374a04d21747d4e|47143"
@@ -49860,6 +50244,9 @@
             "705000:0009|ViTJI7|861c7294567adcdd73d276ab6db618e6|31091",
             "705100:0014|UXTHdg|90d802ba0561cafa94bb2f2e5a537c39|31018"
         ],
+        "img_general_item_gacha-coin-tvcm-001.unity3d": [
+            "705100:0112|PCxEW0|5ff6e5dfe31aa7b892ebfc78102e1258|57094"
+        ],
         "img_general_item_gacha-ticket-200limit-10-2025-01.unity3d": [
             "705000:0168|lOnmPd|1fa9442e211a7000c0a251a269062b98|38698",
             "705100:0014|dEM6t2|02ea8e5d27cf201520fa5bbcae043f9d|38632"
@@ -49937,6 +50324,9 @@
         "img_general_item_gacha-ticket-ssr-11.unity3d": [
             "705100:0030|bxMpQW|ad5a7901b9f48481903deaa54ebb72fd|36978"
         ],
+        "img_general_item_gacha-ticket-ssr-13.unity3d": [
+            "705100:0112|uno3gA|1a74e59a134b91b24ffc708383cc6ba2|43402"
+        ],
         "img_general_item_gacha-ticket-ssr-2.unity3d": [
             "705000:0009|8oPGHr|15ba2f8395adf9993c9f283dee120bfa|36362",
             "705100:0014|KaMIq5|327716865626093a7d3727fcf5e03afa|36292"
@@ -49973,9 +50363,15 @@
             "705000:0146|6M4Vz9|42eb5853d619c66e921c31eed45d12f6|37262",
             "705100:0014|j52rn6|699692cbb722a5cc700c76714730a863|37197"
         ],
+        "img_general_item_gacha-ticket-ssr-idol-livetouronly-01.unity3d": [
+            "705100:0112|ibzhhT|65032eb29f7178747c50a3e7f8267240|37388"
+        ],
         "img_general_item_gacha-ticket-ssr-idol-seasononly-01.unity3d": [
             "705000:0170|SI05ua|9399bab079a56fb8e4a9e4b45ef0499a|39208",
             "705100:0014|VWUojA|a2e59376b53959575adffbb5fbc4cac6|39146"
+        ],
+        "img_general_item_gacha-ticket-ssr-supportcard-livetouronly-01.unity3d": [
+            "705100:0112|LA3UG7|c28c1e59c3827fe9b7a0cb0b65a420a7|39624"
         ],
         "img_general_item_gacha-ticket-ssr-supportcard-seasononly-01.unity3d": [
             "705000:0170|hNhmv3|ec06cb84c1d9648001ebd0da11a706c0|40614",
@@ -50063,6 +50459,9 @@
         "img_general_item_gasha-ticket-200limit-10-2026-01.unity3d": [
             "705000:0239|YT0xfN|c1479234026feffb2cbf7a0d8c23215a|39105",
             "705100:0014|J6tEKE|c2efae114c335eb39e4f49a7f1f97d0c|39039"
+        ],
+        "img_general_item_gasha-ticket-200limit-10-2027-01.unity3d": [
+            "705100:0112|S6gywk|6cdf4ce1cb34ea1aa44029b41ec24296|1163648"
         ],
         "img_general_item_gasha-ticket-free-nor-10-2024-01.unity3d": [
             "705000:0009|5bykDL|4a6e82dc8d3912290665e5c1a6a70e9e|54279",
@@ -50566,6 +50965,12 @@
         "img_general_live_music-all-fktn-016_a-before.unity3d": [
             "705100:0053|27vlf9|fedcb4d3dc94c61caba7372ec86a12a9|43256"
         ],
+        "img_general_live_music-all-fktn-016_a.unity3d": [
+            "705100:0112|xptuKh|05092d629344aa4a1454a6c53f32c955|43707"
+        ],
+        "img_general_live_music-all-fktn-016_true-end.unity3d": [
+            "705100:0112|5jAJyd|170e54dd75c09d3df826628b855f4211|620931"
+        ],
         "img_general_live_music-all-fktn-017_true-end.unity3d": [
             "705100:0014|s4dMuk|03427646fd6f5976b8ebb3e65b28fd2b|624096"
         ],
@@ -50950,6 +51355,12 @@
         ],
         "img_general_live_music-all-hume-016_a-before.unity3d": [
             "705100:0028|iPB0Kg|80471b5e44a5d31adfb28d57d62baf1a|43635"
+        ],
+        "img_general_live_music-all-hume-016_a.unity3d": [
+            "705100:0112|nOk8a6|0ceb476cd03f8f2d35bcff4e166bbea1|43817"
+        ],
+        "img_general_live_music-all-hume-016_true-end.unity3d": [
+            "705100:0112|y4ec6I|19db6c57ca26bb2e97317c40ff851a3c|625641"
         ],
         "img_general_live_music-all-hume-017_true-end.unity3d": [
             "705100:0017|uR4oiK|c919e7af0cd0ca0588f7e60d6f17741b|623534"
@@ -52396,6 +52807,12 @@
         ],
         "img_general_meishi_base_event-story-031-thumb.unity3d": [
             "705100:0093|Scey82|6d2540398dbe4a84a8eee973be0dabaa|47539"
+        ],
+        "img_general_meishi_base_event-story-032-full.unity3d": [
+            "705100:0112|6Tfy4v|9455d7f15fbd6df1af0de43dab7c4055|2466907"
+        ],
+        "img_general_meishi_base_event-story-032-thumb.unity3d": [
+            "705100:0112|cDZwxr|d359196c41e524557b4baae545b566c2|47518"
         ],
         "img_general_meishi_base_first-live-01-full.unity3d": [
             "705000:0009|3yOGad|58f4830607b9c735baaafafe63a2c6a3|1073137",
@@ -62601,6 +63018,9 @@
         "img_general_missionpass_header_032.unity3d": [
             "705100:0093|vLXd3Y|61d894b516afed9deda04aac2acf9db4|362482"
         ],
+        "img_general_missionpass_header_033.unity3d": [
+            "705100:0112|DQoaUP|cbb9fa7226aa181beaed7bebd1d0f74b|340882"
+        ],
         "img_general_music_jacket_all-001-inst.unity3d": [
             "705000:0045|c7NwxW|ef9d0ad583ae2163753e1e706fa1dc93|1015650",
             "705100:0014|BrFjbu|e85cae3997a7ff39c691ca8677fdfd67|1015596"
@@ -62860,6 +63280,9 @@
         "img_general_music_jacket_all-fktn-014.unity3d": [
             "705000:0194|0PXZNI|4a7568aeecc78f99d1e5ef26f8f75aa2|1165839",
             "705100:0014|pbJd1h|1484052e47cc55b40ab895f970723149|1165758"
+        ],
+        "img_general_music_jacket_all-fktn-016.unity3d": [
+            "705100:0112|WS3pZV|07fc650df0bbad7afeea907fb847af30|1101263"
         ],
         "img_general_music_jacket_all-fktn-017.unity3d": [
             "705100:0014|Dlgtg0|39e15ad3b59d12e76f2dfc4a61d0b4bf|1186175"
@@ -63137,6 +63560,9 @@
         "img_general_music_jacket_all-hume-014.unity3d": [
             "705000:0194|eN3ntd|545c8f45c303bdb48d5fcf1fcbf9e526|1179896",
             "705100:0014|NaQzCb|504a12ae0975ca304592fa1fc36d75ac|1179814"
+        ],
+        "img_general_music_jacket_all-hume-016.unity3d": [
+            "705100:0112|9e2eW9|2900284f5bce482bdea5356f6349692b|1103998"
         ],
         "img_general_music_jacket_all-hume-017.unity3d": [
             "705100:0017|ZhKG2w|f8a6aed26b934abca1765bd7def5983a|1229441"
@@ -66275,8 +66701,14 @@
             "705000:0202|mg0d27|5f15992a1d5b0529e130137ccae87262|217663",
             "705100:0014|7dZFZz|72e278146364d0f52cb8122f50840d40|217597"
         ],
+        "img_general_pitem_3-331.unity3d": [
+            "705100:0112|2Q4TJy|d6958251b037cf86c82a5adfcc7caed9|184638"
+        ],
         "img_general_pitem_3-334.unity3d": [
             "705100:0078|E48aGY|d1defd54642fdab2897e280dbe0c1505|183410"
+        ],
+        "img_general_pitem_3-335.unity3d": [
+            "705100:0112|72ySYH|33628ba598d25749cec82523076a5a6e|220735"
         ],
         "img_general_pitem_3-336.unity3d": [
             "705100:0078|KE4ftm|d1d0c68a7d544424a22b8a22cd9411f7|282121"
@@ -66350,6 +66782,9 @@
         "img_general_pitem_3-359.unity3d": [
             "705100:0100|XSxdKH|a1a278d576a841c771a0668825a8c2ce|306640"
         ],
+        "img_general_pitem_3-360.unity3d": [
+            "705100:0112|cVgvDX|21f5d2fbf8bbd2ba0373d0da064a4fb6|339582"
+        ],
         "img_general_pitem_3-362.unity3d": [
             "705100:0083|zGPNZ9|af470a879637ba00d001f49d045590ee|725139"
         ],
@@ -66400,6 +66835,9 @@
         ],
         "img_general_pitem_3-430.unity3d": [
             "705100:0100|mHC2oW|572e2a907c040a8de88f3a1c7c452bb0|47370"
+        ],
+        "img_general_pitem_3-432.unity3d": [
+            "705100:0112|ydi5Jl|69730d702d9672c3cb7f0c317d99a620|431140"
         ],
         "img_general_produce_hif-mission-banner-01.unity3d": [
             "705000:0239|YLQrRv|d7df8fdb52eb9344194835cab66dde9c|27340",
@@ -67211,6 +67649,9 @@
         "img_general_shop_coin-gasha_summer-001.unity3d": [
             "705100:0034|ehLiUh|3957283cf4a964391db99292ec92e0bf|246089"
         ],
+        "img_general_shop_coin-gasha_tvcm-001.unity3d": [
+            "705100:0112|TO2u1G|3fe434793c8952c3c88aba46ba313233|435731"
+        ],
         "img_general_shop_costume_0001-small.unity3d": [
             "705000:0009|6BXpBt|1526698cffc2097c8e98ec25b882edb3|59362",
             "705000:0113|xJenSR|8c27524b99b6a04fdc3e64994fd0ff8f|60031",
@@ -67548,6 +67989,90 @@
         "img_general_shop_costume_0070-small.unity3d": [
             "705100:0075|ClUeO7|8411a8559140577f86a1f2dacc5fca06|72549"
         ],
+        "img_general_shop_costume_0073-large.unity3d": [
+            "705100:0112|7V94UM|e44f49b03ce9a8993f4324d127eef303|358061"
+        ],
+        "img_general_shop_costume_0073-small.unity3d": [
+            "705100:0112|l8eUm0|bbda3b991fe2b15956bdf66698a747ce|67202"
+        ],
+        "img_general_shop_costume_0074-large.unity3d": [
+            "705100:0112|3BjrXa|0f94f20d69293b25071b1844377c153a|335518"
+        ],
+        "img_general_shop_costume_0074-small.unity3d": [
+            "705100:0112|htkGIr|41baf8783777782456cbb551ccd1a53a|69374"
+        ],
+        "img_general_shop_costume_0075-large.unity3d": [
+            "705100:0112|ZQlwSs|c5af3a2fabcb7226b7980210eddbacf3|357742"
+        ],
+        "img_general_shop_costume_0075-small.unity3d": [
+            "705100:0112|vt6vNz|ba562c78484c2295df4de731ca99a851|67050"
+        ],
+        "img_general_shop_costume_0076-large.unity3d": [
+            "705100:0112|146BF6|d4d281597c9743b2e65db0119fe03ab7|336729"
+        ],
+        "img_general_shop_costume_0076-small.unity3d": [
+            "705100:0112|IfDH29|d3bbc9bc2a67e07be926f57c4e655142|65389"
+        ],
+        "img_general_shop_costume_0077-large.unity3d": [
+            "705100:0112|asQfgV|f3e8d9ceb1382a9e404f9a257ad957b3|312821"
+        ],
+        "img_general_shop_costume_0077-small.unity3d": [
+            "705100:0112|a6GRRE|4cdb53da3756e6a76cd1b6fa0e9786a0|69862"
+        ],
+        "img_general_shop_costume_0078-large.unity3d": [
+            "705100:0112|ZfhwEu|cd8a014803988d44e39ed58f69401346|310733"
+        ],
+        "img_general_shop_costume_0078-small.unity3d": [
+            "705100:0112|MbWq6X|ba39287a3b6591e52ba57de962703ebe|65472"
+        ],
+        "img_general_shop_costume_0079-large.unity3d": [
+            "705100:0112|q8x43h|b208929bbe0b4ad8eb29c8a310a5ff48|296555"
+        ],
+        "img_general_shop_costume_0079-small.unity3d": [
+            "705100:0112|gE5HFs|91c9d98698cacd4f009e5c9eaa20c41e|66616"
+        ],
+        "img_general_shop_costume_0080-large.unity3d": [
+            "705100:0112|MI4jiW|95da759f8c67f4259499d7187393b3fd|349722"
+        ],
+        "img_general_shop_costume_0080-small.unity3d": [
+            "705100:0112|vUqIfj|7e21a88e249efdea1f8e2d7a1df99f12|70825"
+        ],
+        "img_general_shop_costume_0081-large.unity3d": [
+            "705100:0112|ugAFGI|4aae4ff1313f9342d518977194ca70ff|321910"
+        ],
+        "img_general_shop_costume_0081-small.unity3d": [
+            "705100:0112|6H8rBl|dd9d3c7cab8e49185339d0ff192c4eff|70307"
+        ],
+        "img_general_shop_costume_0082-large.unity3d": [
+            "705100:0112|dsvNBP|c9c2bab9f3c0ef820d74f3e987d76abf|353253"
+        ],
+        "img_general_shop_costume_0082-small.unity3d": [
+            "705100:0112|CO3San|9a488b9a0d4ed6159abd01c91e972f91|68052"
+        ],
+        "img_general_shop_costume_0083-large.unity3d": [
+            "705100:0112|kTfA4J|e1c85a9f1ebf3f8eb2e58ac89c10ba23|298588"
+        ],
+        "img_general_shop_costume_0083-small.unity3d": [
+            "705100:0112|7mozsZ|70cbef63dc31bac9e1a2c1cc625a13d6|66795"
+        ],
+        "img_general_shop_costume_0084-large.unity3d": [
+            "705100:0112|3LOlvR|c5a381b458af8a33b55cc6009c7d336e|313971"
+        ],
+        "img_general_shop_costume_0084-small.unity3d": [
+            "705100:0112|28GQUw|7537ce7d09ef97cba12a8f5dbf53a2f8|71001"
+        ],
+        "img_general_shop_costume_0085-large.unity3d": [
+            "705100:0112|OUiCat|8f91be18372aa5c655dd15080d97ae11|313334"
+        ],
+        "img_general_shop_costume_0085-small.unity3d": [
+            "705100:0112|zlFCjg|d4a7cd81cb6837b7e1c0b883b6e8b0d9|66724"
+        ],
+        "img_general_shop_costume_0086-large.unity3d": [
+            "705100:0112|32BBUm|ac33b86ed7d4152154ac22053105e307|326902"
+        ],
+        "img_general_shop_costume_0086-small.unity3d": [
+            "705100:0112|vb8J9c|23159f8895f5a0e62bd15ea50f266df1|71693"
+        ],
         "img_general_shop_jewel_0001-small.unity3d": [
             "705000:0009|57KLTy|e41400bf0f2e8f930b92d14a25f9a75c|68919",
             "705100:0014|z9HU4U|c46bcdaf594e9ae5a139fbc134eca44d|68826"
@@ -67751,6 +68276,18 @@
         ],
         "img_general_shop_jewel_0041-small.unity3d": [
             "705100:0088|ZoctNb|4267438cc3e01223d1f0b44e8cc96ece|135327"
+        ],
+        "img_general_shop_jewel_0043-large.unity3d": [
+            "705100:0112|LpvLle|1074affa7d2c867858e5117539023d75|434327"
+        ],
+        "img_general_shop_jewel_0043-small.unity3d": [
+            "705100:0112|KSuqkL|cf435906490e96b865cb308eb83abf6e|143069"
+        ],
+        "img_general_shop_jewel_0044-large.unity3d": [
+            "705100:0112|ihLorr|b46890a3dfaea8df32365cee32a3fceb|422882"
+        ],
+        "img_general_shop_jewel_0044-small.unity3d": [
+            "705100:0112|mhAJ42|a788644b4668fc7cc0840fed90d6b7a6|141559"
         ],
         "img_general_shop_jewel_0045-large.unity3d": [
             "705100:0075|JGFzdZ|e72caceb8450aac55249bf0402729236|450698"
@@ -68281,6 +68818,30 @@
         "img_general_shop_pack_0075-small.unity3d": [
             "705100:0083|VgNcJl|a8c7231b898d10308a2f2b02f7a0ccbd|116224"
         ],
+        "img_general_shop_pack_0076-large.unity3d": [
+            "705100:0112|Cpdhyu|59006026998059057c530c41ef2eeecb|475772"
+        ],
+        "img_general_shop_pack_0076-small.unity3d": [
+            "705100:0112|gOMBRX|b785962800476934f7f9bb9aea223962|134647"
+        ],
+        "img_general_shop_pack_0077-large.unity3d": [
+            "705100:0112|DmQEoT|ae00e4d26ec3c518b1e64f9b53dbf7d8|457517"
+        ],
+        "img_general_shop_pack_0077-small.unity3d": [
+            "705100:0112|J3HmNN|4bdf64f06507af39587cce4279b7a412|124770"
+        ],
+        "img_general_shop_pack_0078-large.unity3d": [
+            "705100:0112|w8aLP5|1de0482442ab638409f6653aca6f7516|434655"
+        ],
+        "img_general_shop_pack_0078-small.unity3d": [
+            "705100:0112|gH9Jdo|f78a46fa3678d153f158a30baff3b8af|127190"
+        ],
+        "img_general_shop_pack_0079-large.unity3d": [
+            "705100:0112|93eS4T|78a7086d82b5e43a0194afa484337d5d|411534"
+        ],
+        "img_general_shop_pack_0079-small.unity3d": [
+            "705100:0112|Axv5oA|aafccaa43ce35b2ce3d12c0b3ffd441c|124064"
+        ],
         "img_general_shop_pass_0001-large.unity3d": [
             "705000:0009|0hKSvK|3a9b2ee94246139e04e2b20bf0a77bb7|508054",
             "705100:0014|KsXbSn|862970a6f2ff219e92b481aabd7dd473|507975"
@@ -68524,6 +69085,12 @@
         ],
         "img_general_shop_pass_0032-medium.unity3d": [
             "705100:0093|7vRIGF|15f0065c0f2b86392d09f9a452bd67f8|233742"
+        ],
+        "img_general_shop_pass_0033-large.unity3d": [
+            "705100:0112|gIOuQN|881a9d743316cb6a76ffb316e44b5012|495088"
+        ],
+        "img_general_shop_pass_0033-medium.unity3d": [
+            "705100:0112|4yTdYj|45df43978c42ce990cb859abd5798632|202778"
         ],
         "img_general_shop_pass_dmmgames_pass_0001.unity3d": [
             "705000:0009|OnUR2r|0f71c615bb0739ef69de5f2704557a32|40425",
@@ -73417,6 +73984,9 @@
             "705000:0239|pjQVtO|e97decb36fb058b067d3f8a18cd3dffa|311627",
             "705100:0014|aJsfch|968f93a62cb206edbd3cdb2acef97964|311558"
         ],
+        "img_general_skillcard_ido-3_199.unity3d": [
+            "705100:0112|fnpSTx|813e78d78fabb8171090b5e092c2c004|273337"
+        ],
         "img_general_skillcard_ido-3_200.unity3d": [
             "705000:0239|KWKbr3|fd5e286fdd3c6a3d79ecef918a7ab7cc|316821",
             "705100:0014|yYJbt6|5f4bee334e9d2c9c5a7401b8e7efda56|316753"
@@ -73435,6 +74005,9 @@
         "img_general_skillcard_ido-3_206.unity3d": [
             "705100:0078|wiOA8A|bbaeab14a148936363886f3e5f7ecfc1|295777"
         ],
+        "img_general_skillcard_ido-3_207.unity3d": [
+            "705100:0112|kCidae|cd054eb5a05309ecaf71a6367fd035b2|297247"
+        ],
         "img_general_skillcard_ido-3_208.unity3d": [
             "705100:0078|Y9GQYo|cfeeaf33050a66a05a9831967c98a697|308372"
         ],
@@ -73447,6 +74020,9 @@
         "img_general_skillcard_ido-3_211.unity3d": [
             "705000:0239|RvYCaj|fbadbedd72e05cdb70db56f84170af2d|321839",
             "705100:0014|50jz2k|ddd4043b36c840bf8f3749cbf230f8de|321783"
+        ],
+        "img_general_skillcard_ido-3_212.unity3d": [
+            "705100:0112|1VnREX|df27eb02aa1a834ad3cc47531a4eceaf|303269"
         ],
         "img_general_skillcard_ido-3_213.unity3d": [
             "705000:0239|Is57wC|a23474d555a7fdf0ef17e9d2fbc5b459|314380",
@@ -73465,6 +74041,9 @@
         ],
         "img_general_skillcard_ido-3_219.unity3d": [
             "705100:0078|PfA5CI|f8653ca856297d74f7e6ace43a94298a|293080"
+        ],
+        "img_general_skillcard_ido-3_220.unity3d": [
+            "705100:0112|jJykyn|67a0732917adfe4c00c4120b9d4a0715|314919"
         ],
         "img_general_skillcard_ido-3_221.unity3d": [
             "705100:0078|RiyhTT|1e542046b7e81e3f169e8059402023d0|305288"
@@ -73546,6 +74125,9 @@
         ],
         "img_general_skillcard_ido-3_297.unity3d": [
             "705100:0100|pYkhgf|ef793e7a30efe3719c0578656326c394|321795"
+        ],
+        "img_general_skillcard_ido-3_340.unity3d": [
+            "705100:0112|GIeDTX|0ea6014e3e90cfedc835a3ec2b1c0e0c|290416"
         ],
         "img_general_skillcard_men-0_003.unity3d": [
             "705000:0009|K5z9Sg|350d477bf3815980f640507be998ef7e|42703",
@@ -80752,6 +81334,9 @@
         "img_login_bg_event2d-036.unity3d": [
             "705100:0088|QdJak3|81a53f6407585eb98003725aceeb4a03|988583"
         ],
+        "img_login_bg_event2d-037.unity3d": [
+            "705100:0112|4iZV7K|b419ed957e15fde7144a8ff2706efca8|834175"
+        ],
         "img_login_title_event2d-000.unity3d": [
             "705000:0009|MDwuzP|dcaed0d04a01a53f685f03e86908c50a|128542",
             "705100:0014|C1ePAu|b33602eb3f41b2c95352d4eb1edfea00|128483"
@@ -80854,6 +81439,9 @@
         ],
         "img_login_title_event2d-027.unity3d": [
             "705100:0088|ZMbghE|287d61372e7fc0f49e3579fccdafaaf0|128539"
+        ],
+        "img_login_title_event2d-028.unity3d": [
+            "705100:0112|ohvwzq|a2809bf64e78d05fee5f1dd5c7bb7dd9|116658"
         ],
         "img_login_title_event3d-000.unity3d": [
             "705000:0009|QlilXN|3494c4538a0211e078e3f33597353ded|149953",
@@ -81161,6 +81749,9 @@
         "img_mov_general_gasha_bg_idol_cidol-fktn-3-017.unity3d": [
             "705000:0194|2tt6lW|d38ad07c7ce32f0c1f3021514e499f00|2380234",
             "705100:0014|0KLDFe|63d3c236fcc048bd5fa44238d441924b|2380286"
+        ],
+        "img_mov_general_gasha_bg_idol_cidol-fktn-3-018.unity3d": [
+            "705100:0112|VYuNc7|1dee3083d5a758de370863d287b7144e|1665134"
         ],
         "img_mov_general_gasha_bg_idol_cidol-fktn-3-019.unity3d": [
             "705100:0014|ERtYhs|ce6d231cdaeaaff21a195049a4f4cb8f|2149345"
@@ -81482,6 +82073,9 @@
         ],
         "img_mov_general_gasha_bg_idol_cidol-hume-3-018.unity3d": [
             "705100:0017|B3K0oW|42f7421c83e240348d9ccd7d11bd1cbe|2355102"
+        ],
+        "img_mov_general_gasha_bg_idol_cidol-hume-3-020.unity3d": [
+            "705100:0112|O1vq28|f37f87eebc674d51557d6838a317642b|1497631"
         ],
         "img_mov_general_gasha_bg_idol_cidol-hume-3-021.unity3d": [
             "705100:0039|dd0XSd|da7f5a7b6b377e28a49668207b58a443|2005803"
@@ -82311,6 +82905,9 @@
         "img_mov_general_gasha_bg_support_csprt-3-0118.unity3d": [
             "705100:0100|eFHRkX|b61e6f65f32c40d1979fd0cbdf1187c1|1961973"
         ],
+        "img_mov_general_gasha_bg_support_csprt-3-0119.unity3d": [
+            "705100:0112|gFm4ze|45b736a16cba8360779c05c9d3279004|2184418"
+        ],
         "img_mov_general_gasha_live_i_card-skin-amao-3-000-result.unity3d": [
             "705000:0009|uBPmdV|89e276eda9c49101ee8c30d85a18517e|1776616",
             "705100:0014|4p4kdQ|f0338eed8990c77da32d1bd2349e9ca1|1776567"
@@ -82366,6 +82963,9 @@
         "img_mov_tutorial_tutorial-receive-idolcard_bg_cidol-amao-3-000.unity3d": [
             "705000:0009|b3t3Vs|ebd54aef4b9d14de69bccd6e218fc34c|1596313",
             "705100:0014|XMzSs1|65d5f8b67fcd42561b875d23aafd0698|1596546"
+        ],
+        "img_mov_tutorial_tutorial-receive-idolcard_bg_cidol-atbm-3-000.unity3d": [
+            "705100:0112|FrWp8P|c84d98a2e43bbcd4b9c2a05a2c330474|1405050"
         ],
         "img_mov_tutorial_tutorial-receive-idolcard_bg_cidol-fktn-3-000.unity3d": [
             "705000:0009|q4DYof|c4314c1e47a38648281501ac93d287a0|1519884",
@@ -83236,6 +83836,9 @@
         "img_notice_event_event-panel-mission-013.unity3d": [
             "705100:0088|0ltoLn|4eac0de15d6cb1aa195d68b227cd1ab8|1327881"
         ],
+        "img_notice_event_event-panel-mission-014.unity3d": [
+            "705100:0112|4tJlFr|afefd41f59fa864f1de80a49b8a4b44c|1799055"
+        ],
         "img_notice_event_event-story-001-pre.unity3d": [
             "705000:0009|zma5tj|6db06f9ffce78153be38ce1d54fab409|736396",
             "705100:0014|l0rTyb|e542152f279e8dfb18831c982e24084e|736300"
@@ -83311,6 +83914,9 @@
         ],
         "img_notice_event_event-story-031.unity3d": [
             "705100:0093|zgqWvr|e29daf13f0071fceaf54f8e276294fba|4032916"
+        ],
+        "img_notice_event_event-story-032.unity3d": [
+            "705100:0112|rbF4Ks|841011e214779899af807cf827b9dcde|2680506"
         ],
         "img_notice_event_highscore-event-001-large.unity3d": [
             "705000:0009|Vw6nrw|623978781fa85bef49701705e1952b0d|423311",
@@ -85594,14 +86200,38 @@
         "img_notice_gasha_gasha-01120-continuous-001-banner-01-large-pre.unity3d": [
             "705100:0110|kJZu1O|afc327944a8359473a88b970bc77df37|734542"
         ],
+        "img_notice_gasha_gasha-01120-continuous-001-banner-01-large.unity3d": [
+            "705100:0112|pn6Nzx|90ddd6068bfa008eac75c11b5e4591d0|737714"
+        ],
+        "img_notice_gasha_gasha-01120-continuous-001.unity3d": [
+            "705100:0112|3J7BBW|ea8ed332983e3f1e46dd1ff3831a35c7|2293665"
+        ],
         "img_notice_gasha_gasha-01120-pickup-001-banner-01-large-pre.unity3d": [
             "705100:0110|SqwN11|4fc4b6a48816350b611efeb1dc5d6786|864406"
+        ],
+        "img_notice_gasha_gasha-01120-pickup-001-banner-01-large.unity3d": [
+            "705100:0112|VrAbLp|1dba24df3704a3974cbfda4ad5990fe7|866036"
+        ],
+        "img_notice_gasha_gasha-01120-pickup-001.unity3d": [
+            "705100:0112|UvigJx|5823c5912901d136ac2f07d1975e6058|3559259"
         ],
         "img_notice_gasha_gasha-01120-select-pickup-001-banner-01-large-pre.unity3d": [
             "705100:0110|TGYlkU|372db065af7b1778241b7d192d2d94bb|697447"
         ],
+        "img_notice_gasha_gasha-01120-select-pickup-001-banner-01-large.unity3d": [
+            "705100:0112|PFhBkF|402d590aa1813937c95b1ea491d86e09|704563"
+        ],
+        "img_notice_gasha_gasha-01120-select-pickup-001.unity3d": [
+            "705100:0112|Eqmbtn|7f8abb4150599b3a85443dd66143dc4d|3417562"
+        ],
         "img_notice_gasha_gasha-01120-ssr-50-001-banner-01-large-pre.unity3d": [
             "705100:0110|TCG92g|efd66f455870b1fc2dee8d676179f1dc|876697"
+        ],
+        "img_notice_gasha_gasha-01120-ssr-50-001-banner-01-large.unity3d": [
+            "705100:0112|Y6qLR4|ace7d610ba69cfe44a10346eb0457803|876861"
+        ],
+        "img_notice_gasha_gasha-01120-ssr-50-001.unity3d": [
+            "705100:0112|5350aQ|e7c380b7080b5c4ddd7a00259cca30bc|2454700"
         ],
         "img_notice_gasha_gasha-200limit-select-pickup-001-banner-01-large-pre.unity3d": [
             "705000:0164|9HoRTm|769ce3420a9783b2632f35187b19435f|640301",
@@ -85629,6 +86259,12 @@
         ],
         "img_notice_gasha_gasha-200limit-select-pickup-003-banner-01-large-pre.unity3d": [
             "705100:0110|ynOF9P|18d48c147c729a09624f38ae83a4da9a|701784"
+        ],
+        "img_notice_gasha_gasha-200limit-select-pickup-003-banner-01-large.unity3d": [
+            "705100:0112|W2whcB|74d5060351194b1aab395d360121c444|701719"
+        ],
+        "img_notice_gasha_gasha-200limit-select-pickup-003.unity3d": [
+            "705100:0112|1DnlWV|4117b88211587ad9deb9eeaa83793884|3308216"
         ],
         "img_notice_gasha_gasha-fes-detail-001.unity3d": [
             "705000:0009|bCgzAd|95359b94b70bc38f6e882ddf4959cb64|2436856",
@@ -86080,6 +86716,9 @@
         "img_notice_notice-list_campaign_live-tour-shirube-final-present-meishi-banner-01-large.unity3d": [
             "705100:0081|o6zSJl|cf95d31f835de09d9d7e11e8501ecdde|617748"
         ],
+        "img_notice_notice-list_campaign_newyear-01_banner-01-small.unity3d": [
+            "705100:0112|UK7pFS|a5463bc226a6ad29fd745b5258acdfc1|368314"
+        ],
         "img_notice_notice-list_campaign_produce-week-001.unity3d": [
             "705000:0062|ZKxGeD|3213386a60c44853da3dd4388750bf23|281749",
             "705100:0014|aE9KmV|8cc97214a845377c7aab681b19108e1b|281610"
@@ -86121,6 +86760,9 @@
         ],
         "img_notice_notice-list_campaign_produce-week-013.unity3d": [
             "705100:0054|jZdw5A|40b910e82ad28ae524d5440128cc0dcb|376162"
+        ],
+        "img_notice_notice-list_campaign_produce-week-014.unity3d": [
+            "705100:0112|nCM5Mz|aebc1f731c1d42d50eeff3361f57ef3a|372688"
         ],
         "img_notice_notice-list_campaign_produce3-00822-advance-banner-001.unity3d": [
             "705000:0218|EhBnvH|df5a6528e1e7571bb0b33e2eb41b1988|1061498",
@@ -86214,6 +86856,12 @@
         "img_notice_notice-list_campaign_tanabata-01-banner-01-large.unity3d": [
             "705000:0072|CJyqel|79f6d087b6325d3b585995e1bd5f2727|769679",
             "705100:0014|2ZQHYW|91be1325bb3be35efc9c87ea98ec41d9|769593"
+        ],
+        "img_notice_notice-list_campaign_tvcm-001-pre.unity3d": [
+            "705100:0112|0aGc7V|2ef193b20a990b2d0ddee9eff4007d19|691898"
+        ],
+        "img_notice_notice-list_campaign_tvcm-001.unity3d": [
+            "705100:0112|dzMVwT|9e00f205db7608cbc95db89c1a8ee2ec|690516"
         ],
         "img_notice_notice-list_campaign_valentine-01_banner-01-small.unity3d": [
             "705000:0186|DEDO9R|b2862426c5cc066be578f0431a183f43|349626",
@@ -86554,6 +87202,12 @@
         "img_notice_notice-list_event_panel_evnet-panel-mission-0011-banner.unity3d": [
             "705100:0017|KhIXu5|6f6e3329cd750a11718721663b604391|627463"
         ],
+        "img_notice_notice-list_event_panel_evnet-panel-mission-0014-banner-pre.unity3d": [
+            "705100:0112|XV2728|e09f044fd8177517c7e9c8b89729efa9|540023"
+        ],
+        "img_notice_notice-list_event_panel_evnet-panel-mission-0014-banner.unity3d": [
+            "705100:0112|VxB532|e012c2f7ce24056a81a7ee604e7ba2a5|538337"
+        ],
         "img_notice_notice-list_event_panel_evnet-panel-mission-005-banner.unity3d": [
             "705000:0009|rGEJ7J|d9b5623b85007888703f35e6bcabf822|479082",
             "705100:0014|9HQYbU|5da5d19278a4dab1a8b8728d30ebeb2f|478967"
@@ -86662,6 +87316,9 @@
         "img_notice_notice-list_event_story_event-story-032-banner-pre.unity3d": [
             "705100:0110|WvFfiQ|6c94833f2235c3ba8c7725b1f0a29373|927886"
         ],
+        "img_notice_notice-list_event_story_event-story-032-banner.unity3d": [
+            "705100:0112|NQNjIE|f91c5858ec679122de1261d4344a5f9c|934043"
+        ],
         "img_notice_notice-list_event_tour_tour-002-banner-pre.unity3d": [
             "705000:0104|lvqOCN|e06cc31944099eca6cc87daa9227c1ba|541037",
             "705100:0014|b1rcHe|59c246fd68bc99f9f4ccc0df2393a95f|540947"
@@ -86764,6 +87421,12 @@
         "img_notice_notice-list_login_login-continuous-gasha-01.unity3d": [
             "705000:0168|hc17gA|02d4ddc34111289302fcee8208f7b292|494856",
             "705100:0014|XQj1FS|8f82d36e6401f67b7682b2a19bfd7302|494746"
+        ],
+        "img_notice_notice-list_login_login-continuous-gasha-02-pre.unity3d": [
+            "705100:0112|d3scTq|d75e402220b1963aefda3ed45793bc89|416268"
+        ],
+        "img_notice_notice-list_login_login-continuous-gasha-02.unity3d": [
+            "705100:0112|tIydY9|36e1268ec953810a83600fc53a56480c|395307"
         ],
         "img_notice_notice-list_login_login-select-loginbonus-banner-01-large.unity3d": [
             "705100:0078|RjdUgV|7911de718cc2baab55d7e9aeb24aab73|343575"
@@ -86900,6 +87563,9 @@
         ],
         "img_notice_notice-list_mission_pass-0032-banner-01-large.unity3d": [
             "705100:0093|KYaeyr|f8aa13a7b7e339cce15bd4d61b2b47cb|924508"
+        ],
+        "img_notice_notice-list_mission_pass-0033-banner-01-large.unity3d": [
+            "705100:0112|q3a11p|af3610e29e85f704ce3d29587f5a058a|794662"
         ],
         "img_notice_notice-list_p-kadai-add-002_banner-01-large.unity3d": [
             "705000:0009|UN5lNg|a781143b266db94d445781c56de8bddd|740401",
@@ -87292,6 +87958,9 @@
         "img_notice_notice-list_shop_costume_costume-head-add-020.unity3d": [
             "705100:0093|ujyU18|e6f2858a23ec79a11460feddf83ab2c4|703222"
         ],
+        "img_notice_notice-list_shop_costume_costume-head-add-021.unity3d": [
+            "705100:0112|u4VGAD|e89ed7ea630da56f5a3f97612d87a4d7|709609"
+        ],
         "img_notice_notice-list_shop_costume_item-0051.unity3d": [
             "705000:0076|81i5Ru|03fadcb335e0de8ed38f377af7895bc7|528078",
             "705100:0014|4cHmE9|ae21ec97bf7b70052aa04eecb663de9a|527960"
@@ -87339,6 +88008,9 @@
         ],
         "img_notice_notice-list_shop_costume_item-0076.unity3d": [
             "705100:0088|a8qRhu|cd31b2e51129debb68aeb34bc58c6004|445858"
+        ],
+        "img_notice_notice-list_shop_costume_item-0078.unity3d": [
+            "705100:0112|xOL3UE|4c062348ae23d971708c07121b0984f7|600290"
         ],
         "img_notice_notice-list_shop_costume_trng-0002.unity3d": [
             "705000:0110|4rsioe|3323c56784d2261e9231d8ec9458bb10|617254",
@@ -87419,6 +88091,12 @@
         ],
         "img_notice_notice-list_shop_jewel_0041-large.unity3d": [
             "705100:0088|8bKTta|bc23387baaa3b44e21ef270d375d815a|581698"
+        ],
+        "img_notice_notice-list_shop_jewel_0043-large.unity3d": [
+            "705100:0112|nWHeK5|6c0ba238440dd3248442c67cdbe6b72e|602740"
+        ],
+        "img_notice_notice-list_shop_jewel_0044-large.unity3d": [
+            "705100:0112|Kxp1XE|7c23a11b3d29c59f1d27889f7b8c37e3|618900"
         ],
         "img_notice_notice-list_shop_jewel_0045-large.unity3d": [
             "705100:0075|Kw1hOj|c83ea6e2e1c5ba4fd72fa0ae0b524476|546244"
@@ -87536,6 +88214,12 @@
         ],
         "img_notice_notice-list_shop_pack_0075.unity3d": [
             "705100:0083|kqp1EL|e1d918defaa497062557e2c7e2fcb97f|627098"
+        ],
+        "img_notice_notice-list_shop_pack_0076.unity3d": [
+            "705100:0112|0U9VaC|6febcfe3b9274abefeddfde79a8d4dc8|556197"
+        ],
+        "img_notice_notice-list_shop_pack_0078.unity3d": [
+            "705100:0112|UwVWzm|cda6e2d42012f15a9ed49157906a8719|448944"
         ],
         "img_notice_notice-list_shop_pack_item-0065.unity3d": [
             "705000:0207|Z99D0H|529ec13f3e43d14728f27e2180b9ff42|843975",
@@ -87745,6 +88429,9 @@
         "img_notice_shop_costume_item-0076.unity3d": [
             "705100:0088|Cg0iIR|24b1127247911b18a9396c79a0c18c2f|1374723"
         ],
+        "img_notice_shop_costume_item-0078.unity3d": [
+            "705100:0112|4niqts|9eee459b544abe21281c9b5845ff629c|2761202"
+        ],
         "img_notice_shop_jewel_item-0008.unity3d": [
             "705000:0009|KSJyPY|dca2eeaacafccef606c26c0b06974c9f|1577164",
             "705100:0014|o2cyC1|e2aebab6ef07306d0bfcd8beddb2e86c|1577008"
@@ -87808,6 +88495,9 @@
         ],
         "img_notice_shop_jewel_item-0042.unity3d": [
             "705100:0075|hAxgfh|64235417910c8fb9e052fb445d666744|1522166"
+        ],
+        "img_notice_shop_jewel_item-0043.unity3d": [
+            "705100:0112|i87Xpp|2c48aa9a75108be838a8c655f5e79788|1696653"
         ],
         "img_notice_shop_jewel_item-0045.unity3d": [
             "705100:0076|6DRWJY|f9d21437c7b55535d46e42fdb8792671|1522158"
@@ -87984,6 +88674,12 @@
         ],
         "img_notice_shop_pack_item-0075.unity3d": [
             "705100:0083|8UsuPC|1a2e96f0dfc6b80b1f7ac9ad0a07d2bd|2382524"
+        ],
+        "img_notice_shop_pack_item-0076.unity3d": [
+            "705100:0112|AbzWxL|20065e8d0d77976b3bb3822af810cd14|1449183"
+        ],
+        "img_notice_shop_pack_item-0078.unity3d": [
+            "705100:0112|6LhXFV|d797aed86854046032994aa8184da7da|885434"
         ],
         "img_notice_shop_pack_trng-0002.unity3d": [
             "705000:0110|rcfGNI|f36774ccc6bb69b3af0d5a4b395cd009|2788905",
@@ -89421,6 +90117,18 @@
         "img_tutorial_event_story_event-story-031-05.unity3d": [
             "705100:0093|2Xyro7|e4849c15ad902a84ceb98faf3514560f|607937"
         ],
+        "img_tutorial_event_story_event-story-032-01.unity3d": [
+            "705100:0112|nQdSpu|e749f07b1a25b601a10c2de16272293d|476067"
+        ],
+        "img_tutorial_event_story_event-story-032-02.unity3d": [
+            "705100:0112|oj0RXr|5a43b66a1fc2301afc28d5e5f6e56a9e|488558"
+        ],
+        "img_tutorial_event_story_event-story-032-03.unity3d": [
+            "705100:0112|3mWPLM|e62ccd820b0048908be17c68d552bd2d|602318"
+        ],
+        "img_tutorial_event_story_event-story-032-04.unity3d": [
+            "705100:0112|gSUigX|d26897cc8e75cf67cdd6edf2fc8f4098|585687"
+        ],
         "img_tutorial_event_tops_001.unity3d": [
             "705100:0100|ir1duG|efb0833b6494bba58acf33b3c25f0aaf|617040"
         ],
@@ -90456,10 +91164,14 @@
             "705100:0093|qh2x5d|7cb32e0e39daef68073716cdb3f6a2ce|5221146"
         ],
         "mdl_chr_amao-cstm-0185_body.unity3d": [
-            "705100:0093|7nUD66|40d7e67f571f2815711cffb2bca0c32a|8856454"
+            "705100:0093|7nUD66|40d7e67f571f2815711cffb2bca0c32a|8856454",
+            "705100:0112|qljgwV|331a2d5bab6f7b91852e91cb623f5cc5|8856426"
         ],
         "mdl_chr_amao-cstm-0185_hair.unity3d": [
             "705100:0093|fkUVd2|3d505c700fcb918fd8b61899a9d20a95|5295404"
+        ],
+        "mdl_chr_amao-cstm-0196_body.unity3d": [
+            "705100:0112|hxmDOW|22e527b05e3af467f9eb129d8d782b7a|11566834"
         ],
         "mdl_chr_amao-hair-0000_hair.unity3d": [
             "705000:0009|tuSCha|36a0274a7688ee81180d326210541720|5517987",
@@ -90753,6 +91465,9 @@
         ],
         "mdl_chr_atbm-cstm-0185_hair.unity3d": [
             "705100:0093|A2XvOn|34732b94eba7bf75aeaf16bb6cbb2b7c|4986614"
+        ],
+        "mdl_chr_atbm-cstm-0196_body.unity3d": [
+            "705100:0112|Ono5wO|d434656d5286333b9bacad5266c301e7|11606616"
         ],
         "mdl_chr_atbm-hair-0001_hair.unity3d": [
             "705000:0141|FITZFJ|fa6d30ad5c79b5f9985b7c053e4a940e|4474039",
@@ -91101,6 +91816,18 @@
             "705100:0014|SgbcB4|74e6650794f21c071502607a650c98f9|11229739",
             "705100:0058|sJkn2h|45f20e50c680d6dce7fab7cc135f6e0b|11229783"
         ],
+        "mdl_chr_fktn-cstm-0136_body.unity3d": [
+            "705100:0112|6gYfku|aa6ee336d81f6e040885ec89d11078ca|11927682"
+        ],
+        "mdl_chr_fktn-cstm-0136_hair.unity3d": [
+            "705100:0112|E7qlA7|e585645aff07f9855cf1cab24776a6a0|5012074"
+        ],
+        "mdl_chr_fktn-cstm-0137_body.unity3d": [
+            "705100:0112|LPOx7U|41899ef08173f28d3c13a35e2b9cfe07|12024495"
+        ],
+        "mdl_chr_fktn-cstm-0137_hair.unity3d": [
+            "705100:0112|W7kA37|cdbbb019c3229302b662ead1c2cb8be5|5008384"
+        ],
         "mdl_chr_fktn-cstm-0138_body.unity3d": [
             "705100:0014|hu90Pj|5bd50cd0020bd73ba8c289ea8083cd4f|13967816"
         ],
@@ -91128,6 +91855,9 @@
         ],
         "mdl_chr_fktn-cstm-0181_hair.unity3d": [
             "705100:0066|rnLJG5|69d2a8180686b22ffa26de8672983554|5085065"
+        ],
+        "mdl_chr_fktn-cstm-0196_body.unity3d": [
+            "705100:0112|vLCK6m|72ce80c02c65c5ab5531966ccf8f2d14|11591536"
         ],
         "mdl_chr_fktn-hair-0001_hair.unity3d": [
             "705000:0009|vaHSnM|0d43167eb735e5f389fec8d441cfbd25|5430179",
@@ -91269,6 +91999,9 @@
         ],
         "mdl_chr_hkne-cstm-0111_body.unity3d": [
             "705100:0088|w2uYCW|e8f9b35a968a9e0cb31c051048cfcd77|6477537"
+        ],
+        "mdl_chr_hkne-cstm-0196_body.unity3d": [
+            "705100:0112|yQL3uE|f7574531aed287bb1c3fa07a56880053|11598008"
         ],
         "mdl_chr_hkne-hair-0001_hair.unity3d": [
             "705100:0088|Z1p3qU|cd30d40496f06478190c7a7e1338ea7b|5334751"
@@ -91598,6 +92331,9 @@
         "mdl_chr_hmsz-cstm-0181_hair.unity3d": [
             "705100:0066|TUbBM0|e2cd131cd982153d8536eae29243a59e|5726893"
         ],
+        "mdl_chr_hmsz-cstm-0196_body.unity3d": [
+            "705100:0112|xpLsg9|9f712c0df343293fb29d3f59b91f9a82|11557676"
+        ],
         "mdl_chr_hmsz-hair-0001_hair.unity3d": [
             "705000:0045|3rVozD|10f81dd2a9cad4b0df046c6773245ced|6074230",
             "705000:0070|PQfazC|7d72ef10b108278db21e3bddf9c17a24|6074168",
@@ -91660,6 +92396,9 @@
         ],
         "mdl_chr_hmsz-hair-0038_hair.unity3d": [
             "705100:0045|4Z0ycP|dca0b1c030054c039fc5a9a6880f5933|5850872"
+        ],
+        "mdl_chr_hmsz-hair-0039_hair.unity3d": [
+            "705100:0112|KM845n|f1cb1b846a02db2edeb814603550fdb5|6209745"
         ],
         "mdl_chr_hmsz-othr-0002_body.unity3d": [
             "705000:0045|wpICgu|1ded2fa320be560b1f4793578cc5a297|5940837",
@@ -91971,6 +92710,9 @@
         ],
         "mdl_chr_hrnm-cstm-0181_hair.unity3d": [
             "705100:0066|9sA3Yd|2a612436923829787c2fb1e796213da9|4512972"
+        ],
+        "mdl_chr_hrnm-cstm-0196_body.unity3d": [
+            "705100:0112|QeYUr0|6c1e7fbacdf3df9ac2fa3cb651783011|11570424"
         ],
         "mdl_chr_hrnm-hair-0001_hair.unity3d": [
             "705000:0009|aNk6sz|bac56ed63ccc8ec5214a31ba05b180a5|4888676",
@@ -92335,6 +93077,9 @@
         "mdl_chr_hski-cstm-0181_hair.unity3d": [
             "705100:0066|xqTQZm|6d63225d03adae01387aac88f947ed5c|3147753"
         ],
+        "mdl_chr_hski-cstm-0196_body.unity3d": [
+            "705100:0112|WUMl1Z|70113b191af58d2f7e979bf241ee1c57|11598856"
+        ],
         "mdl_chr_hski-hair-0001_hair.unity3d": [
             "705000:0009|KOYxb1|56467aec4a6923f1bff233c9216ae085|3505199",
             "705100:0014|uTxEVE|b12fbdb8bfea074acdf458fffe0459d5|3514863"
@@ -92675,6 +93420,18 @@
             "705100:0014|hwDr4J|e858200111263bc2a0432349c1b302c4|11031239",
             "705100:0058|gy4IKg|03ea1baac816d5512b485ac1cd5a938b|11031158"
         ],
+        "mdl_chr_hume-cstm-0136_body.unity3d": [
+            "705100:0112|xRRLSo|bc4c26597d85fce327b30febbf6f2114|12662588"
+        ],
+        "mdl_chr_hume-cstm-0136_hair.unity3d": [
+            "705100:0112|TKpACR|bea623780dc22a7cb184813a4aa9ac07|4882151"
+        ],
+        "mdl_chr_hume-cstm-0137_body.unity3d": [
+            "705100:0112|YHk4XV|51ab29e98722250bae2e0d81d66e33e5|12801368"
+        ],
+        "mdl_chr_hume-cstm-0137_hair.unity3d": [
+            "705100:0112|PVOpy2|77f290ab0f236a94cc92ff00650c0662|4991486"
+        ],
         "mdl_chr_hume-cstm-0138_body.unity3d": [
             "705100:0017|WzddQG|1f1da2133e9b0ca09ebd6497bc497b17|12522007"
         ],
@@ -92704,6 +93461,9 @@
         ],
         "mdl_chr_hume-cstm-0181_hair.unity3d": [
             "705100:0066|bBmTFV|9936415536800311198c5b941d2bf1de|4354898"
+        ],
+        "mdl_chr_hume-cstm-0196_body.unity3d": [
+            "705100:0112|As4vro|77f9a5e2499f420da953efabf05077cb|11590256"
         ],
         "mdl_chr_hume-hair-0001_hair.unity3d": [
             "705000:0009|PvOl4w|48ad2ace5938d46c6763bbaf51c9d889|4693223",
@@ -93023,7 +93783,8 @@
         ],
         "mdl_chr_jsna-cstm-0126_body.unity3d": [
             "705000:0199|qQJt4e|4512f0d340d5f6bb1e472399d4df05e5|12829888",
-            "705100:0014|f5acCI|4d478f523a94c5daa9ec4087f3db7633|12829264"
+            "705100:0014|f5acCI|4d478f523a94c5daa9ec4087f3db7633|12829264",
+            "705100:0112|WVcKna|7164231e072ac5f034b7b8c1ae6a4c97|12829420"
         ],
         "mdl_chr_jsna-cstm-0126_hair.unity3d": [
             "705000:0199|GjdGdX|c6e9a4a7167373bddf7b4e90bc82ba75|5121210",
@@ -93031,7 +93792,8 @@
         ],
         "mdl_chr_jsna-cstm-0127_body.unity3d": [
             "705000:0199|yNEOhT|2794d841b9264594041609595147f6ba|13105048",
-            "705100:0014|GN0TLh|ec75c3fe3dbe69728cc95f22f84c0ab3|13109117"
+            "705100:0014|GN0TLh|ec75c3fe3dbe69728cc95f22f84c0ab3|13109117",
+            "705100:0112|mQrulH|1e1a246a8b5a8d59dc9290d8fcd415a1|13109467"
         ],
         "mdl_chr_jsna-cstm-0127_hair.unity3d": [
             "705000:0199|Yh5vgA|87d924856ca960846663c7952f121ddd|5103014",
@@ -93055,7 +93817,8 @@
             "705100:0053|dJ2Bhl|196f5c76f42ccdf5aaea51efb630fe29|5030791"
         ],
         "mdl_chr_jsna-cstm-0140_body.unity3d": [
-            "705100:0014|KiepjO|9e6444de211076845d9b663d9786f166|10810631"
+            "705100:0014|KiepjO|9e6444de211076845d9b663d9786f166|10810631",
+            "705100:0112|4ziTLZ|f6f2c381debf9be16be39823c7343867|10810596"
         ],
         "mdl_chr_jsna-cstm-0169_body.unity3d": [
             "705100:0073|IsvIgo|4e03578813174614c5951eb8f349f376|11295629"
@@ -93084,6 +93847,9 @@
         ],
         "mdl_chr_jsna-cstm-0181_hair.unity3d": [
             "705100:0066|ydCnC6|787b67b2621a7e74fa4b3090a8bea0a9|4316248"
+        ],
+        "mdl_chr_jsna-cstm-0196_body.unity3d": [
+            "705100:0112|E5qp3z|b632a528ee35f8c4b1d98929f7d64498|11641333"
         ],
         "mdl_chr_jsna-hair-0001_hair.unity3d": [
             "705000:0009|OrREkm|37b1ba23664b35ecaa3e8d23d217acdd|4633785",
@@ -93434,6 +94200,9 @@
         "mdl_chr_kcna-cstm-0181_hair.unity3d": [
             "705100:0066|A5nnHH|81b76d90bdc958799c2270c7d0e4ae29|3486057"
         ],
+        "mdl_chr_kcna-cstm-0196_body.unity3d": [
+            "705100:0112|RMCD9m|89e293954314a1c059eef1ef9b8c99ba|11572749"
+        ],
         "mdl_chr_kcna-hair-0001_hair.unity3d": [
             "705000:0009|1aFNzD|4b132aee3a88f910bb7c408bcd1c3d3a|3830229",
             "705100:0014|HRP0M7|90e720c3f9aaa7a51eeb1c3d58079677|3817747"
@@ -93774,7 +94543,8 @@
         ],
         "mdl_chr_kllj-cstm-0136_body.unity3d": [
             "705000:0251|3d8NwX|d5cd13eaaa4e495046f5bbebee1672e9|9966874",
-            "705100:0014|wnzK2p|ece2ece83d6de7dc2df93a7dd666525e|9971301"
+            "705100:0014|wnzK2p|ece2ece83d6de7dc2df93a7dd666525e|9971301",
+            "705100:0112|l2Yiu7|520845bf5b196e5117d25a364e92c36f|9971356"
         ],
         "mdl_chr_kllj-cstm-0136_hair.unity3d": [
             "705000:0251|qwOprP|54d363a1cf2aba4ba711e1a9508616e9|4475398",
@@ -93782,7 +94552,8 @@
         ],
         "mdl_chr_kllj-cstm-0137_body.unity3d": [
             "705000:0251|krByEi|0104a1500a3f05044ed98fdaf71b8876|9178721",
-            "705100:0014|V2szv4|e6f8143d0be3074479d8ec0d1a8e4240|9181745"
+            "705100:0014|V2szv4|e6f8143d0be3074479d8ec0d1a8e4240|9181745",
+            "705100:0112|U9bXev|981858a76eb195b640db313d330dd3d7|9181749"
         ],
         "mdl_chr_kllj-cstm-0137_hair.unity3d": [
             "705000:0251|ycyF8p|5e26a36f98139a20393821e6d239bab0|4468846",
@@ -93815,6 +94586,9 @@
         ],
         "mdl_chr_kllj-cstm-0181_hair.unity3d": [
             "705100:0066|Pb1TMm|da8fa2489aec8d85ef0859c29c6df20b|4294885"
+        ],
+        "mdl_chr_kllj-cstm-0196_body.unity3d": [
+            "705100:0112|aYZwRQ|798f68f2fbdab24a48d2e519adfc2891|11561493"
         ],
         "mdl_chr_kllj-hair-0001_hair.unity3d": [
             "705000:0009|QkH6wg|127f4c1e8a42cabcb6bd0babf25a4041|4673618",
@@ -93866,6 +94640,9 @@
         ],
         "mdl_chr_kllj-hair-0038_hair.unity3d": [
             "705100:0045|Djcbav|8d0fb4b617e05f9cae48eb3175095885|4419543"
+        ],
+        "mdl_chr_kllj-hair-0039_hair.unity3d": [
+            "705100:0112|8vYKtP|4b3654c4171e84abee491e6eb324da6b|4773085"
         ],
         "mdl_chr_kllj-othr-0002_body.unity3d": [
             "705000:0009|9LzO8Y|dddd8e5c1d118c9c59218dbf09e5dfb1|5893119",
@@ -94246,6 +95023,9 @@
         "mdl_chr_shro-cstm-0181_hair.unity3d": [
             "705100:0066|3fmHyj|e8cf41a5824ed99fee5c1e97a52fdc46|4360778"
         ],
+        "mdl_chr_shro-cstm-0196_body.unity3d": [
+            "705100:0112|yMcp18|069393fad6ddb8456195d4ea533a9488|11590419"
+        ],
         "mdl_chr_shro-hair-0001_hair.unity3d": [
             "705000:0009|wLVyFx|becfecda3487e470f3f3edbd8224ac48|4771606",
             "705100:0014|mh5d5t|0c8eda9b0d2de95bd761ddcf2fe59684|4762385"
@@ -94597,6 +95377,9 @@
         "mdl_chr_ssmk-cstm-0181_hair.unity3d": [
             "705100:0066|GzuBfv|1bc766de5edc2d00d0428345cf92055f|3542001"
         ],
+        "mdl_chr_ssmk-cstm-0196_body.unity3d": [
+            "705100:0112|E1J3sR|aca22bc0483a687176192d2a1848189b|11585769"
+        ],
         "mdl_chr_ssmk-hair-0001_hair.unity3d": [
             "705000:0009|JpftOH|68ca877f54ff79d1fd6aa574ab6d7d77|3905777",
             "705100:0014|bPmi40|e70f61356b29c717cbb3195c5259b1ca|3909951"
@@ -94650,6 +95433,9 @@
         ],
         "mdl_chr_ssmk-hair-0038_hair.unity3d": [
             "705100:0045|ez7CaG|3f6ee560bbaef50207c632fefe88ed60|3659030"
+        ],
+        "mdl_chr_ssmk-hair-0039_hair.unity3d": [
+            "705100:0112|LclmMg|ac85eeab19e0369dd1113c5ce7db5809|4017132"
         ],
         "mdl_chr_ssmk-othr-0002_body.unity3d": [
             "705000:0009|8jZFF9|7c682201057b123238b3c16454fa2197|5873483",
@@ -95034,6 +95820,9 @@
         ],
         "mdl_chr_ttmr-cstm-0181_hair.unity3d": [
             "705100:0066|ssXYjG|54e2e2d2352f4c44aa123e3ab1eb08e5|3512566"
+        ],
+        "mdl_chr_ttmr-cstm-0196_body.unity3d": [
+            "705100:0112|kZY8q8|6c35c07d5847223af7b2875d03ac5dbc|11555327"
         ],
         "mdl_chr_ttmr-hair-0001_hair.unity3d": [
             "705000:0009|w9pKbE|92edb83ea48e5c5fa3297267f50fc355|3850651",
@@ -109475,6 +110264,15 @@
         "adv_cidol-fktn-3-016_03.txt": [
             "705000:0119|9bdd4M|64f70aa21427f31453e448dbfc906ab8|213668"
         ],
+        "adv_cidol-fktn-3-018_01.txt": [
+            "705100:0112|ztG5uv|2e5d51989f9971df4f76b591066ea91e|165243"
+        ],
+        "adv_cidol-fktn-3-018_02.txt": [
+            "705100:0112|W6WhTR|d5774115b94f6f411d56579507c6d356|137410"
+        ],
+        "adv_cidol-fktn-3-018_03.txt": [
+            "705100:0112|0yFYUB|ced9681ac80cf5067cc96b19ec18c641|164002"
+        ],
         "adv_cidol-fktn-3-019_01.txt": [
             "705100:0014|sLMYd7|3ac2fd35a009a0fe376542ef18cc65b7|129657"
         ],
@@ -109862,6 +110660,15 @@
         ],
         "adv_cidol-hume-3-018_03.txt": [
             "705100:0017|AypvZL|1dc7f3d75a4adc06a4d5b6d244855ab8|148924"
+        ],
+        "adv_cidol-hume-3-020_01.txt": [
+            "705100:0112|WopGoJ|396c44d532989b472c37c880008e2c14|181467"
+        ],
+        "adv_cidol-hume-3-020_02.txt": [
+            "705100:0112|BgQaTd|1becdd044dd07d66b64a3e774f4db4cf|145630"
+        ],
+        "adv_cidol-hume-3-020_03.txt": [
+            "705100:0112|Yuq1Q9|67b7cb7907f0a828c69b7c27d8e1be17|125715"
         ],
         "adv_cidol-hume-3-022_01.txt": [
             "705100:0066|zm2Bk3|288383530c805b48a42cbdca7aa1a89a|137162"
@@ -112126,6 +112933,15 @@
         "adv_csprt-3-0118_03.txt": [
             "705100:0106|k0Pjfz|daa185dc19707625786ca9ef1073c585|109431"
         ],
+        "adv_csprt-3-0119_01.txt": [
+            "705100:0112|VkcXDO|3f4fa2c3b36635823450abb02fa6d68c|116923"
+        ],
+        "adv_csprt-3-0119_02.txt": [
+            "705100:0112|9iTROv|12b4fcaddc84ed1ae562b82d514e25c6|117538"
+        ],
+        "adv_csprt-3-0119_03.txt": [
+            "705100:0112|aYrpJi|b6ea7da41afaa0b0050febe8e55bb68e|111164"
+        ],
         "adv_csprt-3-0122_01.txt": [
             "705100:0083|4i9XWQ|c33ce3a7b3cf732697303269307c8b62|114542"
         ],
@@ -112134,6 +112950,15 @@
         ],
         "adv_csprt-3-0122_03.txt": [
             "705100:0083|DsjFNe|ed58b64008f418dac0418194f533bd36|94633"
+        ],
+        "adv_csprt-3-0137_01.txt": [
+            "705100:0112|G4Ojf2|cfee50cc270447ec65b511ee1d0e0225|97519"
+        ],
+        "adv_csprt-3-0137_02.txt": [
+            "705100:0112|Hlj4Qt|d64ce10a054c2f3ed9fbf19c1120afdf|112242"
+        ],
+        "adv_csprt-3-0137_03.txt": [
+            "705100:0112|YxYIjS|918652caef9d1093ccd8b5d4d3f8665c|110540"
         ],
         "adv_dear_amao_001.txt": [
             "705000:0009|nVpdsp|0c88941028b57e7b128f6e8cebbc967e|160412"
@@ -114303,6 +115128,21 @@
         ],
         "adv_event_031_main-06.txt": [
             "705100:0093|9UE6jW|0fe7d0064015667b6b7a14d1229669db|372020"
+        ],
+        "adv_event_032_main-01.txt": [
+            "705100:0112|nu1wTR|1339b5e9f98722d7802509eb3df06480|261597"
+        ],
+        "adv_event_032_main-02.txt": [
+            "705100:0112|EXRPZ5|788680314ae6813fa049629fa90375fa|332698"
+        ],
+        "adv_event_032_main-03.txt": [
+            "705100:0112|4wagTN|09abc2a07849bb23a0190913519e17bf|266525"
+        ],
+        "adv_event_032_main-04.txt": [
+            "705100:0112|6kMHnV|2b829e45a336cf60d2c60487c735d991|267986"
+        ],
+        "adv_event_032_main-05.txt": [
+            "705100:0112|QX04pI|a1cfa0e5262265dee2e3292bf451ac46|192036"
         ],
         "adv_event_highscore_introduction-01.txt": [
             "705000:0009|Ty2Bcp|51ce2fb4e755fc102e80accdffd26433|18584"
@@ -122066,6 +122906,9 @@
         "img_general_music_jacket_all-fktn-014.png": [
             "705000:0194|ONv7Gp|3248e3ec0e428a4c14fd5caa4cc69c8a|1767911"
         ],
+        "img_general_music_jacket_all-fktn-016.png": [
+            "705100:0112|2FZ5bh|469d695f88e9417619ca6eb42027d5c7|1438675"
+        ],
         "img_general_music_jacket_all-fktn-017.png": [
             "705100:0014|pbPxqF|66892bb3f752cd0177ba0bcf06747db2|1541998"
         ],
@@ -122286,6 +123129,9 @@
         ],
         "img_general_music_jacket_all-hume-014.png": [
             "705000:0194|d78SMq|c41a73122b2c74d26411c28e553a5856|1624824"
+        ],
+        "img_general_music_jacket_all-hume-016.png": [
+            "705100:0112|GY0BPk|cdc382b8d92e34775b42c3a7ff00bcd2|1338596"
         ],
         "img_general_music_jacket_all-hume-017.png": [
             "705100:0017|hv6AfI|17c600c0cb7be821a6575dee1337b75b|1738358"
@@ -123960,6 +124806,18 @@
         "mov_general_cidol-fktn-3-017_1.usm": [
             "705000:0194|GdDcrV|2a3324797a791f6b19c48b3612e6cfd8|13300352"
         ],
+        "mov_general_cidol-fktn-3-018_1-gasha.usm": [
+            "705100:0112|cL9qzf|efca0479244ee95b4c131df06e4490ab|3929600"
+        ],
+        "mov_general_cidol-fktn-3-018_1-loop-gasha.usm": [
+            "705100:0112|vvwOdt|b76316b188dcd0b56d95d4f3cce6d14e|2566880"
+        ],
+        "mov_general_cidol-fktn-3-018_1-loop.usm": [
+            "705100:0112|doOWVD|a50d0aab7a9f56316091522cf0f7b480|6560544"
+        ],
+        "mov_general_cidol-fktn-3-018_1.usm": [
+            "705100:0112|cwfad2|0d28fb8a2b824ba4c05efaad1d5225e7|11021920"
+        ],
         "mov_general_cidol-fktn-3-019_1-gasha.usm": [
             "705100:0014|UKm3qY|10d92844380c99f39078475513d2b28a|3966528"
         ],
@@ -124961,6 +125819,18 @@
         ],
         "mov_general_cidol-hume-3-018_1.usm": [
             "705100:0017|Dbe3tT|23ddb470ca4e89445113c0aef963c16a|16090720"
+        ],
+        "mov_general_cidol-hume-3-020_1-gasha.usm": [
+            "705100:0112|ZOKmCW|0d045dac907ce53a632c7ed59a306883|4652576"
+        ],
+        "mov_general_cidol-hume-3-020_1-loop-gasha.usm": [
+            "705100:0112|kBnKg8|29b0e5f63c06439246ccb51b2949fec0|2547264"
+        ],
+        "mov_general_cidol-hume-3-020_1-loop.usm": [
+            "705100:0112|RFABLg|545d4c9c068fa2f81270440021f7a865|5565696"
+        ],
+        "mov_general_cidol-hume-3-020_1.usm": [
+            "705100:0112|OtbRa2|ed984cb2c6bf2c8210d9f04428d277ea|14400256"
         ],
         "mov_general_cidol-hume-3-021_1-gasha.usm": [
             "705100:0039|W6vWa6|b566629c62dad290033ff2d9adc18e10|6006080"
@@ -126660,6 +127530,9 @@
         "mov_general_gasha_bg_idol_cidol-fktn-3-017.usm": [
             "705000:0194|aLNwut|97b5b939e52364ffd517d17226e4fd4a|25777376"
         ],
+        "mov_general_gasha_bg_idol_cidol-fktn-3-018.usm": [
+            "705100:0112|UpH12W|bbb72f74da4d6b36aab8cd250241065d|36378240"
+        ],
         "mov_general_gasha_bg_idol_cidol-fktn-3-019.usm": [
             "705100:0014|ux0Xsx|77e75195e6c6a1a93565094b6854e472|29655328"
         ],
@@ -126911,6 +127784,9 @@
         ],
         "mov_general_gasha_bg_idol_cidol-hume-3-018.usm": [
             "705100:0017|NJswsd|7ca90a4fded7021ea41eacc45f283623|29911904"
+        ],
+        "mov_general_gasha_bg_idol_cidol-hume-3-020.usm": [
+            "705100:0112|CZhImX|7839851594ecd4bb8be926ea23b94645|36196544"
         ],
         "mov_general_gasha_bg_idol_cidol-hume-3-021.usm": [
             "705100:0039|EB6xgA|824c7c2941ea47244e63e36d9d089a63|21053088"
@@ -127565,6 +128441,9 @@
         "mov_general_gasha_bg_support_csprt-3-0118.usm": [
             "705100:0106|uRbCEG|419cc61269107e9626d190ae87345ad2|11668896"
         ],
+        "mov_general_gasha_bg_support_csprt-3-0119.usm": [
+            "705100:0112|yElXCm|77f80572813986b3685b30c20eba239a|12963488"
+        ],
         "mov_general_gasha_live_i_card-skin-amao-3-000-result.usm": [
             "705000:0009|Jjjcgs|36316813e19f1d67ae52e23ee8e105dd|2057248"
         ],
@@ -127736,6 +128615,9 @@
         ],
         "mov_general_gasha_live_i_card-skin-fktn-3-017-result.usm": [
             "705000:0194|g17aKK|8f17fb05bb61837e730126e5a590ec57|1958848"
+        ],
+        "mov_general_gasha_live_i_card-skin-fktn-3-018-result.usm": [
+            "705100:0112|q2gEob|b846fe7c4cb5c014cbe165e136a75baa|2227200"
         ],
         "mov_general_gasha_live_i_card-skin-fktn-3-019-result.usm": [
             "705100:0014|i7zrgo|1aadcbdc8bb5e0ab95e3908c67968d79|2052288"
@@ -127988,6 +128870,9 @@
         ],
         "mov_general_gasha_live_i_card-skin-hume-3-018-result.usm": [
             "705100:0017|sY1UGW|a24d7b3330b6b3f8805f5b9fa464ed3b|2045472"
+        ],
+        "mov_general_gasha_live_i_card-skin-hume-3-020-result.usm": [
+            "705100:0112|Lmt6Z0|78346872e0d8e95bd963d0d7250c1066|2206784"
         ],
         "mov_general_gasha_live_i_card-skin-hume-3-021-result.usm": [
             "705100:0039|fpHJPj|40828e53f47ce2799398323a58f3ee43|1965504"
@@ -128708,8 +129593,14 @@
         "mov_title-03-07.usm": [
             "705100:0078|XG2Ann|5357548200cc3d031f2fef782fa94d38|30106240"
         ],
+        "mov_title-03-08.usm": [
+            "705100:0112|4nwj62|cff41382430185818cc7ffbfe552cdab|33612064"
+        ],
         "mov_tutorial_tutorial-receive-idolcard_bg_cidol-amao-3-000.usm": [
             "705000:0009|9lG0qJ|cc90a66f7511059a9b9414b6c850fb4e|8214528"
+        ],
+        "mov_tutorial_tutorial-receive-idolcard_bg_cidol-atbm-3-000.usm": [
+            "705100:0112|HomRjk|fd3a343ae5ade5e20228bcbc51612423|8480704"
         ],
         "mov_tutorial_tutorial-receive-idolcard_bg_cidol-fktn-3-000.usm": [
             "705000:0009|B2YC0d|c3764f408b17255115cbcdd25d634ee1|6262784"
@@ -128781,7 +129672,8 @@
             "705100:0071|GYYWG3|f86ea76e532d81e4c4f6cd1d01390cca|23488",
             "705100:0075|VpqoqZ|e1b80a64ca43ac244bf60218e4b4106b|25584",
             "705100:0097|gIItOI|53aa6f9ba3049a4345621e13232f954f|27040",
-            "705100:0106|WTde9z|850c3072dc220b61d59c5ba9d566199c|25632"
+            "705100:0106|WTde9z|850c3072dc220b61d59c5ba9d566199c|25632",
+            "705100:0112|x0lFDD|349871ee62d98151327430d5aa7e4b9b|27776"
         ],
         "sud_bgm_adv_all-001-amao_normal-004.acb": [
             "705000:0009|54BEQP|1bca222e33ccd581bedf736d9a4808a3|10752"
@@ -128926,6 +129818,12 @@
         ],
         "sud_bgm_adv_daily-002.awb": [
             "705000:0009|xRjCFb|6c5992e9d1869ebe1c5cb97c01e6c413|1453610"
+        ],
+        "sud_bgm_adv_daily-003.acb": [
+            "705100:0112|TSJhUT|d5b68f2910efc17827dc8451287caeb8|15008"
+        ],
+        "sud_bgm_adv_daily-003.awb": [
+            "705100:0112|6BI4DA|f50fc5e72097c8986912c681653e08aa|1815754"
         ],
         "sud_bgm_adv_emotional-001.acb": [
             "705000:0009|MNZSmQ|310c471b182f340a7575d27a219add57|15008"
@@ -132804,6 +133702,24 @@
         "sud_music_general_bgm_adv_audition-001.mp3": [
             "705000:0045|FyG49u|fb4d058ab191ad04a1cc81e87195646f|963516"
         ],
+        "sud_music_general_bgm_adv_beach_001.acb": [
+            "705100:0112|OhQh10|03980f7d3c6f75228c75bcd8c40d507e|10752"
+        ],
+        "sud_music_general_bgm_adv_beach_001.awb": [
+            "705100:0112|1fWEVE|9c3f19f9d02dc2f6d6c44802e3d42cc5|2230950"
+        ],
+        "sud_music_general_bgm_adv_beach_001.mp3": [
+            "705100:0112|TtcrPR|6ec842e11fad2bb9c6ee87a10634e2c0|1117045"
+        ],
+        "sud_music_general_bgm_adv_christmas-001.acb": [
+            "705100:0112|j54sx7|1998762dec722c0d0777540adc4b744c|10752"
+        ],
+        "sud_music_general_bgm_adv_christmas-001.awb": [
+            "705100:0112|X2METg|25d986a3dd05a6fca91287ec8ff62821|2702212"
+        ],
+        "sud_music_general_bgm_adv_christmas-001.mp3": [
+            "705100:0112|zto9Ci|e618ea41864563389448f62db47645ca|1352926"
+        ],
         "sud_music_general_bgm_adv_comical-001.acb": [
             "705000:0045|bfYh1y|b993f38d0f59b2c5a4ed90ddbbe49eaf|10720"
         ],
@@ -132849,6 +133765,15 @@
         "sud_music_general_bgm_adv_emotional-001.mp3": [
             "705000:0045|oCkU3x|1c63eb5061583d4cba06328cd78d211e|1301052"
         ],
+        "sud_music_general_bgm_adv_emotional-002.acb": [
+            "705100:0112|WnWVzd|b9c87cac1f84678ad90077fbfca5e41f|10752"
+        ],
+        "sud_music_general_bgm_adv_emotional-002.awb": [
+            "705100:0112|xKufKH|f551b1530594150c9aab482347d80210|2434868"
+        ],
+        "sud_music_general_bgm_adv_emotional-002.mp3": [
+            "705100:0112|h2zZYk|16e9bdb0c8f668cfde790003414be83a|1219294"
+        ],
         "sud_music_general_bgm_adv_end-001.acb": [
             "705000:0045|nwwfx8|2c704cb04d0bb6bb39078060df9ac55e|10688"
         ],
@@ -132876,6 +133801,15 @@
         "sud_music_general_bgm_adv_fktn-001.mp3": [
             "705000:0045|NzjF4L|02a199b1b27017459e0e1ccc98cefea8|1067550"
         ],
+        "sud_music_general_bgm_adv_foreboding-001.acb": [
+            "705100:0112|7tcQgX|b50939e24526538cb0bd46fdc0813625|10752"
+        ],
+        "sud_music_general_bgm_adv_foreboding-001.awb": [
+            "705100:0112|fCCCt2|b9e92711a652d61c58d426a952a191f6|2544670"
+        ],
+        "sud_music_general_bgm_adv_foreboding-001.mp3": [
+            "705100:0112|0OquQQ|4b0ba84fc5f6eddc02bbda7931175212|1274590"
+        ],
         "sud_music_general_bgm_adv_gokugetsu-001.acb": [
             "705100:0088|Qjzzgp|d2f03967f8af1889df4739ca1b3cdc11|10752"
         ],
@@ -132884,6 +133818,15 @@
         ],
         "sud_music_general_bgm_adv_gokugetsu-001.mp3": [
             "705100:0088|nSWuXK|c4de5d775a5559947289e95fc531f501|1824095"
+        ],
+        "sud_music_general_bgm_adv_halloween-001.acb": [
+            "705100:0112|Zw7n5r|a8e0a43dbb6f6712efba43921c76a2b5|10752"
+        ],
+        "sud_music_general_bgm_adv_halloween-001.awb": [
+            "705100:0112|AiDx7a|8a1a682458ecc4f57800e9dbca9580cd|2599912"
+        ],
+        "sud_music_general_bgm_adv_halloween-001.mp3": [
+            "705100:0112|nPdZsx|f9881910aa15b2268d7dea7e5268a6d0|1302238"
         ],
         "sud_music_general_bgm_adv_happy-001.acb": [
             "705000:0045|3id4E0|3ef343b232b453ab0bebb06961834233|10720"
@@ -132911,6 +133854,33 @@
         ],
         "sud_music_general_bgm_adv_hmsz-001.mp3": [
             "705100:0088|izGqwq|0dfd646e9544d98812e265f6f9f13dbb|1114847"
+        ],
+        "sud_music_general_bgm_adv_howling-001.acb": [
+            "705100:0112|zC0NBf|1fbb1119c589ffcc73f8eaeb6c53ae54|10752"
+        ],
+        "sud_music_general_bgm_adv_howling-001.awb": [
+            "705100:0112|OLmId2|1f20670d62016364f5b096b75932618f|3112776"
+        ],
+        "sud_music_general_bgm_adv_howling-001.mp3": [
+            "705100:0112|7QIqIO|9abb7ff972c66a15e99c80b7bac12b9e|1558750"
+        ],
+        "sud_music_general_bgm_adv_howling-002.acb": [
+            "705100:0112|9XIs7K|3bf816ea97f027c4a6867e022eedad37|10752"
+        ],
+        "sud_music_general_bgm_adv_howling-002.awb": [
+            "705100:0112|roRp1c|5d735da10d59f2c4a3913ffa44751f1b|2480562"
+        ],
+        "sud_music_general_bgm_adv_howling-002.mp3": [
+            "705100:0112|4WNYUk|5a1ba005d08870a38ce494a0043ff71c|1242334"
+        ],
+        "sud_music_general_bgm_adv_howling-003.acb": [
+            "705100:0112|j3bEoC|94bcca92871634672c4941970658b55b|10752"
+        ],
+        "sud_music_general_bgm_adv_howling-003.awb": [
+            "705100:0112|G5y0w5|14f28b49ae60a6fbefd70a4555a57c0c|3305782"
+        ],
+        "sud_music_general_bgm_adv_howling-003.mp3": [
+            "705100:0112|0GDrWU|8b0a2fa72e068e85d2da0876a1eb62d5|1655134"
         ],
         "sud_music_general_bgm_adv_hrnm-001.acb": [
             "705000:0045|wUXIAb|926ad2802bc308273924bbd986a2fba6|10720"
@@ -132966,6 +133936,15 @@
         "sud_music_general_bgm_adv_kllj-001.mp3": [
             "705000:0045|ZUesV8|d53ca46461961bd84473410cbae5b19b|1221180"
         ],
+        "sud_music_general_bgm_adv_matsuri-001.acb": [
+            "705100:0112|F0Dbri|49e0b910025a2fa5db4341adcfdb0997|10752"
+        ],
+        "sud_music_general_bgm_adv_matsuri-001.awb": [
+            "705100:0112|y3YJVM|9ef656c404d370c69a85b3b7eed9f449|2689936"
+        ],
+        "sud_music_general_bgm_adv_matsuri-001.mp3": [
+            "705100:0112|0rf1Pl|3900ff43d7043d0447890d35dec45b91|1347166"
+        ],
         "sud_music_general_bgm_adv_outside-001.acb": [
             "705000:0045|pCmhcI|0e432eb55bd0d4edd72b59c95a345432|10720"
         ],
@@ -132993,6 +133972,15 @@
         "sud_music_general_bgm_adv_pretty-001.mp3": [
             "705000:0045|43ejGK|d5f603bb734bf62193453c41869e99d2|1205052"
         ],
+        "sud_music_general_bgm_adv_pretty-002.acb": [
+            "705100:0112|A3dgUi|c084c79c83a6198c57f2ee69c8bfdc73|10752"
+        ],
+        "sud_music_general_bgm_adv_pretty-002.awb": [
+            "705100:0112|bbCNgT|3f4ed52bf81b7eaedb9c857b0fc795f9|2340070"
+        ],
+        "sud_music_general_bgm_adv_pretty-002.mp3": [
+            "705100:0112|W18tTU|5036f8f06dc578f68b73ffc2dc136d8a|1172062"
+        ],
         "sud_music_general_bgm_adv_royal-001.acb": [
             "705000:0045|XEPvXR|82fab28ef89dc195da79ce17783bad00|10720"
         ],
@@ -133011,6 +133999,15 @@
         "sud_music_general_bgm_adv_serios-001.mp3": [
             "705000:0045|80FUeC|fbc05a403ae1ebc2572bb961f82eb65c|1287612"
         ],
+        "sud_music_general_bgm_adv_serios-002.acb": [
+            "705100:0112|WnNG4s|d8923a46ca8ae59bc5827493d82b6aa9|10752"
+        ],
+        "sud_music_general_bgm_adv_serios-002.awb": [
+            "705100:0112|X8DyXI|57e1de52e5562cb5774d099438c8850b|3035710"
+        ],
+        "sud_music_general_bgm_adv_serios-002.mp3": [
+            "705100:0112|gfU343|bf426c1b46340b6be408bac5065d6da8|1520350"
+        ],
         "sud_music_general_bgm_adv_shro-001.acb": [
             "705000:0045|wZ5Uz0|ea2b342dd67d6c1adca254d86c3f0752|10720"
         ],
@@ -133019,6 +134016,15 @@
         ],
         "sud_music_general_bgm_adv_shro-001.mp3": [
             "705000:0045|tYZXZu|2664935fe8133150d4fccfa305218d72|907806"
+        ],
+        "sud_music_general_bgm_adv_sportsday-001.acb": [
+            "705100:0112|ltsaGa|625e1d90625ccc1dded44d259e083d0e|10752"
+        ],
+        "sud_music_general_bgm_adv_sportsday-001.awb": [
+            "705100:0112|KECfPl|d7eba66549ef37888a6007819fe1c434|2037262"
+        ],
+        "sud_music_general_bgm_adv_sportsday-001.mp3": [
+            "705100:0112|IaOVij|68588e14f70ede8ab7d9e2e26964d574|1020382"
         ],
         "sud_music_general_bgm_adv_ssmk-001.acb": [
             "705000:0045|XrIKFg|bb1fa5673c886dd62f2896b6741c8e00|10720"
@@ -133029,6 +134035,15 @@
         "sud_music_general_bgm_adv_ssmk-001.mp3": [
             "705000:0045|ihzZOu|59339cf8edd74f3567a24eff3d98e566|1070238"
         ],
+        "sud_music_general_bgm_adv_summer_001.acb": [
+            "705100:0112|0GePZS|16be06aa1a7a5c138b1d4bda89a6c0cc|10752"
+        ],
+        "sud_music_general_bgm_adv_summer_001.awb": [
+            "705100:0112|xZLu91|0f5bf07a47a92638154607f9db6db3d5|2093186"
+        ],
+        "sud_music_general_bgm_adv_summer_001.mp3": [
+            "705100:0112|1IPI2T|82b2deca4bf0467d5849b55c06e1d88c|1048414"
+        ],
         "sud_music_general_bgm_adv_ttmr-001.acb": [
             "705000:0045|wElWUf|da0bc68d6b1032cb6b41dfd9333c71a6|10720"
         ],
@@ -133038,6 +134053,51 @@
         "sud_music_general_bgm_adv_ttmr-001.mp3": [
             "705000:0045|9wxpM9|255f79a66e0809a26ad8009acafa746b|1128252"
         ],
+        "sud_music_general_bgm_adv_valentine-001.acb": [
+            "705100:0112|HG4LnV|1dbbdc089aa6ed45ec2bd0be27298f3b|10752"
+        ],
+        "sud_music_general_bgm_adv_valentine-001.awb": [
+            "705100:0112|kb9J3P|45388a71c52b1a5dc68d0e350809b9af|2661974"
+        ],
+        "sud_music_general_bgm_adv_valentine-001.mp3": [
+            "705100:0112|Ei5lui|989c453eff7d769fb0bd9733f42ba728|1332958"
+        ],
+        "sud_music_general_bgm_adv_victory-emotional-01.acb": [
+            "705100:0112|Q1FjW6|77e4768cb6e918ad73b3e71f1453f8f2|10752"
+        ],
+        "sud_music_general_bgm_adv_victory-emotional-01.awb": [
+            "705100:0112|sxww7A|e69564172383cd0db54dc76f6ceb7bfc|2971602"
+        ],
+        "sud_music_general_bgm_adv_victory-emotional-01.mp3": [
+            "705100:0112|fW2lzK|8fbf1513cbb56a8235fb4ed2021bb09a|1488094"
+        ],
+        "sud_music_general_bgm_adv_victory-emotional-02.acb": [
+            "705100:0112|ZnWf7x|3aff2b7008b96a8502d8960af4736a5b|10752"
+        ],
+        "sud_music_general_bgm_adv_victory-emotional-02.awb": [
+            "705100:0112|fQnNu6|ed39c117cc0fd93d4ba4c61280039b34|2351664"
+        ],
+        "sud_music_general_bgm_adv_victory-emotional-02.mp3": [
+            "705100:0112|z6Wj4w|ec1e8c1e68e039a1aecdaf6244f12b8d|1177822"
+        ],
+        "sud_music_general_bgm_adv_victory-upper-01.acb": [
+            "705100:0112|h8e132|ea1ec22a33113c57704cba4c9e541f7b|10752"
+        ],
+        "sud_music_general_bgm_adv_victory-upper-01.awb": [
+            "705100:0112|8yROE4|e8975bd4be51d59c7f3b69acd05974f8|2421228"
+        ],
+        "sud_music_general_bgm_adv_victory-upper-01.mp3": [
+            "705100:0112|xBaQvL|4f746014203fc337b624b66f4054bbf3|1212524"
+        ],
+        "sud_music_general_bgm_adv_victory-upper-02.acb": [
+            "705100:0112|5nT7lZ|42274bc761053e8bab3dfb6eb4e83ac4|10752"
+        ],
+        "sud_music_general_bgm_adv_victory-upper-02.awb": [
+            "705100:0112|QYyMMw|c3482ba4a8a04bd4a04a45765b28e336|2251410"
+        ],
+        "sud_music_general_bgm_adv_victory-upper-02.mp3": [
+            "705100:0112|UoMBoW|5e7256b8a70f5a711c8c80e6c3df426f|1127518"
+        ],
         "sud_music_general_bgm_contest_top-01.acb": [
             "705000:0045|1PiGld|4fe3f672033494f7cfaf3c60075622d2|10720"
         ],
@@ -133046,6 +134106,24 @@
         ],
         "sud_music_general_bgm_contest_top-01.mp3": [
             "705000:0045|26mZNN|053e4140d4476dfc101d81dfbfdf24d2|883260"
+        ],
+        "sud_music_general_bgm_general_event-highscore-001.acb": [
+            "705100:0112|AqnvPI|43079c9f04bf76432f1fbdc036ac498f|10752"
+        ],
+        "sud_music_general_bgm_general_event-highscore-001.awb": [
+            "705100:0112|uqckwk|1663987beaac2c08966825a8e16acf5d|2185938"
+        ],
+        "sud_music_general_bgm_general_event-highscore-001.mp3": [
+            "705100:0112|TAXYYi|0c6bf203d3b5d7fdf6d01f6e503ffa9b|1094878"
+        ],
+        "sud_music_general_bgm_general_event-tour-001.acb": [
+            "705100:0112|rVu8HI|42e60d2e4da51c15ef9a9ba1f717cc1d|10752"
+        ],
+        "sud_music_general_bgm_general_event-tour-001.awb": [
+            "705100:0112|VGh3YH|3a91661529aa6d45272a8ad250990e96|3777726"
+        ],
+        "sud_music_general_bgm_general_event-tour-001.mp3": [
+            "705100:0112|lLMbNC|e34e3dc07de1ef955075201c940deb0e|1891678"
         ],
         "sud_music_general_bgm_general_gasha-02.acb": [
             "705000:0045|fohpeO|b68fde16f708e1c1c9ee53cc007af69d|10720"
@@ -133073,6 +134151,15 @@
         ],
         "sud_music_general_bgm_general_kouka-001.mp3": [
             "705000:0141|bqkX1l|62ee80183959829a0c12723f890914b4|1413356"
+        ],
+        "sud_music_general_bgm_general_producerranking-001.acb": [
+            "705100:0112|DcbVM8|516b8876827ab4c3e420ec107a3cbc29|10752"
+        ],
+        "sud_music_general_bgm_general_producerranking-001.awb": [
+            "705100:0112|PPQpfo|237d8b644ab278cbaede1f170df1516b|3090270"
+        ],
+        "sud_music_general_bgm_general_producerranking-001.mp3": [
+            "705100:0112|xY6Efe|5c9397f8aa9faf19062bad7b5c3eaa41|1547230"
         ],
         "sud_music_general_bgm_general_tower-01.acb": [
             "705000:0141|rJnPnK|e32e682e1cabcab66137ab9894e26eef|10720"
@@ -133406,6 +134493,51 @@
         ],
         "sud_music_general_bgm_produce_lesson-result-02.mp3": [
             "705100:0088|UZenvk|00dea39dc1ad40eda8aeab8b44f69c09|1124831"
+        ],
+        "sud_music_general_bgm_produce_refine-exam-01.acb": [
+            "705100:0112|2wa9MJ|98bb8c7d104ff7c96e6685fc3ec5b853|10752"
+        ],
+        "sud_music_general_bgm_produce_refine-exam-01.awb": [
+            "705100:0112|WUpknH|e330621048d8180b4b2d407030a9c8fc|2428730"
+        ],
+        "sud_music_general_bgm_produce_refine-exam-01.mp3": [
+            "705100:0112|Chgc9I|161f2f826eaa214cd0c0a238200b808d|1216222"
+        ],
+        "sud_music_general_bgm_produce_refine-exam-02.acb": [
+            "705100:0112|cZBt2P|267ad78b02dbcf2914d97657f51d1640|10752"
+        ],
+        "sud_music_general_bgm_produce_refine-exam-02.awb": [
+            "705100:0112|jY4hxd|bb71ac088381b34ac907776a445a8763|2284146"
+        ],
+        "sud_music_general_bgm_produce_refine-exam-02.mp3": [
+            "705100:0112|gBzZKo|8c87929a0b27636a0616b7f6a4d7bdf6|1144030"
+        ],
+        "sud_music_general_bgm_produce_refine-select-01.acb": [
+            "705100:0112|4wRpah|702d427fd24141f24536b9aa019324b3|10752"
+        ],
+        "sud_music_general_bgm_produce_refine-select-01.awb": [
+            "705100:0112|bt8dQC|68bee597a12ba9a4d2eed6e071f97d6c|2516708"
+        ],
+        "sud_music_general_bgm_produce_refine-select-01.mp3": [
+            "705100:0112|d126FX|485d53bc4dbd1bc307d51867c92bbc64|1260382"
+        ],
+        "sud_music_general_bgm_produce_refine-select-02.acb": [
+            "705100:0112|71cUej|4034753a598ecb5fb763a47bdbc348ae|10752"
+        ],
+        "sud_music_general_bgm_produce_refine-select-02.awb": [
+            "705100:0112|nM0IdT|629e17730bc3d87daeacf3f413afc607|2447144"
+        ],
+        "sud_music_general_bgm_produce_refine-select-02.mp3": [
+            "705100:0112|Z6gZg7|d82d890d7c2c7b980a4723070ed3832a|1225438"
+        ],
+        "sud_music_general_bgm_produce_refine-top-01.acb": [
+            "705100:0112|fl3ieT|dea4deb671656470186b5e356d9d778a|10752"
+        ],
+        "sud_music_general_bgm_produce_refine-top-01.awb": [
+            "705100:0112|foIVnG|2dc95e6a9095f544e8294da74299a98f|2925226"
+        ],
+        "sud_music_general_bgm_produce_refine-top-01.mp3": [
+            "705100:0112|4gF1g7|e01d6a1cf15d13eb2cdbda626a41e6b3|1464670"
         ],
         "sud_music_general_bgm_produce_result-01.acb": [
             "705000:0045|Gg4gBo|39317dbdbe5123b41e795329ba458d5a|10720"
@@ -135779,6 +136911,15 @@
         "sud_vo_adv_cidol-fktn-3-016_03.acb": [
             "705000:0119|4cxSsj|228dcbb0358b879b0e6604586f068c48|3384832"
         ],
+        "sud_vo_adv_cidol-fktn-3-018_01.acb": [
+            "705100:0112|p9LjXY|49a03e6803a038e575b6370425cd8ebc|2912256"
+        ],
+        "sud_vo_adv_cidol-fktn-3-018_02.acb": [
+            "705100:0112|rVThpx|30e09a87880a6beb41dd058dab89a642|2386880"
+        ],
+        "sud_vo_adv_cidol-fktn-3-018_03.acb": [
+            "705100:0112|HbyIRx|34fe7c544911f671d45fda51e1f8361f|2375392"
+        ],
         "sud_vo_adv_cidol-fktn-3-019_01.acb": [
             "705100:0014|Of36Qm|9d6381cd9a827a1d1edace3da6b8c867|2153376"
         ],
@@ -136157,6 +137298,15 @@
         ],
         "sud_vo_adv_cidol-hume-3-018_03.acb": [
             "705100:0017|xcnj9Z|1dba31e47facd55801898c92db7706ce|2118176"
+        ],
+        "sud_vo_adv_cidol-hume-3-020_01.acb": [
+            "705100:0112|fkDPX0|947fe16b09dacb9d7583237f5dd76925|2056384"
+        ],
+        "sud_vo_adv_cidol-hume-3-020_02.acb": [
+            "705100:0112|C7txKR|927dd9d231b57b7c59577c289c6346cd|1915040"
+        ],
+        "sud_vo_adv_cidol-hume-3-020_03.acb": [
+            "705100:0112|AI3kK7|f952124642e7241cf873ba4523795146|1713248"
         ],
         "sud_vo_adv_cidol-hume-3-022_01.acb": [
             "705100:0066|4aaoTl|c42df1d10ef118f44f8856900c45cfa1|1441984"
@@ -138405,6 +139555,15 @@
         "sud_vo_adv_csprt-3-0118_03.acb": [
             "705100:0106|eq1eMW|692fa0cf4535ca95b550a1a08bb641bb|1361248"
         ],
+        "sud_vo_adv_csprt-3-0119_01.acb": [
+            "705100:0112|mbzdRJ|7cfe2b7d9acca17f0f12568e3c411518|1799712"
+        ],
+        "sud_vo_adv_csprt-3-0119_02.acb": [
+            "705100:0112|iDlncp|ca8430a0d37d2b2d0f075c234131a8c6|1284576"
+        ],
+        "sud_vo_adv_csprt-3-0119_03.acb": [
+            "705100:0112|zt8tBA|22bcb715b1ad625799b540d9c6633769|1464320"
+        ],
         "sud_vo_adv_csprt-3-0122_01.acb": [
             "705100:0083|Z5oUop|0084c25b1457cbd274696947e56370ee|1518528"
         ],
@@ -138413,6 +139572,15 @@
         ],
         "sud_vo_adv_csprt-3-0122_03.acb": [
             "705100:0083|glYINx|694d9bd2261aa4d30ae977a962eabc9d|1674080"
+        ],
+        "sud_vo_adv_csprt-3-0137_01.acb": [
+            "705100:0112|HoQePl|cb8824a6a642239f468f9f352e98f33c|1344640"
+        ],
+        "sud_vo_adv_csprt-3-0137_02.acb": [
+            "705100:0112|6tAiya|48fae5caa3b25d8f7f7290c37babbaba|1479264"
+        ],
+        "sud_vo_adv_csprt-3-0137_03.acb": [
+            "705100:0112|6zujzt|f6c461b348397bdd284ad4c5c76d1005|1319936"
         ],
         "sud_vo_adv_dear_amao_001.acb": [
             "705000:0009|pk7yGB|6a7048963e8849d70fff1956d82f2192|2311392"
@@ -140445,6 +141613,21 @@
         ],
         "sud_vo_adv_event_031_main-06.acb": [
             "705100:0093|H65UX5|a7ce13f8a504729b00993e9111dee063|3499328"
+        ],
+        "sud_vo_adv_event_032_main-01.acb": [
+            "705100:0112|PHkAVi|281d02f4d04e709f56c7fc98b6a9170c|3258016"
+        ],
+        "sud_vo_adv_event_032_main-02.acb": [
+            "705100:0112|uJtbQ2|777b602edfe78c9233fea074367eff54|3879456"
+        ],
+        "sud_vo_adv_event_032_main-03.acb": [
+            "705100:0112|wp97XM|4aa33c3c1586af8826726361f3220d1d|3542400"
+        ],
+        "sud_vo_adv_event_032_main-04.acb": [
+            "705100:0112|jayql4|c78c1e68f47156ddb8ec40273722a751|3643104"
+        ],
+        "sud_vo_adv_event_032_main-05.acb": [
+            "705100:0112|CYgzjB|2778798f40540486314f4bda1112794a|2837600"
         ],
         "sud_vo_adv_event_highscore_introduction-01.acb": [
             "705000:0009|NWwvjL|fcf3ba0e920b5164aeb682d4dadd431d|481312"
@@ -148831,6 +150014,12 @@
         "sud_vo_system_amao-cstm-0184_02.acb": [
             "705100:0093|4XaAws|278c012402d30d6005d1c082d6c99a9c|64608"
         ],
+        "sud_vo_system_amao-cstm-0196_01.acb": [
+            "705100:0112|44t3mN|5b3523c805131e979f40c53fc9ef6877|72800"
+        ],
+        "sud_vo_system_amao-cstm-0196_02.acb": [
+            "705100:0112|Mp1v5c|8ae4c74c0820ab7b4a98e021bf589d08|57472"
+        ],
         "sud_vo_system_amao-othr-0002_01.acb": [
             "705000:0009|TdxOls|d8023489f954f34e4ec471e970ba0e41|62528"
         ],
@@ -150042,6 +151231,12 @@
         ],
         "sud_vo_system_atbm-cstm-0184_02.acb": [
             "705100:0093|JJkluF|dc8d638de072272b4b8501e91311d8ae|82688"
+        ],
+        "sud_vo_system_atbm-cstm-0196_01.acb": [
+            "705100:0112|nc9wOB|52dcfc88c56f9b5248b1de1494b7f3f9|71104"
+        ],
+        "sud_vo_system_atbm-cstm-0196_02.acb": [
+            "705100:0112|UBtEvu|e5a815f781c23322ec4ed1b638c5d9cc|60864"
         ],
         "sud_vo_system_atbm-othr-0002_01.acb": [
             "705000:0141|XWni3J|d781f2f744dc794c05c77b62fb65d5b1|66624"
@@ -152414,6 +153609,45 @@
         "sud_vo_system_cidol-fktn-3-017_home_cmmn-03.acb": [
             "705000:0194|LRU7J7|21a47937442649a6ee4c589d4692b28a|77920"
         ],
+        "sud_vo_system_cidol-fktn-3-018_home_cmmn-01.acb": [
+            "705100:0112|6s5po9|2335f140447e1a795bb62da895d8fd89|65984"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_home_cmmn-02.acb": [
+            "705100:0112|PxqlAG|e8cbfe4538be507ae4f68de5ec6e2143|90208"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_home_cmmn-03.acb": [
+            "705100:0112|iF8ZCo|9a6fbccd2a093860c4f7eba7c6152d20|56448"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_idol_details-01.acb": [
+            "705100:0112|1KksGi|e1a68bc0720045ccf319685b679c1b59|63264"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_idol_details-02.acb": [
+            "705100:0112|46RNPD|40680c253e703f7dff35bc7d74fdbfeb|74176"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_idol_potential-01.acb": [
+            "705100:0112|HDgYn0|2fd4d0303ae957d1c54ae4f24cd3e060|58144"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_schedule-01.acb": [
+            "705100:0112|dB7qgL|516e38adc31193eed8f122a7b4087811|79616"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_schedule-02.acb": [
+            "705100:0112|UsxZSc|da1d4575654beb3b835d6ded9cbb359c|69408"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_schedule-03.acb": [
+            "705100:0112|NdIXwg|a90a2197b425cf708afeabace18dd253|75520"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_schedule-04.acb": [
+            "705100:0112|Cj15C1|3890295fe59fb320977a6646db696b47|78272"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_skillcard-01.acb": [
+            "705100:0112|PvfXJJ|c6e642216bcd75c3ed79fe0253aaae86|30560"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_skillcard-02.acb": [
+            "705100:0112|f0X0p0|7e17eef6f70a30ac317a6069ded756cc|28160"
+        ],
+        "sud_vo_system_cidol-fktn-3-018_produce_start-01.acb": [
+            "705100:0112|SPVPB6|2ccadcc8d9721405a9e4926110753bad|52000"
+        ],
         "sud_vo_system_cidol-fktn-3-019_home_cmmn-01.acb": [
             "705100:0014|8YQfDW|ee7709827c31a832dbc5156209ba2895|92256"
         ],
@@ -154600,6 +155834,45 @@
         ],
         "sud_vo_system_cidol-hume-3-018_produce_start-01.acb": [
             "705100:0017|NP1r1C|fac40fdea7c2deed390078ec3f79f3dc|39712"
+        ],
+        "sud_vo_system_cidol-hume-3-020_home_cmmn-01.acb": [
+            "705100:0112|WOihQx|5230571a55de6b76d63a08032c796e9f|79296"
+        ],
+        "sud_vo_system_cidol-hume-3-020_home_cmmn-02.acb": [
+            "705100:0112|Vt8cK5|eece047724fa7d9fb41b9327782809f1|71104"
+        ],
+        "sud_vo_system_cidol-hume-3-020_home_cmmn-03.acb": [
+            "705100:0112|3ZdXgo|6c3d880e066f44c95355f55d80233f62|54048"
+        ],
+        "sud_vo_system_cidol-hume-3-020_idol_details-01.acb": [
+            "705100:0112|bJeTvu|00c867da7a78950fc09e014774b7859e|41088"
+        ],
+        "sud_vo_system_cidol-hume-3-020_idol_details-02.acb": [
+            "705100:0112|e4yTOJ|7302d6e8785c6026817913f1af4acfcd|41088"
+        ],
+        "sud_vo_system_cidol-hume-3-020_idol_potential-01.acb": [
+            "705100:0112|Pj077x|303f1f5644031dd38f38aa61f455dffb|66656"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_schedule-01.acb": [
+            "705100:0112|mDL1gw|12b10c36b224aa1a8fee4cc48807b1a7|60192"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_schedule-02.acb": [
+            "705100:0112|w0OIiV|eda05e823a51bc1c70b314f44106bcf6|63936"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_schedule-03.acb": [
+            "705100:0112|EruRce|cbc87e982287ef7b84d60588445c42ac|66336"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_schedule-04.acb": [
+            "705100:0112|q4DoHU|0b1cce4a27f9ae5719df09ecb56eb946|59840"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_skillcard-01.acb": [
+            "705100:0112|pB3kvT|d65e504b0a356c95ae9e85a1093b7e04|26816"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_skillcard-02.acb": [
+            "705100:0112|H9F15E|804c34482ca6a5f28cba62b585fea8a3|28512"
+        ],
+        "sud_vo_system_cidol-hume-3-020_produce_start-01.acb": [
+            "705100:0112|VxTbjV|6c87c32afdd69074b769bfd976ed5949|43488"
         ],
         "sud_vo_system_cidol-hume-3-021_home_cmmn-01.acb": [
             "705100:0039|ostyg6|3ed5a5ac4c28bd634475045369f556fd|72448"
@@ -159683,6 +160956,15 @@
         "sud_vo_system_csprt-3-0118_03-hmsz.acb": [
             "705100:0106|LSF7ls|22ce0917c99b0f7c4bfe793aa33cdb29|61216"
         ],
+        "sud_vo_system_csprt-3-0119_01-ssmk.acb": [
+            "705100:0112|SyGB2k|cf0d87755ada780d85513c140be1ba8a|94624"
+        ],
+        "sud_vo_system_csprt-3-0119_02-kllj.acb": [
+            "705100:0112|ZcYbuq|d3ae465641a9a0eeb67ffae3eee4e6c7|50976"
+        ],
+        "sud_vo_system_csprt-3-0119_03-fktn.acb": [
+            "705100:0112|bwtQnN|cde53ab9f8ebd6dd9eb88e29a0a2bb20|144064"
+        ],
         "sud_vo_system_csprt-3-0122_01-kcna.acb": [
             "705100:0083|QMDZfV|b0fe974944d528985af6f053897987d8|127360"
         ],
@@ -159691,6 +160973,15 @@
         ],
         "sud_vo_system_csprt-3-0122_03-kcna.acb": [
             "705100:0083|8Zui6c|a2c6c05b63f731817ac4a244e68d65c9|63584"
+        ],
+        "sud_vo_system_csprt-3-0137_01-atbm.acb": [
+            "705100:0112|U8LQ0e|f92254c5ef0ea3ba0757bc39f7b75ba5|61536"
+        ],
+        "sud_vo_system_csprt-3-0137_02-ttmr.acb": [
+            "705100:0112|RT4Sqe|6cfde7bc8b45808b46cdee6d0a2e1c10|86784"
+        ],
+        "sud_vo_system_csprt-3-0137_03-atbm.acb": [
+            "705100:0112|pJsZmX|0a7d614de4f52c13dec00ebe9c8d8e74|68384"
         ],
         "sud_vo_system_dear_amao_021-01.acb": [
             "705000:0132|efc4GV|8ad2792bcf877ebc8e68a1776e4a0a86|44800"
@@ -162182,6 +163473,132 @@
         "sud_vo_system_event-031_06_atbm-03.acb": [
             "705100:0093|nqdCGD|7f011d700b529629146eb28f6789a5e3|46560"
         ],
+        "sud_vo_system_event-032_01_atbm-01.acb": [
+            "705100:0112|kxQXFg|a1330a8fd4b5f9edf0dae7213cfa3b76|88832"
+        ],
+        "sud_vo_system_event-032_01_atbm-02.acb": [
+            "705100:0112|l1bLgD|915ac552e7a77c922281b77159c6960d|82016"
+        ],
+        "sud_vo_system_event-032_01_atbm-03.acb": [
+            "705100:0112|ewVygO|f9c7f8074004af6eae1c9e823f4173e8|63584"
+        ],
+        "sud_vo_system_event-032_01_fktn-01.acb": [
+            "705100:0112|wbhKg1|8fb9e0c06192a899fabcb01cdf29b649|116096"
+        ],
+        "sud_vo_system_event-032_01_fktn-02.acb": [
+            "705100:0112|6UFasU|71bac73764aab070424487e22cd97b27|70752"
+        ],
+        "sud_vo_system_event-032_01_fktn-03.acb": [
+            "705100:0112|GG8JhP|e140a455d93b8cb09cd390032f74149c|84736"
+        ],
+        "sud_vo_system_event-032_01_ttmr-01.acb": [
+            "705100:0112|wLwgGN|9012b4f7f3cd072034aa1296263f457a|50304"
+        ],
+        "sud_vo_system_event-032_01_ttmr-02.acb": [
+            "705100:0112|NkUIBa|38703ef9b984f9c9526c86f484de4730|90208"
+        ],
+        "sud_vo_system_event-032_01_ttmr-03.acb": [
+            "705100:0112|EAlFyl|1da249699fcbb4caaf66c5cf4e8ec8cc|25056"
+        ],
+        "sud_vo_system_event-032_02_atbm-01.acb": [
+            "705100:0112|iwacLL|8869930d3a2e219f49191b4229e249fc|99072"
+        ],
+        "sud_vo_system_event-032_02_atbm-02.acb": [
+            "705100:0112|g2qsZU|e88af230191b032028dc768912b0b833|36320"
+        ],
+        "sud_vo_system_event-032_02_atbm-03.acb": [
+            "705100:0112|IENNyg|72c3d083f165f81af201c631dfa3f05f|65984"
+        ],
+        "sud_vo_system_event-032_02_jsna-01.acb": [
+            "705100:0112|lgzRap|c8b6095c193a95e602ed80152dfce969|137600"
+        ],
+        "sud_vo_system_event-032_02_jsna-02.acb": [
+            "705100:0112|Iwfxnc|4dec02a78d62b71d91a70e059fc7e16a|69728"
+        ],
+        "sud_vo_system_event-032_02_jsna-03.acb": [
+            "705100:0112|gF4IpC|95c62252ccb573e55a73c70806aab4c3|91232"
+        ],
+        "sud_vo_system_event-032_02_ttmr-01.acb": [
+            "705100:0112|gCG5fF|fe4138c1e865a4f3824e400eecf4dff7|75872"
+        ],
+        "sud_vo_system_event-032_02_ttmr-02.acb": [
+            "705100:0112|Aw39o2|7adf4a9848021579c4a75db9cfc4963c|73472"
+        ],
+        "sud_vo_system_event-032_02_ttmr-03.acb": [
+            "705100:0112|VJVNuu|ff928156c9c62a541f373c85231223cd|105888"
+        ],
+        "sud_vo_system_event-032_03_atbm-01.acb": [
+            "705100:0112|Ue9vNH|6a0c203fd433aa28da343365400e35e2|42112"
+        ],
+        "sud_vo_system_event-032_03_atbm-02.acb": [
+            "705100:0112|BvA1kM|5c8a5561614867cf94f2d6830b6b8d8a|86432"
+        ],
+        "sud_vo_system_event-032_03_atbm-03.acb": [
+            "705100:0112|3eYJlR|38c9be9e37174b6da80a47da51fea2a0|67680"
+        ],
+        "sud_vo_system_event-032_03_fktn-01.acb": [
+            "705100:0112|Lk1eTe|76c894caa4b31c4bbe15c09148b85167|71104"
+        ],
+        "sud_vo_system_event-032_03_fktn-02.acb": [
+            "705100:0112|ltUwhT|5faded9f9f4e00834f1d2ff77d6201b4|108608"
+        ],
+        "sud_vo_system_event-032_03_fktn-03.acb": [
+            "705100:0112|skIfsx|0e15bb2771c05778a2b22eba9678f1ce|122240"
+        ],
+        "sud_vo_system_event-032_03_jsna-01.acb": [
+            "705100:0112|9cK5jY|6ff278fdb533a07909f8e88b7de99c4a|66656"
+        ],
+        "sud_vo_system_event-032_03_jsna-02.acb": [
+            "705100:0112|uSGFaS|a7b180452218b92efb522e406ab21a9b|97344"
+        ],
+        "sud_vo_system_event-032_03_jsna-03.acb": [
+            "705100:0112|j2cheH|dcf95e24cd3fbc793412ef36654802a8|100096"
+        ],
+        "sud_vo_system_event-032_03_ttmr-01.acb": [
+            "705100:0112|x1Mlhz|07c8fd159be4e1a96dd3635e02102424|32224"
+        ],
+        "sud_vo_system_event-032_03_ttmr-02.acb": [
+            "705100:0112|haAdA3|4a309b2a1725ea1e5c0acc53c934750e|46560"
+        ],
+        "sud_vo_system_event-032_03_ttmr-03.acb": [
+            "705100:0112|uCwkMn|b7b6e0656a0e65117562f3ffa1b8a82c|34272"
+        ],
+        "sud_vo_system_event-032_04_fktn-01.acb": [
+            "705100:0112|1GGfEt|2c3a654055121ed5fbd13b9eb2909aed|91552"
+        ],
+        "sud_vo_system_event-032_04_fktn-02.acb": [
+            "705100:0112|ibApFm|cda38efc219915b8b1e0a231b9cc7678|88160"
+        ],
+        "sud_vo_system_event-032_04_fktn-03.acb": [
+            "705100:0112|6bI003|a54122d2aa60783f5427455700200f17|45856"
+        ],
+        "sud_vo_system_event-032_04_jsna-01.acb": [
+            "705100:0112|lmXEO7|91341836628e94b2378a89fb75d025f7|55424"
+        ],
+        "sud_vo_system_event-032_04_jsna-02.acb": [
+            "705100:0112|33YMrD|23abbcd2fbef30232a970772d79186f0|60864"
+        ],
+        "sud_vo_system_event-032_04_jsna-03.acb": [
+            "705100:0112|7fuD3x|f7d1b6f21b85e51361327b4b12982e1c|28480"
+        ],
+        "sud_vo_system_event-032_05_atbm-01.acb": [
+            "705100:0112|WdND6c|dbb4678c45ef0e74f9d130c3dc794e89|73472"
+        ],
+        "sud_vo_system_event-032_05_atbm-02.acb": [
+            "705100:0112|heuVhb|b64a00bd0853b41f01fa07a5b3180264|48608"
+        ],
+        "sud_vo_system_event-032_05_atbm-03.acb": [
+            "705100:0112|WGIsWU|1d5c9c9847c05c1e97bff8bf9553a105|44160"
+        ],
+        "sud_vo_system_event-032_05_ttmr-01.acb": [
+            "705100:0112|NzfYqM|3c92d0c132fc89333346da7ebd9718c6|43136"
+        ],
+        "sud_vo_system_event-032_05_ttmr-02.acb": [
+            "705100:0112|vpJgjh|93e4c68e3f8560b4236f5c7e256844c5|62240"
+        ],
+        "sud_vo_system_event-032_05_ttmr-03.acb": [
+            "705100:0112|6896IU|ec8bd65592e1b49babfaeb55ac04bb75|41088"
+        ],
         "sud_vo_system_fktn-casl-0000_01.acb": [
             "705000:0009|SadTKB|9f2feaeb01c0bfd718adca422c63cc63|51968"
         ],
@@ -162344,6 +163761,12 @@
         "sud_vo_system_fktn-cstm-0128_02.acb": [
             "705000:0194|pAHkAY|14858883abc39ca7ab00cca66157937a|83360"
         ],
+        "sud_vo_system_fktn-cstm-0136_01.acb": [
+            "705100:0112|2Sw4Mt|923cf71d7f12cde26df6142aa2e30c62|80320"
+        ],
+        "sud_vo_system_fktn-cstm-0136_02.acb": [
+            "705100:0112|S2eqfY|33adb5602de3e72d5e10ee0f90f63e82|87456"
+        ],
         "sud_vo_system_fktn-cstm-0138_01.acb": [
             "705100:0014|lo6NY0|d5940f533a29feb67b89bf2a9d4c60cf|77568"
         ],
@@ -162367,6 +163790,12 @@
         ],
         "sud_vo_system_fktn-cstm-0181_02.acb": [
             "705100:0066|FrnxOP|1c848c4dae7b3d2686517e93541a3c2c|63264"
+        ],
+        "sud_vo_system_fktn-cstm-0196_01.acb": [
+            "705100:0112|iQbcCy|b62f6a2026e6438c4fc2df9ae13dcbe7|70752"
+        ],
+        "sud_vo_system_fktn-cstm-0196_02.acb": [
+            "705100:0112|6eL8gj|255cfaaeae15fba3077318cca11bd1e3|71104"
         ],
         "sud_vo_system_fktn-othr-0002_01.acb": [
             "705000:0009|EuldJI|7c65e66ecfa713a6657b44813bb3724b|83008"
@@ -163478,6 +164907,12 @@
         "sud_vo_system_hkne-cstm-0111_02.acb": [
             "705100:0088|o7l2kj|ae4aa742d3c7a8327cb1531e87bc2947|54048"
         ],
+        "sud_vo_system_hkne-cstm-0196_01.acb": [
+            "705100:0112|MgmGKH|cdb2dd0fc49acd5637eaefbf46e93a18|68032"
+        ],
+        "sud_vo_system_hkne-cstm-0196_02.acb": [
+            "705100:0112|TwwTZp|5cfd861c2c9773645f9121a5ae7914bf|88160"
+        ],
         "sud_vo_system_hkne-othr-0002_01.acb": [
             "705100:0088|RwQvMZ|1d753ec22f545f89efae974ad3ff7906|72448"
         ],
@@ -164272,6 +165707,12 @@
         ],
         "sud_vo_system_hmsz-cstm-0181_02.acb": [
             "705100:0066|EVBGfj|aba8543e5f14f0dab7a3d44d8b3aa22a|73824"
+        ],
+        "sud_vo_system_hmsz-cstm-0196_01.acb": [
+            "705100:0112|lDiiiW|f26f443be92e640184cb00a4864b9981|80320"
+        ],
+        "sud_vo_system_hmsz-cstm-0196_02.acb": [
+            "705100:0112|sQgos5|23be4ad8a3d4547324a4d9f300ed9615|82688"
         ],
         "sud_vo_system_hmsz-othr-0002_01.acb": [
             "705000:0045|Uz2jYK|9f479f9b1304815f08517a928287401a|66976"
@@ -165558,6 +166999,12 @@
         "sud_vo_system_hrnm-cstm-0181_02.acb": [
             "705100:0066|tOyP9k|da22b83d7e4abae29ed0341c5f89b275|79296"
         ],
+        "sud_vo_system_hrnm-cstm-0196_01.acb": [
+            "705100:0112|GteeVg|6651b3e458f9d84efca5fb0a03443a1e|89184"
+        ],
+        "sud_vo_system_hrnm-cstm-0196_02.acb": [
+            "705100:0112|t0Eivg|9ad0ad73be29163abe54462b5d05717f|64960"
+        ],
         "sud_vo_system_hrnm-othr-0002_01.acb": [
             "705000:0009|tk2r2l|ca2e1a8aa30d9b241eb8dcf023a05608|75168"
         ],
@@ -166791,6 +168238,12 @@
         "sud_vo_system_hski-cstm-0179_02.acb": [
             "705100:0069|GwcX1s|ed23795f0cca7ce157e1d3926e47b41e|58144"
         ],
+        "sud_vo_system_hski-cstm-0196_01.acb": [
+            "705100:0112|A7NpiT|3776900b1b8b97b9852ca3a5e06365a2|68704"
+        ],
+        "sud_vo_system_hski-cstm-0196_02.acb": [
+            "705100:0112|Sdqj4R|2cfb93abef3e8e5f83d083b7390103ec|60512"
+        ],
         "sud_vo_system_hski-othr-0002_01.acb": [
             "705000:0009|QPMAcn|ab8d3828b10fa69f28ade23ef3b840e3|70048"
         ],
@@ -168009,6 +169462,12 @@
         "sud_vo_system_hume-cstm-0126_02.acb": [
             "705000:0194|Dp3wKN|f2bcacb6498dbb2cf01c3b16b21a2802|59520"
         ],
+        "sud_vo_system_hume-cstm-0136_01.acb": [
+            "705100:0112|rkM625|1f767d47033b2677446c09aab56ad27c|58496"
+        ],
+        "sud_vo_system_hume-cstm-0136_02.acb": [
+            "705100:0112|SnmanV|6093c4a84c994c1d4f5fb232d2dcf547|68704"
+        ],
         "sud_vo_system_hume-cstm-0138_01.acb": [
             "705100:0017|UThTfZ|f3d8fc1abecde09bda2d0ef709463436|65632"
         ],
@@ -168032,6 +169491,12 @@
         ],
         "sud_vo_system_hume-cstm-0181_02.acb": [
             "705100:0066|yMAMyl|a4105c562bd669bcd6c60fa63ddba04c|69408"
+        ],
+        "sud_vo_system_hume-cstm-0196_01.acb": [
+            "705100:0112|tKTkUN|0440f65b2f13d17de20d80b7a0269b1a|64960"
+        ],
+        "sud_vo_system_hume-cstm-0196_02.acb": [
+            "705100:0112|B6SBz6|2bc24c1a6b541eaf1584f65da7f4d9a3|61536"
         ],
         "sud_vo_system_hume-othr-0002_01.acb": [
             "705000:0009|Akk7bN|b0627b2c41eff6cda90c824690c0a6ce|71072"
@@ -169332,6 +170797,12 @@
         "sud_vo_system_jsna-cstm-0181_02.acb": [
             "705100:0066|XqlJU4|ac34f28c8080b9e1702d040188baa4f7|91552"
         ],
+        "sud_vo_system_jsna-cstm-0196_01.acb": [
+            "705100:0112|xEO7oU|4c8a796c5cbf6c31735719d63a64814c|80640"
+        ],
+        "sud_vo_system_jsna-cstm-0196_02.acb": [
+            "705100:0112|AMDwF4|1205454ff95f4a5b7bf92306067905e2|49952"
+        ],
         "sud_vo_system_jsna-othr-0002_01.acb": [
             "705000:0009|E99upu|d994b4d0b0190f4d0503baa37c38677f|58784"
         ],
@@ -170622,6 +172093,12 @@
         "sud_vo_system_kcna-cstm-0181_02.acb": [
             "705100:0066|Tw8X4a|ec853bb4fe8d311303bec1accf33d234|71776"
         ],
+        "sud_vo_system_kcna-cstm-0196_01.acb": [
+            "705100:0112|MEoZPt|471a21a5974ef4d7fbc4087edc97dbf0|87808"
+        ],
+        "sud_vo_system_kcna-cstm-0196_02.acb": [
+            "705100:0112|Rs2Opb|804d37198561122d4fafc50bc54f9bc0|81344"
+        ],
         "sud_vo_system_kcna-othr-0002_01.acb": [
             "705000:0009|mL9Vhl|d7f651343c42b5e82032256c36d3419d|72416"
         ],
@@ -171833,6 +173310,12 @@
         ],
         "sud_vo_system_kllj-cstm-0179_02.acb": [
             "705100:0066|du890s|d8350aca7b024baac5fbfe37f2e2e14a|75872"
+        ],
+        "sud_vo_system_kllj-cstm-0196_01.acb": [
+            "705100:0112|FjRjV5|e8f34bbd1c678d22fa002ff0f575a58d|73824"
+        ],
+        "sud_vo_system_kllj-cstm-0196_02.acb": [
+            "705100:0112|Efpax5|62c834706197e9182eeb59df468f7ffb|77568"
         ],
         "sud_vo_system_kllj-othr-0002_01.acb": [
             "705000:0009|a1giBj|c116ec2b74204ccc370bb06f22968b9b|53664"
@@ -179061,6 +180544,12 @@
         "sud_vo_system_shro-cstm-0181_02.acb": [
             "705100:0066|Yks3MF|455053b728eaf167dae221c0a3df00e7|43488"
         ],
+        "sud_vo_system_shro-cstm-0196_01.acb": [
+            "705100:0112|fwPIEd|6da51995665dcb09c3394489409dade8|54048"
+        ],
+        "sud_vo_system_shro-cstm-0196_02.acb": [
+            "705100:0112|CpLU6o|9cc7320346f6c845e96bc61cd366a4f5|88480"
+        ],
         "sud_vo_system_shro-othr-0002_01.acb": [
             "705000:0009|S9brmN|1f44e29d5667d14c03ec790c8ab82a0b|117440"
         ],
@@ -180275,6 +181764,12 @@
         ],
         "sud_vo_system_ssmk-cstm-0181_02.acb": [
             "705100:0066|QwB8Wo|00de1f7130f39fe2afc3dada1757b4fb|77568"
+        ],
+        "sud_vo_system_ssmk-cstm-0196_01.acb": [
+            "705100:0112|5bFmmF|88010c54d1af68b921df01cb0134b4c6|65312"
+        ],
+        "sud_vo_system_ssmk-cstm-0196_02.acb": [
+            "705100:0112|CihIuV|504dd7ca0d397abe470961d2f8e8dd13|64608"
         ],
         "sud_vo_system_ssmk-othr-0002_01.acb": [
             "705000:0009|aZgeFF|90b4627dd1a8284fe6a98894c0948d6a|74816"
@@ -181532,6 +183027,12 @@
         ],
         "sud_vo_system_ttmr-cstm-0181_02.acb": [
             "705100:0066|mUwpyb|5481659ad3f1604a6f285d56c6a77aa0|69408"
+        ],
+        "sud_vo_system_ttmr-cstm-0196_01.acb": [
+            "705100:0112|4KVnnm|bf59ee9a0f58139cfe5506a52a8e3590|79296"
+        ],
+        "sud_vo_system_ttmr-cstm-0196_02.acb": [
+            "705100:0112|dhc0Ou|8db9ad917eb68ae7290ab8fd7695025f|88832"
         ],
         "sud_vo_system_ttmr-othr-0002_01.acb": [
             "705000:0009|Txx1G6|eda9348e4be1225bd305eeeeeaef9baa|84352"
