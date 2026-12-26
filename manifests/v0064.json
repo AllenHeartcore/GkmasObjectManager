@@ -1,6 +1,6 @@
 {
     "revision": [
-        111,
+        115,
         64
     ],
     "assetBundleList": [
@@ -818,6 +818,16 @@
             "state": "UPDATE",
             "md5": "e3adb092b77c1bcd2450094dcdf977f4",
             "objectName": "FwfPkG",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 22916,
+            "name": "img_tutorial_tutorialreceiveidolcard_002",
+            "size": 297736,
+            "crc": 3661991616,
+            "state": "UPDATE",
+            "md5": "2f5be13c96c09ac692a32da85519bc6b",
+            "objectName": "j7s1vM",
             "uploadVersionId": 205100
         },
         {
@@ -31112,6 +31122,1052 @@
             "md5": "ca21d7bfff3293c29aa66fa4fdde5b55",
             "objectName": "JX7lPT",
             "uploadVersionId": 205100
+        },
+        {
+            "id": 28868,
+            "name": "img_cos_costume_head_amao-cstm-0137_head",
+            "size": 27090,
+            "crc": 2637781695,
+            "state": "ADD",
+            "md5": "b2028ddcc2652d9a662ad80e30e12cbe",
+            "objectName": "4MFOZE",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28869,
+            "name": "img_cos_ssmk-cstm-0136_body",
+            "size": 47585,
+            "crc": 4226566548,
+            "state": "ADD",
+            "md5": "04838da814653a34f92f75691e14754f",
+            "objectName": "k9cuzL",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28870,
+            "name": "img_gasha_banner_gasha-01130-pickup-002-logo",
+            "size": 11008,
+            "crc": 4003651859,
+            "state": "ADD",
+            "md5": "9987fbd086941279547d91307444ea3c",
+            "objectName": "GibAo7",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28871,
+            "name": "mdl_chr_ssmk-cstm-0136_hair",
+            "size": 3311571,
+            "crc": 735102449,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "7e3a6d657ef26564d7835b2a0b89baff",
+            "objectName": "pFh6GV",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28872,
+            "name": "mdl_chr_amao-cstm-0136_hair",
+            "size": 4325036,
+            "crc": 2588340877,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "731c6a85110f1cd6fa99b21d7af3216e",
+            "objectName": "137SFb",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28873,
+            "name": "img_general_skillcard_ido-3_205",
+            "size": 30654,
+            "crc": 3598103791,
+            "state": "ADD",
+            "md5": "9c7c0cc531c26e685b137580e2d594fe",
+            "objectName": "kIg1Lg",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28874,
+            "name": "mdl_chr_ssmk-cstm-0136_face",
+            "size": 650143,
+            "crc": 366591918,
+            "dependencies": [
+                6641,
+                523,
+                1547,
+                15609
+            ],
+            "state": "ADD",
+            "md5": "0f3fff69b621a857b70d69c482a2cbad",
+            "objectName": "67b209",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28875,
+            "name": "img_general_csprt-3-0120_full",
+            "size": 810014,
+            "crc": 663151128,
+            "state": "ADD",
+            "md5": "96ae33e733fc49c0bc64380469ed46fc",
+            "objectName": "KnhMlH",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28876,
+            "name": "img_general_skillcard_ido-3_204",
+            "size": 31127,
+            "crc": 1763537613,
+            "state": "ADD",
+            "md5": "fd6e55ccf01f2fe83c85bfecf3f6356f",
+            "objectName": "YJQoIS",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28877,
+            "name": "img_general_home_gasha_gasha-01130-pickup-001",
+            "size": 15912,
+            "crc": 4014225509,
+            "state": "ADD",
+            "md5": "5557612a3c9cb174b791f848fc0a3983",
+            "objectName": "Xz0IGp",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28878,
+            "name": "img_general_cidol-amao-3-019_1-thumb-square",
+            "size": 9650,
+            "crc": 573293214,
+            "state": "ADD",
+            "md5": "4dcd5ed33f4e8c0923ad17c8738b239d",
+            "objectName": "WLxakZ",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28879,
+            "name": "img_notice_event_trail-event-012",
+            "size": 197340,
+            "crc": 3969208825,
+            "state": "ADD",
+            "md5": "f5189699b8a1a3b7dc273517a8690e85",
+            "objectName": "iL58pR",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28880,
+            "name": "img_cos_ssmk-cstm-0137_body",
+            "size": 47585,
+            "crc": 2692649030,
+            "state": "ADD",
+            "md5": "d7534eba5f275818abe828d908d0e252",
+            "objectName": "1ySEcN",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28881,
+            "name": "img_gasha_banner_gasha-01130-pickup-001-select-m",
+            "size": 52659,
+            "crc": 2839358734,
+            "state": "ADD",
+            "md5": "b66ab6dd03757fe3a193be5bb693e6f1",
+            "objectName": "cTov5k",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28882,
+            "name": "img_general_home_event_trail-event-012",
+            "size": 10524,
+            "crc": 2112489420,
+            "state": "ADD",
+            "md5": "3912e49f723ed5468af06792e09df6fc",
+            "objectName": "2VyTLt",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28883,
+            "name": "img_general_cidol-ssmk-3-019_0-full",
+            "size": 652042,
+            "crc": 1216565616,
+            "state": "ADD",
+            "md5": "86014d9bbf1d9cae321c5f78f417b735",
+            "objectName": "rEehrI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28884,
+            "name": "img_general_music_jacket_all-ssmk-016",
+            "size": 421242,
+            "crc": 996898314,
+            "state": "ADD",
+            "md5": "91097953fc54c108cf518f108ebbb67e",
+            "objectName": "nWmd0b",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28885,
+            "name": "img_general_cidol-amao-3-019_0-full",
+            "size": 782575,
+            "crc": 1653209582,
+            "state": "ADD",
+            "md5": "d2fe1d5c83d00106b7801cf33ad552ba",
+            "objectName": "UuAX9S",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28886,
+            "name": "img_general_comic4_0188",
+            "size": 227552,
+            "crc": 1795792410,
+            "state": "ADD",
+            "md5": "eed170b8a7f5df4d427e158d78d68c90",
+            "objectName": "7dyFGX",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28887,
+            "name": "img_general_cidol-amao-3-019_0-thumb-square",
+            "size": 9652,
+            "crc": 459428322,
+            "state": "ADD",
+            "md5": "af6b7a54dbf94c841143e14c9df01de9",
+            "objectName": "VOkN3z",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28888,
+            "name": "img_mov_general_gasha_bg_idol_cidol-amao-3-019",
+            "size": 431187,
+            "crc": 3299479626,
+            "state": "ADD",
+            "md5": "00c84d8bdc212c5c7fa342c5050cc78d",
+            "objectName": "KmIyJz",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28889,
+            "name": "img_general_cidol-amao-3-019_1-thumb-gasha",
+            "size": 50745,
+            "crc": 4294562307,
+            "state": "ADD",
+            "md5": "a139806b992772dc2e9b7c6bde5366f9",
+            "objectName": "hqOvJj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28890,
+            "name": "mdl_chr_ssmk-cstm-0137_hair",
+            "size": 3325467,
+            "crc": 3061048786,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "999f436063c6a38e9751ae3debccfafe",
+            "objectName": "R3o3AN",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28891,
+            "name": "img_general_cidol-ssmk-3-019_1-thumb-gasha",
+            "size": 51632,
+            "crc": 390991768,
+            "state": "ADD",
+            "md5": "71d4167553ea9b10ca61724e9e4eda11",
+            "objectName": "39G7l6",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28892,
+            "name": "img_general_cidol-ssmk-3-019_0-thumb-portrait",
+            "size": 30522,
+            "crc": 3872288083,
+            "state": "ADD",
+            "md5": "d7b38b3edcecd203af4040c3c2c63719",
+            "objectName": "3IhaGW",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28893,
+            "name": "img_general_cidol-ssmk-3-019_1-thumb-landscape-large",
+            "size": 882215,
+            "crc": 5757693,
+            "state": "ADD",
+            "md5": "70355447befc6ab35c8746015d89df30",
+            "objectName": "VGXWN9",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28894,
+            "name": "img_general_cidol-ssmk-3-019_1-thumb-square",
+            "size": 9670,
+            "crc": 1995333719,
+            "state": "ADD",
+            "md5": "2fbddce5504cc003ce7efc18e7132fd1",
+            "objectName": "v8szf7",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28895,
+            "name": "img_general_gasha_bg_gasha_wednesday-018",
+            "size": 551901,
+            "crc": 946120373,
+            "state": "ADD",
+            "md5": "3b65f526742c866342d0a9467dec15d8",
+            "objectName": "G5sSCI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28896,
+            "name": "img_general_cidol-amao-3-019_1-thumb-portrait",
+            "size": 30928,
+            "crc": 2844533335,
+            "state": "ADD",
+            "md5": "a33dff02696ceb78840bdec3b9086df3",
+            "objectName": "TPoiHH",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28897,
+            "name": "mdl_chr_amao-cstm-0137_body",
+            "size": 8419717,
+            "crc": 707961064,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "26b606d43e3b5cf382769155312c865e",
+            "objectName": "0gFibV",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28898,
+            "name": "img_general_comic4_0187",
+            "size": 231368,
+            "crc": 926825078,
+            "state": "ADD",
+            "md5": "04724ef46f056fb6c65330cabde3cc63",
+            "objectName": "KLJkY4",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28899,
+            "name": "img_general_cidol-ssmk-3-019_1-full",
+            "size": 911379,
+            "crc": 4172581812,
+            "state": "ADD",
+            "md5": "01e04e152e7050c43310522604e460e8",
+            "objectName": "RBS616",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28900,
+            "name": "img_general_csprt-3-0120_thumb-landscape",
+            "size": 17070,
+            "crc": 2313292191,
+            "state": "ADD",
+            "md5": "e183f03aeb7418f57d1877339ee709c6",
+            "objectName": "ZSuJ2k",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28901,
+            "name": "img_general_music_jacket_all-amao-016",
+            "size": 408395,
+            "crc": 1886262508,
+            "state": "ADD",
+            "md5": "838744d6778eb9913558e20bfed950de",
+            "objectName": "1R9OLv",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28902,
+            "name": "img_general_cidol-amao-3-019_1-thumb-landscape",
+            "size": 17037,
+            "crc": 2501985897,
+            "state": "ADD",
+            "md5": "8f6bb6ee833fbfa787c632725cf51ea7",
+            "objectName": "joPVXd",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28903,
+            "name": "mdl_chr_amao-cstm-0136_body",
+            "size": 8552921,
+            "crc": 1787269448,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "1b7d3d838206f27655d00660826e460c",
+            "objectName": "UzVP9U",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28904,
+            "name": "mdl_chr_ssmk-cstm-0136_body",
+            "size": 7685893,
+            "crc": 1775956936,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "b90add3a5db930febfae6f6bc48f0b6e",
+            "objectName": "lXnzvx",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28905,
+            "name": "img_general_achievement_ssmk-3-019_004",
+            "size": 63759,
+            "crc": 2739122037,
+            "state": "ADD",
+            "md5": "5056bee157a28fba41bce8222faaac7f",
+            "objectName": "OPYnAa",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28906,
+            "name": "img_cos_costume_head_ssmk-cstm-0136_head",
+            "size": 38424,
+            "crc": 2092897902,
+            "state": "ADD",
+            "md5": "36f8c2e73fde3d4db31905b5186a7ac7",
+            "objectName": "SkhcEo",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28907,
+            "name": "img_general_achievement_ssmk-3-019_003",
+            "size": 75099,
+            "crc": 948696927,
+            "state": "ADD",
+            "md5": "85c398af57fb549e6195fc0a19284cc6",
+            "objectName": "ZkQTby",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28908,
+            "name": "img_cos_costume_head_ssmk-cstm-0137_head",
+            "size": 38400,
+            "crc": 1997976356,
+            "state": "ADD",
+            "md5": "20d5a4b71b883b9b257a39ef7adac2b1",
+            "objectName": "eUlx57",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28909,
+            "name": "img_general_comic4_0187-thumb",
+            "size": 25755,
+            "crc": 2667637583,
+            "state": "ADD",
+            "md5": "dfea066d1611a32f94b8b319733e85a8",
+            "objectName": "vuhCwo",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28910,
+            "name": "img_general_pitem_3-332",
+            "size": 21163,
+            "crc": 1303380129,
+            "state": "ADD",
+            "md5": "62be98dcedda7ab79f6eef878c1c0471",
+            "objectName": "7ws1pX",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28911,
+            "name": "img_general_achievement_amao-3-019_006",
+            "size": 66694,
+            "crc": 1708852371,
+            "state": "ADD",
+            "md5": "bbdfa210901e29c7d16a7f33cf1d332b",
+            "objectName": "CToDcg",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28912,
+            "name": "img_mov_general_gasha_bg_support_csprt-3-0120",
+            "size": 832542,
+            "crc": 3274778162,
+            "state": "ADD",
+            "md5": "7c41ee0346515e622bb9e339a467d369",
+            "objectName": "3wAEWP",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28913,
+            "name": "img_sd_ssmk_event01-02",
+            "size": 46089,
+            "crc": 884855484,
+            "state": "ADD",
+            "md5": "165b278177ba00049161bc3719800b5f",
+            "objectName": "Xr87cB",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28914,
+            "name": "img_general_cidol-ssmk-3-019_0-thumb-landscape-large",
+            "size": 634538,
+            "crc": 3114986470,
+            "state": "ADD",
+            "md5": "0623bee96cfafb857fbfcc91616240e5",
+            "objectName": "nHJQ4C",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28915,
+            "name": "img_general_achievement_ssmk-3-019_005",
+            "size": 62925,
+            "crc": 1941169352,
+            "state": "ADD",
+            "md5": "6dff77d1b7f9065f55106ecca058e064",
+            "objectName": "LruU3N",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28916,
+            "name": "img_general_live_music-all-amao-016_true-end",
+            "size": 219246,
+            "crc": 1392032366,
+            "state": "ADD",
+            "md5": "519f6b5e9d0b1c8cc7c2701497843498",
+            "objectName": "xJzFoI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28917,
+            "name": "img_general_live_music-all-ssmk-016_true-end",
+            "size": 223732,
+            "crc": 1363191895,
+            "state": "ADD",
+            "md5": "541cc5288562c8458140b59dbea97a47",
+            "objectName": "rZWzT0",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28918,
+            "name": "img_notice_gasha_gasha-01130-pickup-001-banner-01-large",
+            "size": 116437,
+            "crc": 3584681675,
+            "state": "ADD",
+            "md5": "3dc969a6e37863baf9a4359faf8b0068",
+            "objectName": "f2QtP7",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28919,
+            "name": "img_gasha_banner_gasha-01130-wednesday-001-select-m",
+            "size": 50881,
+            "crc": 413453086,
+            "state": "ADD",
+            "md5": "782edf0acebe9b9893e1964c8a46293c",
+            "objectName": "uaGGaC",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28920,
+            "name": "img_general_pitem_3-361",
+            "size": 22860,
+            "crc": 1291978217,
+            "state": "ADD",
+            "md5": "d412492e81fc94a88f5353e23d5e6117",
+            "objectName": "dLBr1x",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28921,
+            "name": "img_general_cidol-amao-3-019_1-full",
+            "size": 876271,
+            "crc": 1303046782,
+            "state": "ADD",
+            "md5": "5dca2bfcbb8c19b5d576d901ad82d081",
+            "objectName": "Zx7OAD",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28922,
+            "name": "img_general_cidol-amao-3-019_0-thumb-landscape",
+            "size": 17037,
+            "crc": 2256915371,
+            "state": "ADD",
+            "md5": "ae8bdce4493032e7a0abfa5a43d65c07",
+            "objectName": "GpX4kH",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28923,
+            "name": "img_general_achievement_ssmk-3-019_006",
+            "size": 66012,
+            "crc": 2392539581,
+            "state": "ADD",
+            "md5": "cfbd17b75cbfe45e823cc27b8b747656",
+            "objectName": "N6j1mf",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28924,
+            "name": "img_gasha_banner_gasha-01130-wednesday-001-select-s",
+            "size": 29564,
+            "crc": 1175813353,
+            "state": "ADD",
+            "md5": "3b2e84d9bc20301d299c5c6e75942cdf",
+            "objectName": "ojJzvf",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28925,
+            "name": "img_gasha_banner_gasha-01130-pickup-001-logo",
+            "size": 11010,
+            "crc": 3756869744,
+            "state": "ADD",
+            "md5": "e466a1e2759f3228a303d0de90068983",
+            "objectName": "gIvzwW",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28926,
+            "name": "img_general_achievement_amao-3-019_004",
+            "size": 64468,
+            "crc": 3040377115,
+            "state": "ADD",
+            "md5": "c4a362053c06dfbafa86db94beba53f5",
+            "objectName": "jjTbyU",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28927,
+            "name": "mdl_chr_ssmk-cstm-0137_face",
+            "size": 650137,
+            "crc": 1605899975,
+            "dependencies": [
+                6641,
+                523,
+                1547,
+                15609
+            ],
+            "state": "ADD",
+            "md5": "052ffc493ab85e199aef1e0fd8763e5c",
+            "objectName": "ImGz0t",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28928,
+            "name": "img_sd_ssmk_event01-04",
+            "size": 50121,
+            "crc": 4087137890,
+            "state": "ADD",
+            "md5": "539ff4687b4b3ebb9e0328ab97416b48",
+            "objectName": "YTtV7V",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28929,
+            "name": "img_gasha_banner_gasha-01130-wednesday-001-logo",
+            "size": 9530,
+            "crc": 1377043945,
+            "state": "ADD",
+            "md5": "ba591d203fba7232a266e67a7836b8e5",
+            "objectName": "jMXdvl",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28930,
+            "name": "img_general_cidol-ssmk-3-019_1-thumb-portrait",
+            "size": 31346,
+            "crc": 3269908813,
+            "state": "ADD",
+            "md5": "a1950c70dc3b57c3f198f754e71d76cf",
+            "objectName": "I2q0xg",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28931,
+            "name": "img_general_skillcard_ido-3_218",
+            "size": 30813,
+            "crc": 3455834209,
+            "state": "ADD",
+            "md5": "d166d9c0fed3e6ff4d6df1ada500b285",
+            "objectName": "G833jk",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28932,
+            "name": "mdl_chr_amao-cstm-0137_hair",
+            "size": 4321394,
+            "crc": 3495874010,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "3bd0999b2f258be3b00b0f67f686505c",
+            "objectName": "pr7uP4",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28933,
+            "name": "img_general_cidol-amao-3-019_0-thumb-landscape-large",
+            "size": 787801,
+            "crc": 120460003,
+            "state": "ADD",
+            "md5": "368d89de80a324ae8851eb6377cb549c",
+            "objectName": "1S9hcm",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28934,
+            "name": "img_general_achievement_amao-3-019_003",
+            "size": 75707,
+            "crc": 623713884,
+            "state": "ADD",
+            "md5": "c8e17af2cdfee4c8c059f423fe2a5615",
+            "objectName": "p9gJrg",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28935,
+            "name": "img_general_csprt-3-0120_thumb-square",
+            "size": 9613,
+            "crc": 1244639168,
+            "state": "ADD",
+            "md5": "8a1ce7d89945120f674282e54395be4d",
+            "objectName": "df9U6I",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28936,
+            "name": "img_general_achievement_amao-3-019_001",
+            "size": 70241,
+            "crc": 2151961173,
+            "state": "ADD",
+            "md5": "89f5cea834814870968704d9722527cf",
+            "objectName": "GFPMbD",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28937,
+            "name": "img_general_cidol-amao-3-019_0-thumb-gasha",
+            "size": 49491,
+            "crc": 1030247801,
+            "state": "ADD",
+            "md5": "f5a21f5b0dc054ecac4edd84a4f97de1",
+            "objectName": "1voAhS",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28938,
+            "name": "img_cos_amao-cstm-0136_body",
+            "size": 47784,
+            "crc": 2820013309,
+            "state": "ADD",
+            "md5": "ee0ebe7300bb6e47325ff41496c0d69d",
+            "objectName": "JJh7xl",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28939,
+            "name": "img_general_event_trail_trail-event-012-logo",
+            "size": 16308,
+            "crc": 564713270,
+            "state": "ADD",
+            "md5": "c2ff90d8bc8fe238ff66276a49e33740",
+            "objectName": "KezivI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28940,
+            "name": "mdl_chr_ssmk-cstm-0137_body",
+            "size": 7744387,
+            "crc": 1282419406,
+            "dependencies": [
+                523
+            ],
+            "state": "ADD",
+            "md5": "09b71fbe1f2f2b521877b73cbedc8ea3",
+            "objectName": "ASFHLO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28941,
+            "name": "img_general_cidol-ssmk-3-019_0-thumb-square",
+            "size": 9638,
+            "crc": 1759244168,
+            "state": "ADD",
+            "md5": "e5dba6f7a4e121c669ff34d559ac9081",
+            "objectName": "qWL67y",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28942,
+            "name": "img_notice_event_trail-event-012-large",
+            "size": 54374,
+            "crc": 1252463457,
+            "state": "ADD",
+            "md5": "158cce61e80539cab268c204a36dc87e",
+            "objectName": "4DFtt7",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28943,
+            "name": "img_general_pitem_3-333",
+            "size": 20253,
+            "crc": 2348726708,
+            "state": "ADD",
+            "md5": "7ef15a6d190f689aab18e69c5c7f6675",
+            "objectName": "iNHzKb",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28944,
+            "name": "img_general_achievement_amao-3-019_005",
+            "size": 63602,
+            "crc": 730982384,
+            "state": "ADD",
+            "md5": "2553f3d360c833c894b0ba74a06dda44",
+            "objectName": "KdPxjh",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28945,
+            "name": "img_sd_ssmk_event01-03",
+            "size": 50545,
+            "crc": 2457517759,
+            "state": "ADD",
+            "md5": "67fa1af611194c9a74e2619d7f291afa",
+            "objectName": "Ia6Xr5",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28946,
+            "name": "img_cos_amao-cstm-0137_body",
+            "size": 47279,
+            "crc": 2658059861,
+            "state": "ADD",
+            "md5": "254f3208fb46ca712b51f9e326abf682",
+            "objectName": "9e0fVq",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28947,
+            "name": "img_general_cidol-ssmk-3-019_0-thumb-landscape",
+            "size": 16086,
+            "crc": 27818542,
+            "state": "ADD",
+            "md5": "5247568d4594daca55396e64ee0ec584",
+            "objectName": "KnUTaj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28948,
+            "name": "img_general_cidol-ssmk-3-019_0-thumb-gasha",
+            "size": 46244,
+            "crc": 4054086393,
+            "state": "ADD",
+            "md5": "1f803dfe98400d964c25a14ca0c5dab0",
+            "objectName": "SB5x4d",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28949,
+            "name": "img_gasha_banner_gasha-01130-pickup-001-select-s",
+            "size": 29708,
+            "crc": 305690476,
+            "state": "ADD",
+            "md5": "f40da666e65b6a870b4b32effe1956ab",
+            "objectName": "mi0Sm3",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28950,
+            "name": "img_general_live_music-all-ssmk-016_a",
+            "size": 16677,
+            "crc": 3651557796,
+            "state": "ADD",
+            "md5": "ffed4c0b5b119bb742a455b42013165b",
+            "objectName": "sxNIhv",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28951,
+            "name": "img_general_cidol-ssmk-3-019_1-thumb-landscape",
+            "size": 17051,
+            "crc": 3266387369,
+            "state": "ADD",
+            "md5": "5dea7d394151aabfaa6294e6f0177270",
+            "objectName": "76vqMS",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28952,
+            "name": "img_general_achievement_amao-3-019_002",
+            "size": 68385,
+            "crc": 1312288504,
+            "state": "ADD",
+            "md5": "c491d01d699028396b923f411da6cf68",
+            "objectName": "S8OEuv",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28953,
+            "name": "img_general_cidol-amao-3-019_1-thumb-landscape-large",
+            "size": 833102,
+            "crc": 1201963185,
+            "state": "ADD",
+            "md5": "f915203a2ef76bae9f033b35b598994b",
+            "objectName": "QTVHGK",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28954,
+            "name": "img_general_skillcard_ido-3_217",
+            "size": 31018,
+            "crc": 4047273774,
+            "state": "ADD",
+            "md5": "39146af272b813fae87d4f4c37c25a04",
+            "objectName": "E56XQd",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28955,
+            "name": "img_general_live_music-all-amao-016_a",
+            "size": 16662,
+            "crc": 270625361,
+            "state": "ADD",
+            "md5": "5dda2ceb1145e7839aa2025531136d2c",
+            "objectName": "37oABN",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28956,
+            "name": "img_general_cidol-amao-3-019_0-thumb-portrait",
+            "size": 31230,
+            "crc": 3224786427,
+            "state": "ADD",
+            "md5": "30509a28532710e4bc1f37ab36e6bbde",
+            "objectName": "6Ohwn5",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28957,
+            "name": "img_cos_costume_head_amao-cstm-0136_head",
+            "size": 27048,
+            "crc": 2601723115,
+            "state": "ADD",
+            "md5": "cc47478de06dfc371a8cd8d2dbb1b992",
+            "objectName": "KeYx3g",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28958,
+            "name": "img_notice_gasha_gasha-01130-pickup-001",
+            "size": 459961,
+            "crc": 3345277736,
+            "state": "ADD",
+            "md5": "e51b223105cec67151b907131a59fb58",
+            "objectName": "g4b5JR",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28959,
+            "name": "img_gasha_banner_gasha-01130-pickup-002-select-m",
+            "size": 52687,
+            "crc": 215635922,
+            "state": "ADD",
+            "md5": "f27656dee89d22e63f0451914e2ac36c",
+            "objectName": "9MIzmf",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28960,
+            "name": "img_general_achievement_ssmk-3-019_002",
+            "size": 67837,
+            "crc": 1017931501,
+            "state": "ADD",
+            "md5": "2c30c70c95124b31cda63bd057d0b485",
+            "objectName": "bbDLqR",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28961,
+            "name": "img_sd_ssmk_event01-00",
+            "size": 47748,
+            "crc": 2904618552,
+            "state": "ADD",
+            "md5": "335af9cbb4f999d0fc754eab7cf7ca55",
+            "objectName": "F7f1lT",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28962,
+            "name": "img_gasha_banner_gasha-01130-pickup-002-select-s",
+            "size": 29902,
+            "crc": 959310186,
+            "state": "ADD",
+            "md5": "51494f619e34f026bc2cfc2676dd0f97",
+            "objectName": "XoNQeK",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28963,
+            "name": "img_general_comic4_0188-thumb",
+            "size": 25393,
+            "crc": 1356994470,
+            "state": "ADD",
+            "md5": "8af39296a9b4b70fd44cfc0b76e77903",
+            "objectName": "GfaaBf",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28964,
+            "name": "img_general_achievement_ssmk-3-019_001",
+            "size": 69761,
+            "crc": 3481022197,
+            "state": "ADD",
+            "md5": "26f2e383b878823c1d97099736dd25df",
+            "objectName": "e6laU8",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28965,
+            "name": "img_mov_general_gasha_bg_idol_cidol-ssmk-3-019",
+            "size": 730857,
+            "crc": 379300973,
+            "state": "ADD",
+            "md5": "53ca544c6758bd8a03472f6d75fa71a4",
+            "objectName": "qTXWvj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28966,
+            "name": "img_sd_ssmk_event01-01",
+            "size": 46733,
+            "crc": 2415493349,
+            "state": "ADD",
+            "md5": "79da4118485466bd42e0786678124c3b",
+            "objectName": "zYd1lI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28967,
+            "name": "img_notice_event_trail-event-012-large-pre",
+            "size": 55197,
+            "crc": 3620563778,
+            "state": "ADD",
+            "md5": "27d61a2d391b9950a5751b9295b5c7b1",
+            "objectName": "CzTCoE",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28968,
+            "name": "img_notice_gasha_gasha-01130-pickup-001-banner-01-large-pre",
+            "size": 116634,
+            "crc": 2052073189,
+            "state": "ADD",
+            "md5": "4fd61fda97432f3169018a7a6f2d048e",
+            "objectName": "RXQ6Cp",
+            "uploadVersionId": 205100
         }
     ],
     "resourceList": [
@@ -53334,6 +54390,609 @@
             "state": "ADD",
             "md5": "303f1f5644031dd38f38aa61f455dffb",
             "objectName": "cB3YK5",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24612,
+            "name": "img_general_music_jacket_all-amao-016.png",
+            "size": 1441471,
+            "state": "ADD",
+            "md5": "579db260a1562d5c76e1f07b3fab82a9",
+            "objectName": "xM8wjC",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24613,
+            "name": "sud_vo_adv_cidol-ssmk-3-019_02.acb",
+            "size": 2056192,
+            "state": "ADD",
+            "md5": "1a59e571359631ef6be414084df941d6",
+            "objectName": "vL2E7X",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24614,
+            "name": "sud_vo_system_csprt-3-0120_02-hrnm.acb",
+            "size": 62560,
+            "state": "ADD",
+            "md5": "0373a4222e9d38aea8f8ec10c870bacb",
+            "objectName": "Yawzjg",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24615,
+            "name": "adv_cidol-ssmk-3-019_01.txt",
+            "size": 219929,
+            "state": "ADD",
+            "md5": "d7a07a74d0dd7b2a22592ba40ccb8844",
+            "objectName": "oEQRXm",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24616,
+            "name": "sud_vo_system_cidol-ssmk-3-019_idol_potential-01.acb",
+            "size": 52672,
+            "state": "ADD",
+            "md5": "5ff46d891267187459a61a1058eba16f",
+            "objectName": "cnzAKM",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24617,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_schedule-03.acb",
+            "size": 79616,
+            "state": "ADD",
+            "md5": "9d0de76664572600a2c1365a1559585b",
+            "objectName": "HrsylA",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24618,
+            "name": "mov_general_cidol-ssmk-3-019_1-loop-gasha.usm",
+            "size": 2564384,
+            "state": "ADD",
+            "md5": "393325cc73cd8c28aa2fecc94078cd55",
+            "objectName": "8ziuFa",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24619,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_schedule-04.acb",
+            "size": 70752,
+            "state": "ADD",
+            "md5": "319776af42c00b7215a5a7cbfea2ca52",
+            "objectName": "XaAeoe",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24620,
+            "name": "adv_cidol-amao-3-019_03.txt",
+            "size": 171148,
+            "state": "ADD",
+            "md5": "9a68e47cbc5fb902a39c8c82d57aeb5e",
+            "objectName": "DR72wD",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24621,
+            "name": "adv_cidol-ssmk-3-019_03.txt",
+            "size": 110297,
+            "state": "ADD",
+            "md5": "a892370a9e57085dbce260d4ec8690e0",
+            "objectName": "Ck0hmT",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24622,
+            "name": "mov_general_gasha_live_i_card-skin-ssmk-3-019-result.usm",
+            "size": 2208032,
+            "state": "ADD",
+            "md5": "d6d655942a1b39829f7ba92c470a6d17",
+            "objectName": "2M2M0V",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24623,
+            "name": "mov_general_cidol-ssmk-3-019_1-loop.usm",
+            "size": 5701536,
+            "state": "ADD",
+            "md5": "a1c712cc7e9e2aee5429615d003d4ef2",
+            "objectName": "04hmev",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24624,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_schedule-02.acb",
+            "size": 62912,
+            "state": "ADD",
+            "md5": "3b1cbe4b0b1761b4dbe81e83c15ddba3",
+            "objectName": "v4m3aX",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24625,
+            "name": "sud_vo_system_cidol-ssmk-3-019_home_cmmn-02.acb",
+            "size": 69408,
+            "state": "ADD",
+            "md5": "d7b432c2a5b73d93cd97f91a9fbdbbe8",
+            "objectName": "GU4jZ3",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24626,
+            "name": "sud_vo_system_cidol-amao-3-019_idol_potential-01.acb",
+            "size": 39712,
+            "state": "ADD",
+            "md5": "0deb865eebeaecebe1f924b5e03473b7",
+            "objectName": "LxIfPV",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24627,
+            "name": "sud_vo_adv_csprt-3-0120_01.acb",
+            "size": 1664672,
+            "state": "ADD",
+            "md5": "97d696ac4e883377d70053450c4dd76e",
+            "objectName": "qvFduO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24628,
+            "name": "mov_general_cidol-ssmk-3-019_1-gasha.usm",
+            "size": 3945760,
+            "state": "ADD",
+            "md5": "cd9be14cabb00f6b1bcc3431157d6d17",
+            "objectName": "5HmvLy",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24629,
+            "name": "img_general_music_jacket_all-ssmk-016.png",
+            "size": 1474586,
+            "state": "ADD",
+            "md5": "0a82f0104fca6c67b12d7430cfe28e03",
+            "objectName": "L4rBnz",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24630,
+            "name": "mov_general_gasha_live_i_card-skin-amao-3-019-result.usm",
+            "size": 2213088,
+            "state": "ADD",
+            "md5": "110b03172ff0e2bfe2d31743175e55ba",
+            "objectName": "4bayC8",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24631,
+            "name": "sud_vo_system_cidol-amao-3-019_home_cmmn-02.acb",
+            "size": 61216,
+            "state": "ADD",
+            "md5": "32f0d5e6b3c4f0513a2335616e6801d0",
+            "objectName": "YkNChz",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24632,
+            "name": "sud_vo_system_cidol-ssmk-3-019_idol_details-01.acb",
+            "size": 48256,
+            "state": "ADD",
+            "md5": "c43baf6f96a1741e92c2b0bac15983a9",
+            "objectName": "MksGNa",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24633,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_schedule-02.acb",
+            "size": 70752,
+            "state": "ADD",
+            "md5": "9c9cbf84d26eb704c05c28acee3a321f",
+            "objectName": "jLLTMV",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24634,
+            "name": "sud_vo_system_ssmk-cstm-0136_01.acb",
+            "size": 73824,
+            "state": "ADD",
+            "md5": "c5031d2c14a30f54d3b6213f880c69fc",
+            "objectName": "KenxT4",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24635,
+            "name": "sud_vo_system_csprt-3-0120_01-atbm.acb",
+            "size": 55072,
+            "state": "ADD",
+            "md5": "22a02615e43685b8db52fb403937ac0d",
+            "objectName": "9mrb4k",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24636,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_schedule-03.acb",
+            "size": 46560,
+            "state": "ADD",
+            "md5": "358ad35a574079fcfa20947f5b508cb1",
+            "objectName": "xKncGj",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24637,
+            "name": "adv_cidol-amao-3-019_02.txt",
+            "size": 125853,
+            "state": "ADD",
+            "md5": "471506aec420df19badff172ff6fcc1f",
+            "objectName": "gCmNnu",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24638,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_schedule-04.acb",
+            "size": 67360,
+            "state": "ADD",
+            "md5": "2fb3fa1bddc26412c15a7520b7a39d04",
+            "objectName": "yPDgkL",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24639,
+            "name": "sud_vo_system_cidol-ssmk-3-019_home_cmmn-01.acb",
+            "size": 74176,
+            "state": "ADD",
+            "md5": "4be229916bde6740329fb11348778170",
+            "objectName": "gted3e",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24640,
+            "name": "mov_general_cidol-ssmk-3-019_1.usm",
+            "size": 12126752,
+            "state": "ADD",
+            "md5": "b38dda0c601b346e1b74eb0e8a3d71cc",
+            "objectName": "3g4Hix",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24641,
+            "name": "sud_vo_adv_csprt-3-0120_02.acb",
+            "size": 1518592,
+            "state": "ADD",
+            "md5": "077d820df76f47c96c3936843d7b5c44",
+            "objectName": "nMkTMY",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24642,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_start-01.acb",
+            "size": 59520,
+            "state": "ADD",
+            "md5": "e7c283e99f14a04d24b68b54670da7bf",
+            "objectName": "dgpFwn",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24643,
+            "name": "sud_vo_adv_cidol-amao-3-019_03.acb",
+            "size": 1851808,
+            "state": "ADD",
+            "md5": "7dca4faaee420b6a4117092ba79d1a86",
+            "objectName": "TBUFK0",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24644,
+            "name": "sud_vo_system_csprt-3-0120_03-jsna.acb",
+            "size": 33600,
+            "state": "ADD",
+            "md5": "8ae5fbf36d35fbb4ef87fe171e939dc5",
+            "objectName": "O0trtv",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24645,
+            "name": "sud_vo_adv_cidol-ssmk-3-019_01.acb",
+            "size": 2375424,
+            "state": "ADD",
+            "md5": "79b45922bf92076c11dfae6a55dba65d",
+            "objectName": "yDAmwq",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24646,
+            "name": "sud_vo_system_ssmk-cstm-0136_02.acb",
+            "size": 63584,
+            "state": "ADD",
+            "md5": "45032af43cd9ad07215bab1281fad411",
+            "objectName": "AgffjI",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24647,
+            "name": "mov_general_gasha_bg_support_csprt-3-0120.usm",
+            "size": 12386784,
+            "state": "ADD",
+            "md5": "3bd97a88334f5a822b4ae2b7a2d96aa7",
+            "objectName": "VzMFkn",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24648,
+            "name": "sud_vo_system_cidol-ssmk-3-019_idol_details-02.acb",
+            "size": 54048,
+            "state": "ADD",
+            "md5": "51530c6f81bed65c2b073079c3087d05",
+            "objectName": "OjbWue",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24649,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_skillcard-02.acb",
+            "size": 28512,
+            "state": "ADD",
+            "md5": "f18089a79dcf48818a7fc4d4f6baf0d5",
+            "objectName": "pASSMM",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24650,
+            "name": "sud_vo_adv_csprt-3-0120_03.acb",
+            "size": 1590400,
+            "state": "ADD",
+            "md5": "d033e4780f549d7e29c0ea2a240f5947",
+            "objectName": "BXrTaE",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24651,
+            "name": "sud_vo_system_amao-cstm-0136_01.acb",
+            "size": 63584,
+            "state": "ADD",
+            "md5": "017ac7dedb2200cf0d47b10553cf76c7",
+            "objectName": "f4TN38",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24652,
+            "name": "mov_general_cidol-amao-3-019_1.usm",
+            "size": 10730112,
+            "state": "ADD",
+            "md5": "887aadada97b2ab2c626d2e31a356cbb",
+            "objectName": "pUNarp",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24653,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_skillcard-02.acb",
+            "size": 28512,
+            "state": "ADD",
+            "md5": "25fd223e19f80babe7b697bd8a61f3ec",
+            "objectName": "MdzG0u",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24654,
+            "name": "sud_vo_system_cidol-amao-3-019_home_cmmn-01.acb",
+            "size": 65632,
+            "state": "ADD",
+            "md5": "255c88084a5cb008360250a1a53e0c99",
+            "objectName": "lfGLfi",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24655,
+            "name": "adv_cidol-amao-3-019_01.txt",
+            "size": 126463,
+            "state": "ADD",
+            "md5": "a65277f6786bda84ae1f7e335422eb71",
+            "objectName": "CboNfW",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24656,
+            "name": "adv_csprt-3-0120_03.txt",
+            "size": 120435,
+            "state": "ADD",
+            "md5": "7628f5bb0bea06d42ca2885abfdd596d",
+            "objectName": "J4XC9v",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24657,
+            "name": "sud_vo_system_cidol-amao-3-019_idol_details-01.acb",
+            "size": 52000,
+            "state": "ADD",
+            "md5": "74db7bf2bb0cb53790b90bb1018e1608",
+            "objectName": "P560AP",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24658,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_schedule-01.acb",
+            "size": 72800,
+            "state": "ADD",
+            "md5": "c3632d710b5df4010a31e8fd81d707c9",
+            "objectName": "cJyK2O",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24659,
+            "name": "adv_cidol-ssmk-3-019_02.txt",
+            "size": 135431,
+            "state": "ADD",
+            "md5": "a96d5a37509b6465077a68a19ad57519",
+            "objectName": "iWczl5",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24660,
+            "name": "adv_csprt-3-0120_02.txt",
+            "size": 95356,
+            "state": "ADD",
+            "md5": "4e9a18554d2e5bf7c8567462811c1e5b",
+            "objectName": "iHpTtT",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24661,
+            "name": "sud_vo_system_cidol-ssmk-3-019_home_cmmn-03.acb",
+            "size": 82336,
+            "state": "ADD",
+            "md5": "d0295f27f447dab72c157505f6973bce",
+            "objectName": "pb4v1a",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24662,
+            "name": "sud_vo_adv_cidol-amao-3-019_01.acb",
+            "size": 2399008,
+            "state": "ADD",
+            "md5": "150685c599647f64bd84ba17f3442975",
+            "objectName": "mLEZAO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24663,
+            "name": "sud_vo_system_cidol-amao-3-019_home_cmmn-03.acb",
+            "size": 90880,
+            "state": "ADD",
+            "md5": "79b2430a239fef8f0ce2cb534eaf9810",
+            "objectName": "lKuh1T",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24664,
+            "name": "mov_general_gasha_bg_idol_cidol-ssmk-3-019.usm",
+            "size": 35357472,
+            "state": "ADD",
+            "md5": "7b5c32f026a963994997b9c582fd0e9c",
+            "objectName": "qRUplZ",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24665,
+            "name": "sud_vo_system_amao-cstm-0136_02.acb",
+            "size": 72448,
+            "state": "ADD",
+            "md5": "60ce2bd9722650afb222d46143945a37",
+            "objectName": "zrbeDO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24666,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_start-01.acb",
+            "size": 53376,
+            "state": "ADD",
+            "md5": "e448d91285efbd931c43cfca151f9b98",
+            "objectName": "HCqW8R",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24667,
+            "name": "adv_csprt-3-0120_01.txt",
+            "size": 121204,
+            "state": "ADD",
+            "md5": "30158c2e59193ce45f02c0cc5483db73",
+            "objectName": "NT1SOf",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24668,
+            "name": "mov_general_cidol-amao-3-019_1-loop-gasha.usm",
+            "size": 2534720,
+            "state": "ADD",
+            "md5": "5d0868f820771f95d1c2e61e57e21406",
+            "objectName": "lLPVTm",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24669,
+            "name": "sud_vo_adv_cidol-amao-3-019_02.acb",
+            "size": 1841792,
+            "state": "ADD",
+            "md5": "1af1bdeac4c40854d5f8bbaee1314746",
+            "objectName": "Kh2ePO",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24670,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_schedule-01.acb",
+            "size": 84384,
+            "state": "ADD",
+            "md5": "28fc864a8308d2258ee55b98db65336a",
+            "objectName": "F67Uiy",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24671,
+            "name": "mov_general_cidol-amao-3-019_1-gasha.usm",
+            "size": 3903040,
+            "state": "ADD",
+            "md5": "2bc09ea921a77fcc5c9a830fa5424860",
+            "objectName": "Iti3M7",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24672,
+            "name": "mov_general_gasha_bg_idol_cidol-amao-3-019.usm",
+            "size": 34080704,
+            "state": "ADD",
+            "md5": "eb041b150c0fafe0d16d3ac780e20ff7",
+            "objectName": "5pDALJ",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24673,
+            "name": "sud_vo_system_cidol-amao-3-019_idol_details-02.acb",
+            "size": 58144,
+            "state": "ADD",
+            "md5": "4cc50302d403e8b56470c9b63029cac9",
+            "objectName": "uztT2r",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24674,
+            "name": "sud_vo_system_cidol-ssmk-3-019_produce_skillcard-01.acb",
+            "size": 27808,
+            "state": "ADD",
+            "md5": "8190d31b8d695ca3991e83c4334cf8b5",
+            "objectName": "7y9r6J",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24675,
+            "name": "mov_general_cidol-amao-3-019_1-loop.usm",
+            "size": 6183008,
+            "state": "ADD",
+            "md5": "05f93bf2804feffb7e82963ead70b648",
+            "objectName": "ThmIJr",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24676,
+            "name": "sud_vo_adv_cidol-ssmk-3-019_03.acb",
+            "size": 1286016,
+            "state": "ADD",
+            "md5": "6f94e26a164a88ec76ef7fa961be0eb7",
+            "objectName": "w4hbYD",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24677,
+            "name": "mov_title-03-09.usm",
+            "size": 36967360,
+            "state": "ADD",
+            "md5": "cf619d9fea3f7c5d038ffa3c0b302926",
+            "objectName": "2Ec1ou",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 24678,
+            "name": "sud_vo_system_cidol-amao-3-019_produce_skillcard-01.acb",
+            "size": 27488,
+            "state": "ADD",
+            "md5": "e4c6c9642c7bccf158101298bb2bd6ad",
+            "objectName": "DijEpK",
             "uploadVersionId": 205100
         }
     ],

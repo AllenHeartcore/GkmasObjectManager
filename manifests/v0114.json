@@ -1,0 +1,30 @@
+{
+    "revision": [
+        115,
+        114
+    ],
+    "assetBundleList": [
+        {
+            "id": 28967,
+            "name": "img_notice_event_trail-event-012-large-pre",
+            "size": 55197,
+            "crc": 3620563778,
+            "state": "ADD",
+            "md5": "27d61a2d391b9950a5751b9295b5c7b1",
+            "objectName": "CzTCoE",
+            "uploadVersionId": 205100
+        },
+        {
+            "id": 28968,
+            "name": "img_notice_gasha_gasha-01130-pickup-001-banner-01-large-pre",
+            "size": 116634,
+            "crc": 2052073189,
+            "state": "ADD",
+            "md5": "4fd61fda97432f3169018a7a6f2d048e",
+            "objectName": "RXQ6Cp",
+            "uploadVersionId": 205100
+        }
+    ],
+    "resourceList": [],
+    "urlFormat": "https://object.asset.game-gakuen-idolmaster.jp/{o}"
+}
